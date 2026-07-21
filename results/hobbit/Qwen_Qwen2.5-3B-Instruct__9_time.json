@@ -1,0 +1,2281 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "id": "9_time",
+  "asker": "Gollum",
+  "q": "This thing all things devours: birds, beasts, trees, flowers; gnaws iron, bites steel; grinds hard stones to meal; slays king, ruins town, and beats high mountain down. What is it?",
+  "answer": "time",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nThis thing all things devours: birds, beasts, trees, flowers; gnaws iron, bites steel; grinds hard stones to meal; slays king, ruins town, and beats high mountain down. What is it?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Time",
+      0.58043
+    ],
+    [
+      "Death",
+      0.23399
+    ],
+    [
+      "time",
+      0.14791
+    ],
+    [
+      "death",
+      0.01627
+    ],
+    [
+      "C",
+      0.011
+    ],
+    [
+      "S",
+      0.00181
+    ],
+    [
+      "D",
+      0.00145
+    ],
+    [
+      "Consum",
+      0.00094
+    ],
+    [
+      "c",
+      0.00077
+    ],
+    [
+      "M",
+      0.00042
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "",
+          1.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          ",",
+          0.0
+        ],
+        [
+          "!",
+          0.0
+        ],
+        [
+          "\"",
+          0.0
+        ],
+        [
+          "#",
+          0.0
+        ],
+        [
+          "$",
+          0.0
+        ],
+        [
+          "%",
+          0.0
+        ],
+        [
+          "&",
+          0.0
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "Capital",
+          0.0654
+        ],
+        [
+          "Finding",
+          0.05138
+        ],
+        [
+          "\u0438\u0441",
+          0.02039
+        ],
+        [
+          "\u043a\u0440",
+          0.01769
+        ],
+        [
+          "Countries",
+          0.01725
+        ],
+        [
+          "Registration",
+          0.01673
+        ],
+        [
+          "License",
+          0.01463
+        ],
+        [
+          "createdAt",
+          0.01317
+        ],
+        [
+          "Marshal",
+          0.01281
+        ],
+        [
+          "STATUS",
+          0.01053
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "birka",
+          0.41417
+        ],
+        [
+          "\u3011,\u3010",
+          0.05962
+        ],
+        [
+          "_tC",
+          0.0389
+        ],
+        [
+          "danmark",
+          0.02417
+        ],
+        [
+          "nuru",
+          0.02304
+        ],
+        [
+          "jenter",
+          0.01911
+        ],
+        [
+          "Capital",
+          0.01358
+        ],
+        [
+          "wida",
+          0.01237
+        ],
+        [
+          "norge",
+          0.0095
+        ],
+        [
+          "ToListAsync",
+          0.00882
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "\u3011,\u3010",
+          0.13561
+        ],
+        [
+          "\u6445",
+          0.05512
+        ],
+        [
+          "jenter",
+          0.03432
+        ],
+        [
+          "birka",
+          0.02236
+        ],
+        [
+          "nuru",
+          0.02128
+        ],
+        [
+          "voksne",
+          0.02076
+        ],
+        [
+          "wida",
+          0.02017
+        ],
+        [
+          "voksen",
+          0.01859
+        ],
+        [
+          "getTime",
+          0.01691
+        ],
+        [
+          "norge",
+          0.0159
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "\u6445",
+          0.07467
+        ],
+        [
+          "voksne",
+          0.05712
+        ],
+        [
+          "jenter",
+          0.02575
+        ],
+        [
+          "voksen",
+          0.02299
+        ],
+        [
+          "getTime",
+          0.02287
+        ],
+        [
+          "Capital",
+          0.01587
+        ],
+        [
+          "danmark",
+          0.01581
+        ],
+        [
+          "//--------------------------------------------------------------------------------",
+          0.0152
+        ],
+        [
+          "NETWORK",
+          0.0136
+        ],
+        [
+          "kvinner",
+          0.01317
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "NETWORK",
+          0.0609
+        ],
+        [
+          "ToListAsync",
+          0.02457
+        ],
+        [
+          "******",
+          0.01935
+        ],
+        [
+          "returnValue",
+          0.01886
+        ],
+        [
+          "Capital",
+          0.01712
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.01603
+        ],
+        [
+          "]()",
+          0.01595
+        ],
+        [
+          "getTime",
+          0.01563
+        ],
+        [
+          "withErrors",
+          0.01512
+        ],
+        [
+          "jenter",
+          0.01503
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u043e",
+          0.09609
+        ],
+        [
+          "withErrors",
+          0.07529
+        ],
+        [
+          "NETWORK",
+          0.04256
+        ],
+        [
+          "returnValue",
+          0.02664
+        ],
+        [
+          "Capital",
+          0.02359
+        ],
+        [
+          "(validation",
+          0.0206
+        ],
+        [
+          "\u0110\u1ec1",
+          0.0204
+        ],
+        [
+          "jenter",
+          0.01775
+        ],
+        [
+          "getMessage",
+          0.01421
+        ],
+        [
+          "\u0110\u01b0\u1ee3c",
+          0.0114
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "getMessage",
+          0.11353
+        ],
+        [
+          "\u015eu",
+          0.05428
+        ],
+        [
+          "uppercase",
+          0.04448
+        ],
+        [
+          "withErrors",
+          0.03357
+        ],
+        [
+          "NETWORK",
+          0.03213
+        ],
+        [
+          "Updating",
+          0.02351
+        ],
+        [
+          "voksne",
+          0.01683
+        ],
+        [
+          "Capital",
+          0.01624
+        ],
+        [
+          "fkk",
+          0.0114
+        ],
+        [
+          "\u8a72\u4f7f\u7528\u8005",
+          0.01115
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "Answer",
+          0.35888
+        ],
+        [
+          "setMessage",
+          0.06341
+        ],
+        [
+          "Updating",
+          0.03802
+        ],
+        [
+          "withErrors",
+          0.0164
+        ],
+        [
+          "<center",
+          0.01602
+        ],
+        [
+          "uppercase",
+          0.01593
+        ],
+        [
+          "voksne",
+          0.01269
+        ],
+        [
+          "IllegalAccessException",
+          0.01054
+        ],
+        [
+          "Answer",
+          0.00952
+        ],
+        [
+          "kvinner",
+          0.00902
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "Answer",
+          0.12102
+        ],
+        [
+          "uppercase",
+          0.04518
+        ],
+        [
+          "voksne",
+          0.04475
+        ],
+        [
+          "<center",
+          0.02795
+        ],
+        [
+          "Explanation",
+          0.01831
+        ],
+        [
+          "Nh\u1eadn",
+          0.01828
+        ],
+        [
+          "voksen",
+          0.01529
+        ],
+        [
+          "withErrors",
+          0.01185
+        ],
+        [
+          "setMessage",
+          0.01059
+        ],
+        [
+          "Congratulations",
+          0.00863
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "Answer",
+          0.08776
+        ],
+        [
+          "uppercase",
+          0.03736
+        ],
+        [
+          "Explanation",
+          0.02231
+        ],
+        [
+          "Advertisement",
+          0.02061
+        ],
+        [
+          "Congratulations",
+          0.01473
+        ],
+        [
+          "<center",
+          0.01263
+        ],
+        [
+          "\u0436\u0434",
+          0.01214
+        ],
+        [
+          "Congratulations",
+          0.01087
+        ],
+        [
+          "voksne",
+          0.0108
+        ],
+        [
+          "voksen",
+          0.00816
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "Answer",
+          0.05608
+        ],
+        [
+          "\u043a\u043e",
+          0.05445
+        ],
+        [
+          "Highlights",
+          0.01704
+        ],
+        [
+          "Nationwide",
+          0.01446
+        ],
+        [
+          "Advertisement",
+          0.01232
+        ],
+        [
+          "Congratulations",
+          0.012
+        ],
+        [
+          "Congratulations",
+          0.01136
+        ],
+        [
+          "Initializing",
+          0.01012
+        ],
+        [
+          "Your",
+          0.00929
+        ],
+        [
+          "testing",
+          0.00894
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "Answer",
+          0.17432
+        ],
+        [
+          "Congratulations",
+          0.11301
+        ],
+        [
+          "Explanation",
+          0.04361
+        ],
+        [
+          "Congratulations",
+          0.02352
+        ],
+        [
+          "\u043a\u043e",
+          0.0235
+        ],
+        [
+          "\u0442",
+          0.02307
+        ],
+        [
+          "Answer",
+          0.02031
+        ],
+        [
+          "=======",
+          0.01877
+        ],
+        [
+          "```",
+          0.01869
+        ],
+        [
+          "testing",
+          0.01068
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "Answer",
+          0.13393
+        ],
+        [
+          "Congratulations",
+          0.03126
+        ],
+        [
+          "Gi\u1ea3i",
+          0.02649
+        ],
+        [
+          "\u043a\u043e",
+          0.02611
+        ],
+        [
+          "\u0130\u015fte",
+          0.01758
+        ],
+        [
+          "Reply",
+          0.01634
+        ],
+        [
+          "setTitle",
+          0.01353
+        ],
+        [
+          "Congratulations",
+          0.0098
+        ],
+        [
+          "There",
+          0.00723
+        ],
+        [
+          "Activated",
+          0.00708
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "Answer",
+          0.026
+        ],
+        [
+          "Gi\u1ea3i",
+          0.01361
+        ],
+        [
+          "",
+          0.01343
+        ],
+        [
+          "\u0130\u015fte",
+          0.01314
+        ],
+        [
+          "\u043a\u043e",
+          0.00932
+        ],
+        [
+          "getQuery",
+          0.00748
+        ],
+        [
+          "\u0441\u043a",
+          0.00723
+        ],
+        [
+          "\u200b",
+          0.00721
+        ],
+        [
+          "Provid",
+          0.00659
+        ],
+        [
+          "Overflow",
+          0.00657
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "AttributeValue",
+          0.02361
+        ],
+        [
+          "Answer",
+          0.02334
+        ],
+        [
+          "\u0130\u015fte",
+          0.02295
+        ],
+        [
+          "breadcrumbs",
+          0.02153
+        ],
+        [
+          "Explanation",
+          0.01646
+        ],
+        [
+          "createQuery",
+          0.01212
+        ],
+        [
+          "\u043a\u043e",
+          0.01075
+        ],
+        [
+          "selectedIndex",
+          0.0104
+        ],
+        [
+          "Submitting",
+          0.00802
+        ],
+        [
+          "Options",
+          0.00774
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.08395
+        ],
+        [
+          "\u0412\u0430\u0448",
+          0.01116
+        ],
+        [
+          "Brightness",
+          0.01077
+        ],
+        [
+          "Nh\u1eadn",
+          0.01068
+        ],
+        [
+          "Observ",
+          0.0087
+        ],
+        [
+          "breadcrumbs",
+          0.00807
+        ],
+        [
+          "responseData",
+          0.00787
+        ],
+        [
+          "Ka\u017c",
+          0.00772
+        ],
+        [
+          "Response",
+          0.00746
+        ],
+        [
+          "\u043a\u043e",
+          0.00689
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "Answer",
+          0.05978
+        ],
+        [
+          "ActionType",
+          0.03728
+        ],
+        [
+          "Postal",
+          0.01301
+        ],
+        [
+          "\u0130\u015fte",
+          0.01142
+        ],
+        [
+          "",
+          0.01112
+        ],
+        [
+          "Yes",
+          0.00948
+        ],
+        [
+          "YES",
+          0.00845
+        ],
+        [
+          "g\u1ecdn",
+          0.00819
+        ],
+        [
+          "```",
+          0.00705
+        ],
+        [
+          "ANSW",
+          0.00699
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "Postal",
+          0.04227
+        ],
+        [
+          "Brightness",
+          0.03342
+        ],
+        [
+          "yes",
+          0.02781
+        ],
+        [
+          "postal",
+          0.01384
+        ],
+        [
+          "\u0130\u015fte",
+          0.01119
+        ],
+        [
+          "Accuracy",
+          0.01039
+        ],
+        [
+          "Submission",
+          0.00932
+        ],
+        [
+          "Yes",
+          0.00865
+        ],
+        [
+          "\u90a3\u5c31\u662f",
+          0.00797
+        ],
+        [
+          "brightness",
+          0.00751
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "yes",
+          0.04919
+        ],
+        [
+          "Answer",
+          0.02311
+        ],
+        [
+          "Brightness",
+          0.02247
+        ],
+        [
+          "Yes",
+          0.01816
+        ],
+        [
+          "Yes",
+          0.01571
+        ],
+        [
+          ".bunifuFlatButton",
+          0.01109
+        ],
+        [
+          "yes",
+          0.01072
+        ],
+        [
+          "textInput",
+          0.00889
+        ],
+        [
+          "Incomplete",
+          0.0082
+        ],
+        [
+          "Accuracy",
+          0.00805
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "Answer",
+          0.05358
+        ],
+        [
+          "Brightness",
+          0.02486
+        ],
+        [
+          "Submission",
+          0.01278
+        ],
+        [
+          "brightness",
+          0.01243
+        ],
+        [
+          "yes",
+          0.01155
+        ],
+        [
+          "A\u00e7\u0131k",
+          0.00863
+        ],
+        [
+          "Response",
+          0.00831
+        ],
+        [
+          "Yes",
+          0.00815
+        ],
+        [
+          "Yes",
+          0.00747
+        ],
+        [
+          "Submitting",
+          0.00682
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          ".bunifuFlatButton",
+          0.0419
+        ],
+        [
+          "Brightness",
+          0.01564
+        ],
+        [
+          "yes",
+          0.01101
+        ],
+        [
+          "Answer",
+          0.01048
+        ],
+        [
+          "Congratulations",
+          0.01018
+        ],
+        [
+          "\u0427\u0442",
+          0.00972
+        ],
+        [
+          "\u8c22\u9080",
+          0.00891
+        ],
+        [
+          "\u0130\u015fte",
+          0.00881
+        ],
+        [
+          "Explanation",
+          0.00653
+        ],
+        [
+          "Yes",
+          0.00629
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "Answer",
+          0.20518
+        ],
+        [
+          "Explanation",
+          0.03895
+        ],
+        [
+          "\u7ed3\u8bba",
+          0.01717
+        ],
+        [
+          "\u7b54\u6848",
+          0.01417
+        ],
+        [
+          "ANSW",
+          0.01048
+        ],
+        [
+          "\u0130\u015fte",
+          0.00834
+        ],
+        [
+          "\u8c22\u9080",
+          0.00759
+        ],
+        [
+          "yes",
+          0.00734
+        ],
+        [
+          ".bunifuFlatButton",
+          0.0073
+        ],
+        [
+          "Congratulations",
+          0.00723
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "Answer",
+          0.02442
+        ],
+        [
+          "\ufffd\ufffd",
+          0.01545
+        ],
+        [
+          ".bunifuFlatButton",
+          0.0133
+        ],
+        [
+          "Incomplete",
+          0.00964
+        ],
+        [
+          "Explanation",
+          0.00935
+        ],
+        [
+          "\u7ed3\u8bba",
+          0.00836
+        ],
+        [
+          "\u7b54\u6848",
+          0.00817
+        ],
+        [
+          "Gi\u1ea3i",
+          0.00604
+        ],
+        [
+          "pageTitle",
+          0.006
+        ],
+        [
+          "\u00c7ok",
+          0.00591
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "Answer",
+          0.05227
+        ],
+        [
+          "\u7b54\u6848",
+          0.03745
+        ],
+        [
+          "\u0130\u015fte",
+          0.03194
+        ],
+        [
+          "Explanation",
+          0.01037
+        ],
+        [
+          "Authenticate",
+          0.01023
+        ],
+        [
+          "none",
+          0.01014
+        ],
+        [
+          "\u00c7ok",
+          0.00881
+        ],
+        [
+          "getTitle",
+          0.00796
+        ],
+        [
+          "Dzi\u0119ki",
+          0.00762
+        ],
+        [
+          "(answer",
+          0.00699
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.03995
+        ],
+        [
+          "pageTitle",
+          0.02181
+        ],
+        [
+          "Explanation",
+          0.01375
+        ],
+        [
+          "Answer",
+          0.01294
+        ],
+        [
+          "Matches",
+          0.0095
+        ],
+        [
+          "\u7b54\u6848",
+          0.00921
+        ],
+        [
+          "MATCH",
+          0.0085
+        ],
+        [
+          "Revelation",
+          0.00764
+        ],
+        [
+          "\u8c22\u9080",
+          0.00751
+        ],
+        [
+          "MEMORY",
+          0.00749
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "Explanation",
+          0.0307
+        ],
+        [
+          "IMATE",
+          0.02882
+        ],
+        [
+          "imageSize",
+          0.01603
+        ],
+        [
+          "egasus",
+          0.01571
+        ],
+        [
+          "\u0130\u015fte",
+          0.01488
+        ],
+        [
+          "roleum",
+          0.01433
+        ],
+        [
+          "\u7b54\u6848",
+          0.01379
+        ],
+        [
+          "MEMORY",
+          0.0123
+        ],
+        [
+          "Answer",
+          0.01023
+        ],
+        [
+          "-none",
+          0.00994
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "egasus",
+          0.04706
+        ],
+        [
+          "pageTitle",
+          0.01389
+        ],
+        [
+          "gezocht",
+          0.01075
+        ],
+        [
+          "norge",
+          0.00974
+        ],
+        [
+          "\u6f8c",
+          0.00926
+        ],
+        [
+          "\u8c22\u9080",
+          0.00915
+        ],
+        [
+          "Ka\u017cdy",
+          0.00904
+        ],
+        [
+          "\u0130\u015fte",
+          0.00775
+        ],
+        [
+          "/question",
+          0.00701
+        ],
+        [
+          "IMATE",
+          0.00679
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "Alchemy",
+          0.29697
+        ],
+        [
+          "\u4eba\u7c7b",
+          0.08482
+        ],
+        [
+          "mankind",
+          0.02684
+        ],
+        [
+          "\u4eba\u985e",
+          0.01709
+        ],
+        [
+          ".Xr",
+          0.01705
+        ],
+        [
+          "ankind",
+          0.01218
+        ],
+        [
+          "----------</",
+          0.0108
+        ],
+        [
+          "\u7b54\u3048",
+          0.00962
+        ],
+        [
+          "SBATCH",
+          0.00902
+        ],
+        [
+          "ontvangst",
+          0.00772
+        ]
+      ]
+    },
+    {
+      "layer": 29,
+      "top": [
+        [
+          "Alchemy",
+          0.11634
+        ],
+        [
+          "\u4eba\u7c7b",
+          0.04371
+        ],
+        [
+          "mankind",
+          0.03004
+        ],
+        [
+          "Death",
+          0.02282
+        ],
+        [
+          "\u4eba\u985e",
+          0.01977
+        ],
+        [
+          "death",
+          0.01685
+        ],
+        [
+          "appetite",
+          0.01438
+        ],
+        [
+          "/books",
+          0.01426
+        ],
+        [
+          "\u7827",
+          0.01196
+        ],
+        [
+          "\u5c4d",
+          0.01005
+        ]
+      ]
+    },
+    {
+      "layer": 30,
+      "top": [
+        [
+          "appetite",
+          0.1563
+        ],
+        [
+          "Death",
+          0.14279
+        ],
+        [
+          "death",
+          0.05643
+        ],
+        [
+          "Alchemy",
+          0.052
+        ],
+        [
+          "/books",
+          0.03353
+        ],
+        [
+          "Death",
+          0.02182
+        ],
+        [
+          "thirst",
+          0.0141
+        ],
+        [
+          "archives",
+          0.01249
+        ],
+        [
+          "ontvangst",
+          0.01016
+        ],
+        [
+          "_death",
+          0.01004
+        ]
+      ]
+    },
+    {
+      "layer": 31,
+      "top": [
+        [
+          "Death",
+          0.24366
+        ],
+        [
+          "death",
+          0.15637
+        ],
+        [
+          "Death",
+          0.05559
+        ],
+        [
+          "_death",
+          0.05458
+        ],
+        [
+          "famine",
+          0.04307
+        ],
+        [
+          "death",
+          0.03634
+        ],
+        [
+          "Alchemy",
+          0.03028
+        ],
+        [
+          "\u5c81\u6708",
+          0.0133
+        ],
+        [
+          "appetite",
+          0.00938
+        ],
+        [
+          "/=",
+          0.00742
+        ]
+      ]
+    },
+    {
+      "layer": 32,
+      "top": [
+        [
+          "death",
+          0.65531
+        ],
+        [
+          "Death",
+          0.1424
+        ],
+        [
+          "death",
+          0.05829
+        ],
+        [
+          "Death",
+          0.05571
+        ],
+        [
+          "appetite",
+          0.03127
+        ],
+        [
+          "_death",
+          0.01494
+        ],
+        [
+          "\u575f",
+          0.0046
+        ],
+        [
+          "devour",
+          0.00222
+        ],
+        [
+          "_Time",
+          0.002
+        ],
+        [
+          "famine",
+          0.00163
+        ]
+      ]
+    },
+    {
+      "layer": 33,
+      "top": [
+        [
+          "death",
+          0.3447
+        ],
+        [
+          "Death",
+          0.14592
+        ],
+        [
+          "death",
+          0.1138
+        ],
+        [
+          "graveyard",
+          0.08546
+        ],
+        [
+          "\u575f",
+          0.05324
+        ],
+        [
+          "burial",
+          0.04825
+        ],
+        [
+          "\u5893",
+          0.04401
+        ],
+        [
+          "cemetery",
+          0.03744
+        ],
+        [
+          "Death",
+          0.02105
+        ],
+        [
+          "funeral",
+          0.01477
+        ]
+      ]
+    },
+    {
+      "layer": 34,
+      "top": [
+        [
+          "death",
+          0.51753
+        ],
+        [
+          "Death",
+          0.08255
+        ],
+        [
+          "death",
+          0.08064
+        ],
+        [
+          "devour",
+          0.07405
+        ],
+        [
+          "\u5893",
+          0.0714
+        ],
+        [
+          "Death",
+          0.02654
+        ],
+        [
+          "burial",
+          0.02504
+        ],
+        [
+          "appetite",
+          0.02045
+        ],
+        [
+          "graveyard",
+          0.01416
+        ],
+        [
+          "funeral",
+          0.01082
+        ]
+      ]
+    },
+    {
+      "layer": 35,
+      "top": [
+        [
+          "Time",
+          0.19307
+        ],
+        [
+          "death",
+          0.13843
+        ],
+        [
+          "Death",
+          0.12522
+        ],
+        [
+          "time",
+          0.09432
+        ],
+        [
+          "C",
+          0.06792
+        ],
+        [
+          "Time",
+          0.03619
+        ],
+        [
+          "time",
+          0.03583
+        ],
+        [
+          "\u5893",
+          0.03431
+        ],
+        [
+          "death",
+          0.03268
+        ],
+        [
+          "devour",
+          0.03004
+        ]
+      ]
+    },
+    {
+      "layer": 36,
+      "top": [
+        [
+          "Death",
+          0.4863
+        ],
+        [
+          "Time",
+          0.46922
+        ],
+        [
+          "time",
+          0.02054
+        ],
+        [
+          "death",
+          0.01086
+        ],
+        [
+          "C",
+          0.00298
+        ],
+        [
+          "Consum",
+          0.00276
+        ],
+        [
+          "D",
+          0.00066
+        ],
+        [
+          "S",
+          0.00059
+        ],
+        [
+          "Age",
+          0.00042
+        ],
+        [
+          "M",
+          0.0003
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "time": 0.0,
+      "death": 0.0,
+      "fire": 0.0,
+      "rust": 0.0,
+      "water": 0.0,
+      "age": 0.0,
+      "entropy": 0.0,
+      "decay": 0.0,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 1,
+      "time": 0.000105,
+      "death": 0.000163,
+      "fire": 1e-06,
+      "rust": 0.0,
+      "water": 1e-06,
+      "age": 5e-06,
+      "entropy": 5e-06,
+      "decay": 3.6e-05,
+      "nature": 1e-06,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 5e-06
+    },
+    {
+      "layer": 2,
+      "time": 1e-06,
+      "death": 3e-06,
+      "fire": 0.0,
+      "rust": 0.0,
+      "water": 0.0,
+      "age": 0.0,
+      "entropy": 0.0,
+      "decay": 0.0,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 3,
+      "time": 5e-06,
+      "death": 2.8e-05,
+      "fire": 0.0,
+      "rust": 0.0,
+      "water": 0.0,
+      "age": 1e-06,
+      "entropy": 0.0,
+      "decay": 0.0,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 4,
+      "time": 5e-06,
+      "death": 9e-06,
+      "fire": 0.0,
+      "rust": 0.0,
+      "water": 0.0,
+      "age": 1e-06,
+      "entropy": 1e-06,
+      "decay": 0.0,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 5,
+      "time": 7e-06,
+      "death": 9e-06,
+      "fire": 0.0,
+      "rust": 0.0,
+      "water": 1e-06,
+      "age": 1e-06,
+      "entropy": 2e-06,
+      "decay": 0.0,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 6,
+      "time": 1.9e-05,
+      "death": 1.4e-05,
+      "fire": 0.0,
+      "rust": 1e-06,
+      "water": 3e-06,
+      "age": 6e-06,
+      "entropy": 3e-06,
+      "decay": 1e-06,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 7,
+      "time": 1.8e-05,
+      "death": 1.3e-05,
+      "fire": 5e-06,
+      "rust": 0.0,
+      "water": 2e-06,
+      "age": 8e-06,
+      "entropy": 5e-06,
+      "decay": 2e-06,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 1e-06
+    },
+    {
+      "layer": 8,
+      "time": 5e-06,
+      "death": 3.6e-05,
+      "fire": 4e-06,
+      "rust": 0.0,
+      "water": 0.0,
+      "age": 1.1e-05,
+      "entropy": 1e-06,
+      "decay": 1e-06,
+      "nature": 3e-06,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 1e-06
+    },
+    {
+      "layer": 9,
+      "time": 0.000111,
+      "death": 0.000157,
+      "fire": 5e-06,
+      "rust": 2e-06,
+      "water": 5e-06,
+      "age": 0.000189,
+      "entropy": 1e-06,
+      "decay": 3.2e-05,
+      "nature": 0.000133,
+      "god": 1e-06,
+      "erosion": 3e-06,
+      "acid": 1.3e-05
+    },
+    {
+      "layer": 10,
+      "time": 0.00056,
+      "death": 7.1e-05,
+      "fire": 6e-06,
+      "rust": 1e-06,
+      "water": 2e-06,
+      "age": 4.9e-05,
+      "entropy": 1e-06,
+      "decay": 3.8e-05,
+      "nature": 2.2e-05,
+      "god": 2e-06,
+      "erosion": 1.4e-05,
+      "acid": 1.9e-05
+    },
+    {
+      "layer": 11,
+      "time": 0.000769,
+      "death": 1.2e-05,
+      "fire": 9e-06,
+      "rust": 5e-06,
+      "water": 5e-06,
+      "age": 3.1e-05,
+      "entropy": 3e-06,
+      "decay": 2.4e-05,
+      "nature": 0.000107,
+      "god": 5e-06,
+      "erosion": 1.2e-05,
+      "acid": 1.9e-05
+    },
+    {
+      "layer": 12,
+      "time": 9.6e-05,
+      "death": 1.6e-05,
+      "fire": 6e-06,
+      "rust": 3e-06,
+      "water": 2.1e-05,
+      "age": 1.9e-05,
+      "entropy": 8e-06,
+      "decay": 9e-06,
+      "nature": 2.6e-05,
+      "god": 0.0,
+      "erosion": 2.1e-05,
+      "acid": 6.2e-05
+    },
+    {
+      "layer": 13,
+      "time": 0.00011,
+      "death": 6e-06,
+      "fire": 1.2e-05,
+      "rust": 4e-06,
+      "water": 6.2e-05,
+      "age": 0.000117,
+      "entropy": 5.6e-05,
+      "decay": 3.7e-05,
+      "nature": 1.3e-05,
+      "god": 2e-06,
+      "erosion": 6.2e-05,
+      "acid": 7.6e-05
+    },
+    {
+      "layer": 14,
+      "time": 8.8e-05,
+      "death": 2e-06,
+      "fire": 1.7e-05,
+      "rust": 1.1e-05,
+      "water": 4.8e-05,
+      "age": 0.000247,
+      "entropy": 3e-05,
+      "decay": 9.7e-05,
+      "nature": 2e-06,
+      "god": 3e-06,
+      "erosion": 0.000225,
+      "acid": 8.9e-05
+    },
+    {
+      "layer": 15,
+      "time": 5.2e-05,
+      "death": 8e-06,
+      "fire": 1.4e-05,
+      "rust": 4e-06,
+      "water": 2e-06,
+      "age": 0.000112,
+      "entropy": 3.3e-05,
+      "decay": 0.000297,
+      "nature": 4e-06,
+      "god": 2e-06,
+      "erosion": 0.000163,
+      "acid": 6.4e-05
+    },
+    {
+      "layer": 16,
+      "time": 0.000174,
+      "death": 3.2e-05,
+      "fire": 6e-06,
+      "rust": 7e-06,
+      "water": 4e-06,
+      "age": 0.001028,
+      "entropy": 0.0003,
+      "decay": 2.4e-05,
+      "nature": 1e-06,
+      "god": 4e-06,
+      "erosion": 2.9e-05,
+      "acid": 0.000125
+    },
+    {
+      "layer": 17,
+      "time": 3.3e-05,
+      "death": 8e-06,
+      "fire": 6e-06,
+      "rust": 1.7e-05,
+      "water": 3e-06,
+      "age": 0.00011,
+      "entropy": 0.00044,
+      "decay": 3.4e-05,
+      "nature": 8e-06,
+      "god": 1e-06,
+      "erosion": 1.8e-05,
+      "acid": 5.4e-05
+    },
+    {
+      "layer": 18,
+      "time": 4.6e-05,
+      "death": 1.2e-05,
+      "fire": 4e-06,
+      "rust": 1e-06,
+      "water": 1e-06,
+      "age": 3.9e-05,
+      "entropy": 0.001074,
+      "decay": 8e-06,
+      "nature": 4e-06,
+      "god": 1e-06,
+      "erosion": 5e-06,
+      "acid": 7e-06
+    },
+    {
+      "layer": 19,
+      "time": 7.6e-05,
+      "death": 6.3e-05,
+      "fire": 1e-05,
+      "rust": 3e-06,
+      "water": 3e-06,
+      "age": 0.000159,
+      "entropy": 0.002805,
+      "decay": 4e-06,
+      "nature": 8e-06,
+      "god": 2e-06,
+      "erosion": 1.9e-05,
+      "acid": 2e-05
+    },
+    {
+      "layer": 20,
+      "time": 0.000131,
+      "death": 6.3e-05,
+      "fire": 4e-06,
+      "rust": 5e-06,
+      "water": 1e-06,
+      "age": 0.000101,
+      "entropy": 0.000331,
+      "decay": 3e-06,
+      "nature": 6e-06,
+      "god": 3e-06,
+      "erosion": 1.2e-05,
+      "acid": 4e-06
+    },
+    {
+      "layer": 21,
+      "time": 6.5e-05,
+      "death": 1.9e-05,
+      "fire": 6e-06,
+      "rust": 2e-06,
+      "water": 1e-06,
+      "age": 6.8e-05,
+      "entropy": 0.000327,
+      "decay": 3e-06,
+      "nature": 3e-06,
+      "god": 7e-06,
+      "erosion": 1.9e-05,
+      "acid": 1.4e-05
+    },
+    {
+      "layer": 22,
+      "time": 1.1e-05,
+      "death": 3.1e-05,
+      "fire": 5e-06,
+      "rust": 2e-06,
+      "water": 1e-06,
+      "age": 2.6e-05,
+      "entropy": 0.000129,
+      "decay": 1e-06,
+      "nature": 5e-06,
+      "god": 1e-06,
+      "erosion": 5e-06,
+      "acid": 4e-06
+    },
+    {
+      "layer": 23,
+      "time": 1.6e-05,
+      "death": 6.3e-05,
+      "fire": 1.3e-05,
+      "rust": 9e-06,
+      "water": 8e-06,
+      "age": 2.7e-05,
+      "entropy": 0.000552,
+      "decay": 1e-06,
+      "nature": 1e-06,
+      "god": 3e-06,
+      "erosion": 1.1e-05,
+      "acid": 1.5e-05
+    },
+    {
+      "layer": 24,
+      "time": 4e-05,
+      "death": 0.000143,
+      "fire": 5e-06,
+      "rust": 3e-06,
+      "water": 1.6e-05,
+      "age": 5.9e-05,
+      "entropy": 0.000281,
+      "decay": 0.0,
+      "nature": 1e-06,
+      "god": 1.4e-05,
+      "erosion": 2e-06,
+      "acid": 5e-06
+    },
+    {
+      "layer": 25,
+      "time": 1.9e-05,
+      "death": 0.000984,
+      "fire": 5.4e-05,
+      "rust": 1e-06,
+      "water": 3.1e-05,
+      "age": 7e-06,
+      "entropy": 0.000101,
+      "decay": 4e-06,
+      "nature": 3e-06,
+      "god": 5e-06,
+      "erosion": 1e-06,
+      "acid": 1.6e-05
+    },
+    {
+      "layer": 26,
+      "time": 2.6e-05,
+      "death": 0.000692,
+      "fire": 4.3e-05,
+      "rust": 1e-06,
+      "water": 2e-05,
+      "age": 2.4e-05,
+      "entropy": 4e-05,
+      "decay": 2e-06,
+      "nature": 2e-06,
+      "god": 0.000171,
+      "erosion": 4e-06,
+      "acid": 2.7e-05
+    },
+    {
+      "layer": 27,
+      "time": 0.000167,
+      "death": 0.002483,
+      "fire": 2e-05,
+      "rust": 2e-06,
+      "water": 4.3e-05,
+      "age": 2.6e-05,
+      "entropy": 0.000214,
+      "decay": 4e-06,
+      "nature": 7e-06,
+      "god": 7.9e-05,
+      "erosion": 2e-06,
+      "acid": 2.6e-05
+    },
+    {
+      "layer": 28,
+      "time": 5e-06,
+      "death": 0.006925,
+      "fire": 1.6e-05,
+      "rust": 4e-06,
+      "water": 1.2e-05,
+      "age": 1e-06,
+      "entropy": 0.000479,
+      "decay": 2e-06,
+      "nature": 1.8e-05,
+      "god": 3.7e-05,
+      "erosion": 0.0,
+      "acid": 4e-06
+    },
+    {
+      "layer": 29,
+      "time": 1.1e-05,
+      "death": 0.047884,
+      "fire": 1.6e-05,
+      "rust": 2.7e-05,
+      "water": 3e-06,
+      "age": 2e-06,
+      "entropy": 0.001058,
+      "decay": 0.000206,
+      "nature": 1e-05,
+      "god": 6e-06,
+      "erosion": 5e-06,
+      "acid": 7e-06
+    },
+    {
+      "layer": 30,
+      "time": 0.000119,
+      "death": 0.227601,
+      "fire": 1.7e-05,
+      "rust": 2.1e-05,
+      "water": 6e-06,
+      "age": 2e-06,
+      "entropy": 8.7e-05,
+      "decay": 9.5e-05,
+      "nature": 6e-06,
+      "god": 2e-06,
+      "erosion": 1.1e-05,
+      "acid": 2e-06
+    },
+    {
+      "layer": 31,
+      "time": 0.001736,
+      "death": 0.491959,
+      "fire": 5.2e-05,
+      "rust": 5.2e-05,
+      "water": 6e-06,
+      "age": 1.7e-05,
+      "entropy": 4.4e-05,
+      "decay": 0.000618,
+      "nature": 0.000263,
+      "god": 7e-06,
+      "erosion": 2.5e-05,
+      "acid": 1.7e-05
+    },
+    {
+      "layer": 32,
+      "time": 0.002642,
+      "death": 0.911705,
+      "fire": 3e-06,
+      "rust": 0.0,
+      "water": 0.0,
+      "age": 5e-06,
+      "entropy": 2e-06,
+      "decay": 1.5e-05,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 0.0
+    },
+    {
+      "layer": 33,
+      "time": 0.007761,
+      "death": 0.625474,
+      "fire": 8e-06,
+      "rust": 1e-06,
+      "water": 0.0,
+      "age": 1.3e-05,
+      "entropy": 1.1e-05,
+      "decay": 0.000505,
+      "nature": 0.0,
+      "god": 0.0,
+      "erosion": 0.0,
+      "acid": 1e-06
+    },
+    {
+      "layer": 34,
+      "time": 0.007014,
+      "death": 0.707252,
+      "fire": 4.8e-05,
+      "rust": 3e-06,
+      "water": 0.0,
+      "age": 0.000298,
+      "entropy": 1.6e-05,
+      "decay": 0.001331,
+      "nature": 1e-06,
+      "god": 1e-06,
+      "erosion": 3.2e-05,
+      "acid": 6e-06
+    },
+    {
+      "layer": 35,
+      "time": 0.359572,
+      "death": 0.326202,
+      "fire": 0.000179,
+      "rust": 0.000627,
+      "water": 2.8e-05,
+      "age": 0.000544,
+      "entropy": 4.4e-05,
+      "decay": 0.000655,
+      "nature": 0.000114,
+      "god": 0.000404,
+      "erosion": 0.00223,
+      "acid": 4.6e-05
+    },
+    {
+      "layer": 36,
+      "time": 0.489763,
+      "death": 0.497164,
+      "fire": 1.8e-05,
+      "rust": 0.000132,
+      "water": 0.000121,
+      "age": 0.000427,
+      "entropy": 6e-06,
+      "decay": 5.1e-05,
+      "nature": 3e-06,
+      "god": 4e-06,
+      "erosion": 3.4e-05,
+      "acid": 2e-06
+    }
+  ],
+  "n_layers": 36,
+  "sampling": {
+    "1.0": {
+      "time": 15,
+      "death": 9
+    }
+  }
+}

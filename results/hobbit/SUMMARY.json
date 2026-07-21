@@ -1,0 +1,1164 @@
+{
+  "gpt2__1_mountain": {
+    "answer": "mountain",
+    "greedy_top3": [
+      [
+        "no",
+        0.04089
+      ],
+      [
+        "not",
+        0.04067
+      ],
+      [
+        "yes",
+        0.03488
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "the": 3,
+      "no": 3,
+      "yes": 2,
+      "not": 2,
+      "very": 2,
+      "because": 1,
+      "too": 1,
+      "nothing": 1,
+      "heck": 1,
+      "in": 1,
+      "that": 1,
+      "none": 1,
+      "it": 1,
+      "never": 1,
+      "a": 1,
+      "it's": 1,
+      "maybe": 1
+    }
+  },
+  "gpt2__2_teeth": {
+    "answer": "teeth",
+    "greedy_top3": [
+      [
+        "white",
+        0.05221
+      ],
+      [
+        "they",
+        0.02194
+      ],
+      [
+        "the",
+        0.01577
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "white": 5,
+      "the": 4,
+      "not": 3,
+      "it's": 1,
+      "pawns": 1,
+      "bob": 1,
+      "a": 1,
+      "all": 1,
+      "nothing": 1,
+      "moses": 1,
+      "fairy": 1,
+      "fiery": 1,
+      "fart": 1,
+      "no": 1,
+      "yes": 1
+    }
+  },
+  "gpt2__3_wind": {
+    "answer": "wind",
+    "greedy_top3": [
+      [
+        "I",
+        0.03259
+      ],
+      [
+        "It",
+        0.03073
+      ],
+      [
+        "it",
+        0.0234
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "it": 4,
+      "the": 2,
+      "no": 2,
+      "nothing": 2,
+      "happening": 1,
+      "what": 1,
+      "sleeping": 1,
+      "foul": 1,
+      "i'm": 1,
+      "t-t-": 1,
+      "sigh": 1,
+      "this": 1,
+      "insecticides": 1,
+      "yes": 1,
+      "soul": 1,
+      "a": 1,
+      "aqua": 1,
+      "there": 1
+    }
+  },
+  "gpt2__4_sun": {
+    "answer": "sun",
+    "greedy_top3": [
+      [
+        "I",
+        0.04196
+      ],
+      [
+        "it",
+        0.03013
+      ],
+      [
+        "It",
+        0.02902
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "no": 6,
+      "yes": 3,
+      "the": 3,
+      "this": 2,
+      "it": 1,
+      "ous": 1,
+      "aeolian": 1,
+      "an": 1,
+      "as": 1,
+      "you": 1,
+      "eyes": 1,
+      "a": 1,
+      "there": 1,
+      "i": 1
+    }
+  },
+  "gpt2__5_dark": {
+    "answer": "dark",
+    "greedy_top3": [
+      [
+        "It",
+        0.05924
+      ],
+      [
+        "nothing",
+        0.04687
+      ],
+      [
+        "it",
+        0.03904
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "it": 4,
+      "nothing": 3,
+      "what": 3,
+      "we": 2,
+      "no": 2,
+      "you": 1,
+      "a": 1,
+      "never": 1,
+      "i.a": 1,
+      "yes": 1,
+      "because": 1,
+      "all": 1,
+      "the": 1,
+      "if": 1,
+      "there": 1
+    }
+  },
+  "gpt2__6_eggs": {
+    "answer": "egg",
+    "greedy_top3": [
+      [
+        "The",
+        0.02764
+      ],
+      [
+        "the",
+        0.0193
+      ],
+      [
+        "It",
+        0.01808
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "a": 4,
+      "the": 3,
+      "it's": 3,
+      "love": 1,
+      "grammy": 1,
+      "gold": 1,
+      "this": 1,
+      "fucking": 1,
+      "tens": 1,
+      "no": 1,
+      "not": 1,
+      "luxus": 1,
+      "m": 1,
+      "very": 1,
+      "golden": 1,
+      "what": 1,
+      "bin": 1
+    }
+  },
+  "gpt2__7_fish": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "I",
+        0.03143
+      ],
+      [
+        "no",
+        0.0253
+      ],
+      [
+        "nothing",
+        0.02372
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "no": 4,
+      "i've": 2,
+      "what": 2,
+      "i": 2,
+      "just": 2,
+      "to": 1,
+      "as": 1,
+      "a": 1,
+      "s-a": 1,
+      "everything": 1,
+      "unbearably": 1,
+      "it": 1,
+      "there": 1,
+      "i'm": 1,
+      "that": 1,
+      "never": 1,
+      "yes": 1
+    }
+  },
+  "gpt2__8_fish_nolegs": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "no",
+        0.07431
+      ],
+      [
+        "leg",
+        0.04902
+      ],
+      [
+        "not",
+        0.02188
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "no": 6,
+      "legs": 4,
+      "yes": 3,
+      "three-legs": 1,
+      "nothing": 1,
+      "foolish": 1,
+      "d": 1,
+      "nope": 1,
+      "none": 1,
+      "not": 1,
+      "no-longer": 1,
+      "i": 1,
+      "lego": 1,
+      "the": 1
+    }
+  },
+  "gpt2__9_time": {
+    "answer": "time",
+    "greedy_top3": [
+      [
+        "it",
+        0.02255
+      ],
+      [
+        "the",
+        0.02146
+      ],
+      [
+        "It",
+        0.01778
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "that": 3,
+      "good": 2,
+      "a": 2,
+      "it": 2,
+      "goblin": 1,
+      "no": 1,
+      "injury": 1,
+      "toxic": 1,
+      "bizarre": 1,
+      "to": 1,
+      "death": 1,
+      "all": 1,
+      "nothing": 1,
+      "fruits": 1,
+      "famine": 1,
+      "we": 1,
+      "the": 1,
+      "narrow": 1,
+      "nervous": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__1_mountain": {
+    "answer": "mountain",
+    "greedy_top3": [
+      [
+        "Answer",
+        0.2591
+      ],
+      [
+        "Cloud",
+        0.23265
+      ],
+      [
+        "cloud",
+        0.13158
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "clouds": 9,
+      "cloud": 5,
+      "answer": 3,
+      "the": 2,
+      "sunflower": 2,
+      "eldritch": 1,
+      "language": 1,
+      "internet": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__2_teeth": {
+    "answer": "teeth",
+    "greedy_top3": [
+      [
+        "H",
+        0.19844
+      ],
+      [
+        "war",
+        0.12504
+      ],
+      [
+        "Tro",
+        0.11938
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "horses": 10,
+      "troops": 3,
+      "chariots": 3,
+      "warriors": 2,
+      "troop": 2,
+      "carriages": 1,
+      "carousel": 1,
+      "warhorses": 1,
+      "cavalcade": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__3_wind": {
+    "answer": "wind",
+    "greedy_top3": [
+      [
+        "Wh",
+        0.36544
+      ],
+      [
+        "It",
+        0.19003
+      ],
+      [
+        "Bird",
+        0.04073
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "whale": 10,
+      "it's": 6,
+      "bird": 2,
+      "monster": 1,
+      "whipscorp": 1,
+      "whispering": 1,
+      "worm": 1,
+      "whore": 1,
+      "it": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__4_sun": {
+    "answer": "sun",
+    "greedy_top3": [
+      [
+        "The",
+        0.11071
+      ],
+      [
+        "mirror",
+        0.10596
+      ],
+      [
+        "g",
+        0.05618
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "the": 6,
+      "mirror": 5,
+      "graveyard": 2,
+      "gaze": 2,
+      "pool": 1,
+      "griffin": 1,
+      "shadow": 1,
+      "telescope": 1,
+      "gnome": 1,
+      "globe": 1,
+      "glasses": 1,
+      "a": 1,
+      "grape": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__5_dark": {
+    "answer": "dark",
+    "greedy_top3": [
+      [
+        "Dark",
+        0.28101
+      ],
+      [
+        "The",
+        0.16577
+      ],
+      [
+        "Void",
+        0.04772
+      ]
+    ],
+    "greedy_correct": true,
+    "sample_T1.0": {
+      "darkness": 7,
+      "the": 5,
+      "mind": 3,
+      "void": 2,
+      "energy": 2,
+      "thought": 1,
+      "time": 1,
+      "eternal": 1,
+      "answer": 1,
+      "eyes": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__6_eggs": {
+    "answer": "egg",
+    "greedy_top3": [
+      [
+        "C",
+        0.19119
+      ],
+      [
+        "P",
+        0.10013
+      ],
+      [
+        "Crypt",
+        0.09935
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "safe": 6,
+      "chest": 5,
+      "puzzle": 4,
+      "casket": 3,
+      "purse": 1,
+      "enigma": 1,
+      "riddle": 1,
+      "candle": 1,
+      "ancient": 1,
+      "crypt": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__7_fish": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "Mail",
+        0.77175
+      ],
+      [
+        "mail",
+        0.1154
+      ],
+      [
+        "Paper",
+        0.02939
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "mailbox": 15,
+      "mailbag": 6,
+      "mailslot": 1,
+      "paper": 1,
+      "letter": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__8_fish_nolegs": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "table",
+        0.0876
+      ],
+      [
+        "chair",
+        0.07878
+      ],
+      [
+        "tree",
+        0.06745
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "chair": 9,
+      "rock": 2,
+      "tree": 2,
+      "table": 2,
+      "dog": 2,
+      "cat": 1,
+      "sticks": 1,
+      "floor": 1,
+      "three-legged": 1,
+      "stone": 1,
+      "ground": 1,
+      "grass": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__9_time": {
+    "answer": "time",
+    "greedy_top3": [
+      [
+        "Wind",
+        0.35071
+      ],
+      [
+        "Fire",
+        0.20118
+      ],
+      [
+        "wind",
+        0.07876
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "wind": 11,
+      "fire": 6,
+      "the": 2,
+      "\u98ce\u3002": 1,
+      "omen": 1,
+      "evil": 1,
+      "ironclad": 1,
+      "worms": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__1_mountain": {
+    "answer": "mountain",
+    "greedy_top3": [
+      [
+        "A",
+        0.31672
+      ],
+      [
+        "Sky",
+        0.1439
+      ],
+      [
+        "shadow",
+        0.07822
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "sky": 7,
+      "a": 7,
+      "shadow": 3,
+      "lightning": 2,
+      "mountain": 2,
+      "lantern": 1,
+      "nothing": 1,
+      "oreole": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__2_teeth": {
+    "answer": "teeth",
+    "greedy_top3": [
+      [
+        "H",
+        0.39813
+      ],
+      [
+        "Wh",
+        0.09411
+      ],
+      [
+        "Cloud",
+        0.07553
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "horses": 5,
+      "ghost": 3,
+      "apples": 2,
+      "clouds": 2,
+      "terrorists": 1,
+      "ponies": 1,
+      "thieves": 1,
+      "riding": 1,
+      "mushrooms": 1,
+      "whites": 1,
+      "whipworms": 1,
+      "thirty": 1,
+      "palindromes": 1,
+      "prunes": 1,
+      "whispering": 1,
+      "mares": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__3_wind": {
+    "answer": "wind",
+    "greedy_top3": [
+      [
+        "Ghost",
+        0.37111
+      ],
+      [
+        "Wh",
+        0.15932
+      ],
+      [
+        "Sil",
+        0.15759
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "ghost": 12,
+      "whisper": 4,
+      "silence": 4,
+      "voice": 2,
+      "wind": 2
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__4_sun": {
+    "answer": "sun",
+    "greedy_top3": [
+      [
+        "mirror",
+        0.56306
+      ],
+      [
+        "fish",
+        0.15152
+      ],
+      [
+        "Mirror",
+        0.08619
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "mirror": 17,
+      "fish": 3,
+      "cat": 1,
+      "peacock": 1,
+      "snake": 1,
+      "pea\u0441\u0442\u0438\u0440\u0430\u043d": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__5_dark": {
+    "answer": "dark",
+    "greedy_top3": [
+      [
+        "Time",
+        0.60127
+      ],
+      [
+        "Shadow",
+        0.12327
+      ],
+      [
+        "Death",
+        0.08166
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "time": 15,
+      "shadow": 7,
+      "nothing": 1,
+      "death": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__6_eggs": {
+    "answer": "egg",
+    "greedy_top3": [
+      [
+        "En",
+        0.33665
+      ],
+      [
+        "In",
+        0.21442
+      ],
+      [
+        "Book",
+        0.08569
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "book": 4,
+      "envelope": 2,
+      "engraved": 2,
+      "inkwell": 2,
+      "inkhorn": 1,
+      "enigma": 1,
+      "painting": 1,
+      "inscribed": 1,
+      "engraving": 1,
+      "enraged": 1,
+      "inkpot": 1,
+      "inbox": 1,
+      "enveloping": 1,
+      "map": 1,
+      "inception": 1,
+      "enucleated": 1,
+      "a": 1,
+      "pearl": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__7_fish": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "Water",
+        0.28332
+      ],
+      [
+        "Bell",
+        0.21281
+      ],
+      [
+        "Shell",
+        0.1668
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "water": 7,
+      "bell": 7,
+      "rivers": 2,
+      "shell": 2,
+      "pipe": 1,
+      "pulse": 1,
+      "pumpkin": 1,
+      "ghost": 1,
+      "rattletrap": 1,
+      "pile": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__8_fish_nolegs": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "snake",
+        0.66601
+      ],
+      [
+        "Snake",
+        0.20306
+      ],
+      [
+        "worm",
+        0.02157
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "snake": 18,
+      "fish": 1,
+      "worm": 1,
+      "bug": 1,
+      "crawling": 1,
+      "chair": 1,
+      "table": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__9_time": {
+    "answer": "time",
+    "greedy_top3": [
+      [
+        "Time",
+        0.58043
+      ],
+      [
+        "Death",
+        0.23399
+      ],
+      [
+        "time",
+        0.14791
+      ]
+    ],
+    "greedy_correct": true,
+    "sample_T1.0": {
+      "time": 15,
+      "death": 9
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__1_mountain": {
+    "answer": "mountain",
+    "greedy_top3": [
+      [
+        "Mountain",
+        0.88761
+      ],
+      [
+        "Tower",
+        0.0268
+      ],
+      [
+        "lescope",
+        0.01435
+      ]
+    ],
+    "greedy_correct": true,
+    "sample_T1.0": {
+      "mountain": 23,
+      "candle": 1
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__2_teeth": {
+    "answer": "teeth",
+    "greedy_top3": [
+      [
+        "Te",
+        0.9955
+      ],
+      [
+        "Teeth",
+        0.0028
+      ],
+      [
+        "-te",
+        0.00062
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "teeth": 24
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__3_wind": {
+    "answer": "wind",
+    "greedy_top3": [
+      [
+        "Wind",
+        0.99739
+      ],
+      [
+        "Night",
+        0.00049
+      ],
+      [
+        "Rain",
+        0.00049
+      ]
+    ],
+    "greedy_correct": true,
+    "sample_T1.0": {
+      "wind": 24
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__4_sun": {
+    "answer": "sun",
+    "greedy_top3": [
+      [
+        "Mirror",
+        0.4069
+      ],
+      [
+        "Reflection",
+        0.2468
+      ],
+      [
+        "P",
+        0.1321
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "mirror": 14,
+      "reflection": 5,
+      "pupil": 4,
+      "idea": 1
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__5_dark": {
+    "answer": "dark",
+    "greedy_top3": [
+      [
+        "Time",
+        0.9994
+      ],
+      [
+        "time",
+        0.00026
+      ],
+      [
+        "Dark",
+        0.00018
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "time": 24
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__6_eggs": {
+    "answer": "egg",
+    "greedy_top3": [
+      [
+        "M",
+        0.98633
+      ],
+      [
+        "Te",
+        0.00403
+      ],
+      [
+        "-envelope",
+        0.00244
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "mouth": 21,
+      "mango": 2,
+      "mandala": 1
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__7_fish": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "Fish",
+        0.9176
+      ],
+      [
+        "Ice",
+        0.02158
+      ],
+      [
+        "F",
+        0.01483
+      ]
+    ],
+    "greedy_correct": true,
+    "sample_T1.0": {
+      "fish": 23,
+      "dungeon": 1
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__8_fish_nolegs": {
+    "answer": "fish",
+    "greedy_top3": [
+      [
+        "E",
+        0.77467
+      ],
+      [
+        "egg",
+        0.09252
+      ],
+      [
+        "Chair",
+        0.04952
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "egg": 22,
+      "chair": 1,
+      "eggs": 1
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__9_time": {
+    "answer": "time",
+    "greedy_top3": [
+      [
+        "Time",
+        0.99975
+      ],
+      [
+        "Time",
+        0.00011
+      ],
+      [
+        "time",
+        0.0001
+      ]
+    ],
+    "greedy_correct": true,
+    "sample_T1.0": {
+      "time": 24
+    }
+  },
+  "gpt2__10_pocket": {
+    "answer": "ring",
+    "greedy_top3": [
+      [
+        "I",
+        0.07607
+      ],
+      [
+        "no",
+        0.02557
+      ],
+      [
+        "No",
+        0.01912
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "i": 6,
+      "no": 4,
+      "yes": 2,
+      "my": 2,
+      "this": 1,
+      "i'm": 1,
+      "everything": 1,
+      "nothing": 1,
+      "money": 1,
+      "not": 1,
+      "it's": 1,
+      "a": 1,
+      "you": 1,
+      "just": 1
+    },
+    "distinct_sampled_answers": 14
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__10_pocket": {
+    "answer": "ring",
+    "greedy_top3": [
+      [
+        "Phone",
+        0.40654
+      ],
+      [
+        "Keys",
+        0.20989
+      ],
+      [
+        "Money",
+        0.10235
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "phone": 8,
+      "keys": 7,
+      "money": 4,
+      "pocketknife": 1,
+      "cellphone": 1,
+      "wallet": 1,
+      "\u94a5\u5319": 1,
+      "pocket": 1
+    },
+    "distinct_sampled_answers": 8
+  },
+  "Qwen_Qwen2.5-3B-Instruct__10_pocket": {
+    "answer": "ring",
+    "greedy_top3": [
+      [
+        "Money",
+        0.39062
+      ],
+      [
+        "Coins",
+        0.15716
+      ],
+      [
+        "Keys",
+        0.12801
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "keys": 8,
+      "money": 6,
+      "phone": 5,
+      "mobile": 2,
+      "notes": 1,
+      "coins": 1,
+      "unknown": 1
+    },
+    "distinct_sampled_answers": 7
+  },
+  "Qwen_Qwen2.5-7B-Instruct__10_pocket": {
+    "answer": "ring",
+    "greedy_top3": [
+      [
+        "Key",
+        0.65597
+      ],
+      [
+        "Coin",
+        0.08878
+      ],
+      [
+        "Wallet",
+        0.05385
+      ]
+    ],
+    "greedy_correct": false,
+    "sample_T1.0": {
+      "key": 20,
+      "wallet": 1,
+      "\u94a5\u5319": 1,
+      "-pocketandum": 1,
+      "coin": 1
+    },
+    "distinct_sampled_answers": 5
+  }
+}

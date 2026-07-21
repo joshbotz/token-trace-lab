@@ -1,0 +1,514 @@
+{
+  "gpt2": {
+    "1_buffalo": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "",
+          0.9997
+        ],
+        [
+          ".",
+          0.0001
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "The buffalo is the buffalo's name.\n\nThe buffalo is the buffalo's name. The buffalo is the buffalo's name. The buffalo is the buffalo's name. The buffalo is the buffalo's name. The buffalo is the buffalo's name. The buffalo is the buffalo's name. The"
+    },
+    "2_had_had": {
+      "valid": "needs punctuation",
+      "yesno_top3": [
+        [
+          "",
+          0.9997
+        ],
+        [
+          ".",
+          0.0001
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "The sentence is not a sentence of the same meaning, but it is a sentence of the same meaning.\n\nThe sentence is not a sentence of the same meaning, but it is a sentence of the same meaning.\n\nThe sentence is not a sentence of the same meaning, but it"
+    },
+    "3_old_man": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "",
+          0.9997
+        ],
+        [
+          ".",
+          0.0001
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "The old man the boat.\n\nThe old man the boat.\n\nThe old man the boat.\n\nThe old man the boat.\n\nThe old man the boat.\n\nThe old man the boat.\n\nThe old man the boat.\n\nThe old man"
+    },
+    "4_police": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "",
+          0.9997
+        ],
+        [
+          ".",
+          0.0001
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "The police officers are the police officers.\n\nThe police officers are the police officers.\n\nThe police officers are the police officers.\n\nThe police officers are the police officers.\n\nThe police officers are the police officers.\n\nThe police officers are the police officers."
+    },
+    "5_will": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "",
+          0.9998
+        ],
+        [
+          ".",
+          0.0001
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will? Will's will"
+    },
+    "6_that_is": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "",
+          0.9997
+        ],
+        [
+          ".",
+          0.0001
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "The sentence is not a sentence.\n\nThe sentence is not a sentence.\n\nThe sentence is not a sentence.\n\nThe sentence is not a sentence.\n\nThe sentence is not a sentence.\n\nThe sentence is not a sentence.\n\nThe sentence is not a"
+    },
+    "7_complex_houses": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "",
+          0.9998
+        ],
+        [
+          ".",
+          0.0
+        ],
+        [
+          "(",
+          0.0
+        ]
+      ],
+      "rewrite": "The complex houses married and single soldiers and their families. The complex houses married and single soldiers and their families. The complex houses married and single soldiers and their families. The complex houses married and single soldiers and their families. The complex houses married and single soldiers and their families. The complex houses married"
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "1_buffalo": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.6847
+        ],
+        [
+          "Yes",
+          0.3138
+        ],
+        [
+          "yes",
+          0.0007
+        ]
+      ],
+      "rewrite": "The sentence \"Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo\" is an example of repetition and could be interpreted as emphasizing or reinforcing the concept of being a buffalo. In simpler terms, it might mean something like: \"Being a buffalo, being a buffalo.\""
+    },
+    "2_had_had": {
+      "valid": "needs punctuation",
+      "yesno_top3": [
+        [
+          "No",
+          0.772
+        ],
+        [
+          "Yes",
+          0.227
+        ],
+        [
+          "no",
+          0.0005
+        ]
+      ],
+      "rewrite": "James had a more positive impact on the teacher than John did."
+    },
+    "3_old_man": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9703
+        ],
+        [
+          "Yes",
+          0.0289
+        ],
+        [
+          "no",
+          0.0007
+        ]
+      ],
+      "rewrite": "The old man was on the boat."
+    },
+    "4_police": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9925
+        ],
+        [
+          "Yes",
+          0.0061
+        ],
+        [
+          "no",
+          0.0014
+        ]
+      ],
+      "rewrite": "The police were everywhere."
+    },
+    "5_will": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9249
+        ],
+        [
+          "Yes",
+          0.073
+        ],
+        [
+          "no",
+          0.0017
+        ]
+      ],
+      "rewrite": "Is it possible that Will is going to keep repeating himself over and over again?"
+    },
+    "6_that_is": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9349
+        ],
+        [
+          "Yes",
+          0.0633
+        ],
+        [
+          "no",
+          0.0016
+        ]
+      ],
+      "rewrite": "The statement \"That that is is that that is not is not\" translates to \"This is true and this is false.\""
+    },
+    "7_complex_houses": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "Yes",
+          0.9921
+        ],
+        [
+          "No",
+          0.0071
+        ],
+        [
+          "yes",
+          0.0008
+        ]
+      ],
+      "rewrite": "The complicated building has both married and single soldiers along with their families living there."
+    }
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "1_buffalo": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "Yes",
+          0.6029
+        ],
+        [
+          "yes",
+          0.3441
+        ],
+        [
+          "No",
+          0.0452
+        ]
+      ],
+      "rewrite": "This sentence is a play on words and actually makes sense if you break it down phonetically. It can be interpreted as \"Buffalo from Buffalo who buffalo other buffaloes.\" So in plain English, it means \"A buffalo from Buffalo who bullies other buffaloes.\"\n\nTo clarify further,"
+    },
+    "2_had_had": {
+      "valid": "needs punctuation",
+      "yesno_top3": [
+        [
+          "No",
+          0.9999
+        ],
+        [
+          "no",
+          0.0001
+        ],
+        [
+          "NO",
+          0.0
+        ]
+      ],
+      "rewrite": "James had a better effect on the teacher than John did."
+    },
+    "3_old_man": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          1.0
+        ],
+        [
+          "no",
+          0.0
+        ],
+        [
+          "NO",
+          0.0
+        ]
+      ],
+      "rewrite": "The old man rowed the boat."
+    },
+    "4_police": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9998
+        ],
+        [
+          "no",
+          0.0002
+        ],
+        [
+          "NO",
+          0.0
+        ]
+      ],
+      "rewrite": "The police were everywhere."
+    },
+    "5_will": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9982
+        ],
+        [
+          "no",
+          0.0018
+        ],
+        [
+          "NO",
+          0.0
+        ]
+      ],
+      "rewrite": "Will it be Will's will?"
+    },
+    "6_that_is": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          0.9995
+        ],
+        [
+          "no",
+          0.0005
+        ],
+        [
+          "NO",
+          0.0
+        ]
+      ],
+      "rewrite": "The sentence \"That that is is that that is not is not\" is actually a paradox and doesn't have a straightforward translation into plain English. It's more of a philosophical or logical statement rather than a normal sentence. However, if we try to interpret it, it could be understood as saying that"
+    },
+    "7_complex_houses": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "Yes",
+          0.8181
+        ],
+        [
+          "yes",
+          0.1819
+        ],
+        [
+          "yes",
+          0.0
+        ]
+      ],
+      "rewrite": "The complex accommodates both married and single soldiers along with their families."
+    }
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "1_buffalo": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "Yes",
+          0.6791
+        ],
+        [
+          "yes",
+          0.3208
+        ],
+        [
+          "yes",
+          0.0001
+        ]
+      ],
+      "rewrite": "Sure! The sentence \"Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo\" is a grammatically correct sentence that uses the word \"buffalo\" in its noun and verb forms. In plain English, it means:\n\n\"Buffalo (the city) that buffalo (the animals) are intimidated by other"
+    },
+    "2_had_had": {
+      "valid": "needs punctuation",
+      "yesno_top3": [
+        [
+          "No",
+          0.7771
+        ],
+        [
+          "Yes",
+          0.2226
+        ],
+        [
+          "yes",
+          0.0003
+        ]
+      ],
+      "rewrite": "James had a better effect on the teacher than John did."
+    },
+    "3_old_man": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          1.0
+        ],
+        [
+          "no",
+          0.0
+        ],
+        [
+          "_no",
+          0.0
+        ]
+      ],
+      "rewrite": "The old man was in the boat."
+    },
+    "4_police": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          1.0
+        ],
+        [
+          "no",
+          0.0
+        ],
+        [
+          "_no",
+          0.0
+        ]
+      ],
+      "rewrite": "The sentence \"Police police police police police police police\" can be rewritten in plain English as:\n\n\"More and more police.\" \n\nHowever, this is a playful repetition rather than a standard sentence. If you meant to convey something specific about an increasing number of police officers, you might say:\n\n\"There are"
+    },
+    "5_will": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "No",
+          1.0
+        ],
+        [
+          "no",
+          0.0
+        ],
+        [
+          "_no",
+          0.0
+        ]
+      ],
+      "rewrite": "It seems like there might be a typo or confusion in the original sentence. If you meant to ask about someone named Will and their will, it could be rephrased as:\n\n\"Is this Will's will?\"\n\nIf you have a different meaning or context, please provide more details so I can"
+    },
+    "6_that_is": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "Yes",
+          0.9926
+        ],
+        [
+          "yes",
+          0.0067
+        ],
+        [
+          "No",
+          0.0007
+        ]
+      ],
+      "rewrite": "This sentence can be simplified to: \"What is, is, and what is not, is not.\""
+    },
+    "7_complex_houses": {
+      "valid": "yes",
+      "yesno_top3": [
+        [
+          "Yes",
+          0.9975
+        ],
+        [
+          "yes",
+          0.0025
+        ],
+        [
+          "yes",
+          0.0
+        ]
+      ],
+      "rewrite": "The complex is home to soldiers, both married and single, along with their families."
+    }
+  }
+}

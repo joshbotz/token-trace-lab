@@ -1,0 +1,1774 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "id": "4_sun",
+  "asker": "Bilbo",
+  "q": "An eye in a blue face saw an eye in a green face. That eye is like to this eye, said the first eye, but in low place, not in high place. What is it?",
+  "answer": "sun",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nAn eye in a blue face saw an eye in a green face. That eye is like to this eye, said the first eye, but in low place, not in high place. What is it?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Mirror",
+      0.4069
+    ],
+    [
+      "Reflection",
+      0.2468
+    ],
+    [
+      "P",
+      0.1321
+    ],
+    [
+      "reflection",
+      0.07071
+    ],
+    [
+      "I",
+      0.0624
+    ],
+    [
+      "Eye",
+      0.02296
+    ],
+    [
+      "Ey",
+      0.01229
+    ],
+    [
+      "mirror",
+      0.01084
+    ],
+    [
+      "Pe",
+      0.00658
+    ],
+    [
+      "\u53cd\u5c04",
+      0.00352
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "rray",
+          0.04152
+        ],
+        [
+          "ystack",
+          0.04152
+        ],
+        [
+          "acements",
+          0.02366
+        ],
+        [
+          "emax",
+          0.02222
+        ],
+        [
+          "emade",
+          0.02088
+        ],
+        [
+          "oins",
+          0.02088
+        ],
+        [
+          "ApiController",
+          0.01961
+        ],
+        [
+          "\u662f",
+          0.01842
+        ],
+        [
+          "vation",
+          0.01626
+        ],
+        [
+          "-----------------------------------------------------------------------------",
+          0.01527
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "strugg",
+          0.32484
+        ],
+        [
+          "-strokes",
+          0.28667
+        ],
+        [
+          "WHETHER",
+          0.04396
+        ],
+        [
+          "\u2120",
+          0.02077
+        ],
+        [
+          "algu",
+          0.01183
+        ],
+        [
+          "\u754c\u7b2c\u4e00",
+          0.00866
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00525
+        ],
+        [
+          "preca",
+          0.00409
+        ],
+        [
+          ".squareup",
+          0.00361
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00339
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "-strokes",
+          0.91311
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00742
+        ],
+        [
+          "WHETHER",
+          0.00479
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00479
+        ],
+        [
+          "algu",
+          0.00423
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00213
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.002
+        ],
+        [
+          "strugg",
+          0.00156
+        ],
+        [
+          "\u2120",
+          0.00121
+        ],
+        [
+          ".RowCount",
+          0.00065
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "-strokes",
+          0.92259
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00704
+        ],
+        [
+          "algu",
+          0.00662
+        ],
+        [
+          "bureaucr",
+          0.00622
+        ],
+        [
+          "strugg",
+          0.00202
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00167
+        ],
+        [
+          "WHETHER",
+          0.00148
+        ],
+        [
+          "sophistic",
+          0.00108
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.0009
+        ],
+        [
+          "preca",
+          0.00079
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "-strokes",
+          0.92565
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02177
+        ],
+        [
+          "algu",
+          0.00586
+        ],
+        [
+          "\u82e5\u8981",
+          0.00517
+        ],
+        [
+          "bureaucr",
+          0.00378
+        ],
+        [
+          "sophistic",
+          0.00244
+        ],
+        [
+          "d\u00fcr",
+          0.00216
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00202
+        ],
+        [
+          "licensors",
+          0.00079
+        ],
+        [
+          "/Dk",
+          0.00066
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.70103
+        ],
+        [
+          "-strokes",
+          0.18868
+        ],
+        [
+          "bureaucr",
+          0.00444
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00444
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00346
+        ],
+        [
+          "\u5fd6",
+          0.00346
+        ],
+        [
+          "sophistic",
+          0.00305
+        ],
+        [
+          "leftright",
+          0.00253
+        ],
+        [
+          "\u043f\u043e\u0447\u0442",
+          0.0021
+        ],
+        [
+          "('../../../",
+          0.00197
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.9554
+        ],
+        [
+          "-strokes",
+          0.00685
+        ],
+        [
+          "strugg",
+          0.00196
+        ],
+        [
+          "/Peak",
+          0.00184
+        ],
+        [
+          "licensors",
+          0.00163
+        ],
+        [
+          "bureaucr",
+          0.00153
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00099
+        ],
+        [
+          "sophistic",
+          0.00064
+        ],
+        [
+          "undefeated",
+          0.00064
+        ],
+        [
+          "siden",
+          0.0006
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.97145
+        ],
+        [
+          "bureaucr",
+          0.00543
+        ],
+        [
+          "/Peak",
+          0.00226
+        ],
+        [
+          "-strokes",
+          0.002
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00129
+        ],
+        [
+          "fick",
+          0.00083
+        ],
+        [
+          "/Dk",
+          0.00069
+        ],
+        [
+          "licensors",
+          0.00033
+        ],
+        [
+          "longleftrightarrow",
+          0.00031
+        ],
+        [
+          "preci",
+          0.00022
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.98142
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00427
+        ],
+        [
+          "/Dk",
+          0.00189
+        ],
+        [
+          "-strokes",
+          0.00157
+        ],
+        [
+          "bureaucr",
+          0.00148
+        ],
+        [
+          "strugg",
+          0.00074
+        ],
+        [
+          "sophistic",
+          0.0004
+        ],
+        [
+          "longleftrightarrow",
+          0.00033
+        ],
+        [
+          "d\u00fcr",
+          0.00024
+        ],
+        [
+          "achsen",
+          0.00023
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.99872
+        ],
+        [
+          "bureaucr",
+          0.00036
+        ],
+        [
+          "/Dk",
+          0.0001
+        ],
+        [
+          "-strokes",
+          5e-05
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          5e-05
+        ],
+        [
+          "fick",
+          4e-05
+        ],
+        [
+          "strugg",
+          4e-05
+        ],
+        [
+          "enthus",
+          3e-05
+        ],
+        [
+          "d\u00fcr",
+          2e-05
+        ],
+        [
+          "sophistic",
+          2e-05
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.92764
+        ],
+        [
+          "bureaucr",
+          0.01323
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00518
+        ],
+        [
+          ".ColumnHeader",
+          0.00487
+        ],
+        [
+          "-strokes",
+          0.00457
+        ],
+        [
+          "strugg",
+          0.00356
+        ],
+        [
+          "sophistic",
+          0.00335
+        ],
+        [
+          "fick",
+          0.00245
+        ],
+        [
+          "\u53d6\u51b3",
+          0.00191
+        ],
+        [
+          "libertine",
+          0.00179
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.81745
+        ],
+        [
+          "strugg",
+          0.02319
+        ],
+        [
+          "bureaucr",
+          0.00967
+        ],
+        [
+          "libertine",
+          0.00967
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00551
+        ],
+        [
+          "/Dk",
+          0.00403
+        ],
+        [
+          "algu",
+          0.00356
+        ],
+        [
+          ".ColumnHeader",
+          0.00334
+        ],
+        [
+          "ROKE",
+          0.00334
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00314
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.28353
+        ],
+        [
+          "strugg",
+          0.20744
+        ],
+        [
+          "bureaucr",
+          0.01929
+        ],
+        [
+          "sophistic",
+          0.01703
+        ],
+        [
+          ".ColumnHeader",
+          0.01326
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.01326
+        ],
+        [
+          "an\u00e1l",
+          0.0097
+        ],
+        [
+          "\\model",
+          0.00756
+        ],
+        [
+          "libertine",
+          0.0071
+        ],
+        [
+          "\u2120",
+          0.0071
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.72738
+        ],
+        [
+          "strugg",
+          0.03002
+        ],
+        [
+          "an\u00e1l",
+          0.02649
+        ],
+        [
+          "libertine",
+          0.01607
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.0151
+        ],
+        [
+          "\\model",
+          0.01104
+        ],
+        [
+          "pione",
+          0.00759
+        ],
+        [
+          "fick",
+          0.0067
+        ],
+        [
+          "sophistic",
+          0.00522
+        ],
+        [
+          "bureaucr",
+          0.0046
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.54226
+        ],
+        [
+          "strugg",
+          0.08316
+        ],
+        [
+          "an\u00e1l",
+          0.03928
+        ],
+        [
+          "pione",
+          0.01743
+        ],
+        [
+          "bureaucr",
+          0.01057
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00993
+        ],
+        [
+          "bergen",
+          0.00933
+        ],
+        [
+          "longleftrightarrow",
+          0.00933
+        ],
+        [
+          "libertine",
+          0.00876
+        ],
+        [
+          "fick",
+          0.00566
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "pione",
+          0.16281
+        ],
+        [
+          "algu",
+          0.15294
+        ],
+        [
+          "an\u00e1l",
+          0.03633
+        ],
+        [
+          "strugg",
+          0.02829
+        ],
+        [
+          "longleftrightarrow",
+          0.02345
+        ],
+        [
+          "slik",
+          0.02203
+        ],
+        [
+          "FindObjectOfType",
+          0.0207
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.01944
+        ],
+        [
+          "wur",
+          0.01423
+        ],
+        [
+          "boxed",
+          0.01336
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "wur",
+          0.07466
+        ],
+        [
+          "pione",
+          0.05814
+        ],
+        [
+          "FindObjectOfType",
+          0.05814
+        ],
+        [
+          "bergen",
+          0.03112
+        ],
+        [
+          "an\u00e1l",
+          0.02924
+        ],
+        [
+          "strugg",
+          0.02747
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02009
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01773
+        ],
+        [
+          "boxed",
+          0.01666
+        ],
+        [
+          "ereotype",
+          0.01565
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.1529
+        ],
+        [
+          "bergen",
+          0.12676
+        ],
+        [
+          "longleftrightarrow",
+          0.07223
+        ],
+        [
+          "an\u00e1l",
+          0.02828
+        ],
+        [
+          "pione",
+          0.02657
+        ],
+        [
+          "icester",
+          0.02069
+        ],
+        [
+          "bellion",
+          0.01944
+        ],
+        [
+          "\\views",
+          0.01422
+        ],
+        [
+          "boxed",
+          0.01422
+        ],
+        [
+          "strugg",
+          0.01108
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.44243
+        ],
+        [
+          "bellion",
+          0.08712
+        ],
+        [
+          "bergen",
+          0.03632
+        ],
+        [
+          "\u779f",
+          0.01944
+        ],
+        [
+          "longleftrightarrow",
+          0.01715
+        ],
+        [
+          "an\u00e1l",
+          0.00918
+        ],
+        [
+          "\u6e7e\u533a",
+          0.00631
+        ],
+        [
+          "dak",
+          0.00434
+        ],
+        [
+          "ereotype",
+          0.00407
+        ],
+        [
+          "pione",
+          0.00383
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "bergen",
+          0.38484
+        ],
+        [
+          "algu",
+          0.17077
+        ],
+        [
+          "pione",
+          0.07578
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00905
+        ],
+        [
+          "kost",
+          0.0085
+        ],
+        [
+          "longleftrightarrow",
+          0.0085
+        ],
+        [
+          "sophistic",
+          0.00705
+        ],
+        [
+          "dak",
+          0.00549
+        ],
+        [
+          "wur",
+          0.00455
+        ],
+        [
+          "desar",
+          0.00402
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "bergen",
+          0.2698
+        ],
+        [
+          "algu",
+          0.09324
+        ],
+        [
+          "\u779f",
+          0.05313
+        ],
+        [
+          "pione",
+          0.02671
+        ],
+        [
+          "\u6027\u4ef7",
+          0.02357
+        ],
+        [
+          "desar",
+          0.02215
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.01954
+        ],
+        [
+          "\u0441\u0434\u0435\u043b\u0430",
+          0.01954
+        ],
+        [
+          "=\".$_",
+          0.01262
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01114
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          "bergen",
+          0.77653
+        ],
+        [
+          "algu",
+          0.06785
+        ],
+        [
+          "wur",
+          0.01255
+        ],
+        [
+          "\u6027\u4ef7",
+          0.00863
+        ],
+        [
+          "rekl",
+          0.0081
+        ],
+        [
+          "rek",
+          0.00715
+        ],
+        [
+          "vak",
+          0.00557
+        ],
+        [
+          "dak",
+          0.00434
+        ],
+        [
+          "an\u00e1l",
+          0.00383
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00338
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "bergen",
+          0.66119
+        ],
+        [
+          "algu",
+          0.0615
+        ],
+        [
+          "\u2120",
+          0.01289
+        ],
+        [
+          "},",
+          0.01211
+        ],
+        [
+          "\u0443\u0434\u0430\u043b\u0435\u043d",
+          0.01004
+        ],
+        [
+          "dak",
+          0.00832
+        ],
+        [
+          "};",
+          0.00782
+        ],
+        [
+          "\u751f\u547d\u5468\u671f",
+          0.00648
+        ],
+        [
+          "rekl",
+          0.00648
+        ],
+        [
+          "kaps",
+          0.00446
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "bergen",
+          0.60301
+        ],
+        [
+          "\u041f\u043e\u0434\u0440\u043e\u0431",
+          0.05971
+        ],
+        [
+          "\u2120",
+          0.02338
+        ],
+        [
+          "\u751f\u547d\u5468\u671f",
+          0.02196
+        ],
+        [
+          "dak",
+          0.01711
+        ],
+        [
+          "\u82e5\u8981",
+          0.01418
+        ],
+        [
+          "algu",
+          0.01332
+        ],
+        [
+          "---</",
+          0.01252
+        ],
+        [
+          "=\".$_",
+          0.0086
+        ],
+        [
+          "\u606f\u606f",
+          0.00808
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "reflection",
+          0.18782
+        ],
+        [
+          "bergen",
+          0.12909
+        ],
+        [
+          "iht",
+          0.08872
+        ],
+        [
+          "reflection",
+          0.06491
+        ],
+        [
+          "\u751f\u547d\u5468\u671f",
+          0.03698
+        ],
+        [
+          "\u041f\u043e\u0434\u0440\u043e\u0431",
+          0.0198
+        ],
+        [
+          "lowes",
+          0.01641
+        ],
+        [
+          "\u2120",
+          0.01542
+        ],
+        [
+          "eye",
+          0.01448
+        ],
+        [
+          "citiz",
+          0.01361
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "reflection",
+          0.19055
+        ],
+        [
+          "reflection",
+          0.16816
+        ],
+        [
+          "\u53cd\u5c04",
+          0.05459
+        ],
+        [
+          "lowes",
+          0.03111
+        ],
+        [
+          "bergen",
+          0.02745
+        ],
+        [
+          "eye",
+          0.02423
+        ],
+        [
+          "Reflection",
+          0.02423
+        ],
+        [
+          "yans",
+          0.02423
+        ],
+        [
+          "iht",
+          0.01772
+        ],
+        [
+          "Reflection",
+          0.01218
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "reflection",
+          0.0798
+        ],
+        [
+          "reflection",
+          0.07497
+        ],
+        [
+          "oran",
+          0.07043
+        ],
+        [
+          "lowes",
+          0.0484
+        ],
+        [
+          "\u53cd\u5c04",
+          0.02758
+        ],
+        [
+          "\u4e00\u81f4\u597d\u8bc4",
+          0.02018
+        ],
+        [
+          "Reflection",
+          0.01781
+        ],
+        [
+          "\u751f\u547d\u5468\u671f",
+          0.01781
+        ],
+        [
+          "iht",
+          0.01781
+        ],
+        [
+          "Ey",
+          0.01571
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "reflection",
+          0.27137
+        ],
+        [
+          "reflection",
+          0.14526
+        ],
+        [
+          "\u53cd\u5c04",
+          0.09378
+        ],
+        [
+          "Reflection",
+          0.05688
+        ],
+        [
+          "pupil",
+          0.0443
+        ],
+        [
+          "mirror",
+          0.0391
+        ],
+        [
+          "Mirror",
+          0.0345
+        ],
+        [
+          "\u955c",
+          0.0345
+        ],
+        [
+          "mirror",
+          0.0286
+        ],
+        [
+          "Reflection",
+          0.02371
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "P",
+          0.66757
+        ],
+        [
+          "I",
+          0.27828
+        ],
+        [
+          "Mirror",
+          0.0157
+        ],
+        [
+          "Reflection",
+          0.0084
+        ],
+        [
+          "E",
+          0.00742
+        ],
+        [
+          "G",
+          0.00273
+        ],
+        [
+          "Pe",
+          0.00241
+        ],
+        [
+          "S",
+          0.00212
+        ],
+        [
+          "Eye",
+          0.00212
+        ],
+        [
+          "M",
+          0.00129
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "sun": 0.0,
+      "daisy": 1e-06,
+      "daisies": 6e-06,
+      "eye": 1e-06,
+      "flower": 1e-06,
+      "moon": 1e-06,
+      "sky": 1.3e-05,
+      "grass": 3.2e-05,
+      "mirror": 9e-06,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 1,
+      "sun": 3e-06,
+      "daisy": 8e-06,
+      "daisies": 6e-06,
+      "eye": 1e-06,
+      "flower": 8e-06,
+      "moon": 1e-06,
+      "sky": 5e-06,
+      "grass": 4e-06,
+      "mirror": 7e-06,
+      "green": 1e-06,
+      "blue": 1e-06
+    },
+    {
+      "layer": 2,
+      "sun": 1e-06,
+      "daisy": 4e-06,
+      "daisies": 2e-06,
+      "eye": 1e-06,
+      "flower": 2e-06,
+      "moon": 0.0,
+      "sky": 2e-06,
+      "grass": 1e-06,
+      "mirror": 1e-06,
+      "green": 0.0,
+      "blue": 1e-06
+    },
+    {
+      "layer": 3,
+      "sun": 1e-06,
+      "daisy": 2e-06,
+      "daisies": 1e-06,
+      "eye": 0.0,
+      "flower": 1e-06,
+      "moon": 0.0,
+      "sky": 1e-06,
+      "grass": 1e-06,
+      "mirror": 1e-06,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 4,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 0.0,
+      "flower": 0.0,
+      "moon": 0.0,
+      "sky": 1e-06,
+      "grass": 1e-06,
+      "mirror": 0.0,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 5,
+      "sun": 4e-06,
+      "daisy": 1e-06,
+      "daisies": 1e-06,
+      "eye": 1e-06,
+      "flower": 1e-06,
+      "moon": 0.0,
+      "sky": 2e-06,
+      "grass": 3e-06,
+      "mirror": 2e-06,
+      "green": 1e-06,
+      "blue": 0.0
+    },
+    {
+      "layer": 6,
+      "sun": 0.0,
+      "daisy": 1e-06,
+      "daisies": 0.0,
+      "eye": 0.0,
+      "flower": 2e-06,
+      "moon": 0.0,
+      "sky": 1e-06,
+      "grass": 0.0,
+      "mirror": 0.0,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 7,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 0.0,
+      "flower": 0.0,
+      "moon": 0.0,
+      "sky": 1e-06,
+      "grass": 0.0,
+      "mirror": 0.0,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 8,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 0.0,
+      "flower": 0.0,
+      "moon": 0.0,
+      "sky": 0.0,
+      "grass": 0.0,
+      "mirror": 0.0,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 9,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 0.0,
+      "flower": 0.0,
+      "moon": 0.0,
+      "sky": 0.0,
+      "grass": 0.0,
+      "mirror": 0.0,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 10,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 0.0,
+      "flower": 0.0,
+      "moon": 0.0,
+      "sky": 0.0,
+      "grass": 1e-06,
+      "mirror": 1e-06,
+      "green": 0.0,
+      "blue": 0.0
+    },
+    {
+      "layer": 11,
+      "sun": 2e-06,
+      "daisy": 2e-06,
+      "daisies": 1e-06,
+      "eye": 1e-06,
+      "flower": 1e-06,
+      "moon": 2e-06,
+      "sky": 0.0,
+      "grass": 5e-06,
+      "mirror": 3e-06,
+      "green": 3e-06,
+      "blue": 1e-06
+    },
+    {
+      "layer": 12,
+      "sun": 1.1e-05,
+      "daisy": 1.2e-05,
+      "daisies": 5e-06,
+      "eye": 6e-06,
+      "flower": 2.2e-05,
+      "moon": 6e-06,
+      "sky": 1e-06,
+      "grass": 1.3e-05,
+      "mirror": 2e-05,
+      "green": 1.8e-05,
+      "blue": 7e-06
+    },
+    {
+      "layer": 13,
+      "sun": 1e-06,
+      "daisy": 3e-06,
+      "daisies": 2e-06,
+      "eye": 1e-06,
+      "flower": 9e-06,
+      "moon": 1e-06,
+      "sky": 0.0,
+      "grass": 4e-06,
+      "mirror": 1e-06,
+      "green": 3e-06,
+      "blue": 2e-06
+    },
+    {
+      "layer": 14,
+      "sun": 6e-06,
+      "daisy": 6e-06,
+      "daisies": 6e-06,
+      "eye": 2e-06,
+      "flower": 6e-06,
+      "moon": 3e-06,
+      "sky": 3e-06,
+      "grass": 1.7e-05,
+      "mirror": 3e-06,
+      "green": 6e-06,
+      "blue": 4e-06
+    },
+    {
+      "layer": 15,
+      "sun": 2.6e-05,
+      "daisy": 0.000192,
+      "daisies": 0.000191,
+      "eye": 4.7e-05,
+      "flower": 1.5e-05,
+      "moon": 1.2e-05,
+      "sky": 2e-06,
+      "grass": 7e-06,
+      "mirror": 3.6e-05,
+      "green": 6.5e-05,
+      "blue": 5.3e-05
+    },
+    {
+      "layer": 16,
+      "sun": 6.9e-05,
+      "daisy": 0.000217,
+      "daisies": 0.000222,
+      "eye": 2.8e-05,
+      "flower": 3.3e-05,
+      "moon": 1.5e-05,
+      "sky": 2e-06,
+      "grass": 1.1e-05,
+      "mirror": 4.1e-05,
+      "green": 6.5e-05,
+      "blue": 6.8e-05
+    },
+    {
+      "layer": 17,
+      "sun": 1.9e-05,
+      "daisy": 9.6e-05,
+      "daisies": 9.4e-05,
+      "eye": 7e-06,
+      "flower": 5.6e-05,
+      "moon": 4.6e-05,
+      "sky": 6e-06,
+      "grass": 2.1e-05,
+      "mirror": 2.6e-05,
+      "green": 3e-05,
+      "blue": 0.000339
+    },
+    {
+      "layer": 18,
+      "sun": 2.1e-05,
+      "daisy": 1.9e-05,
+      "daisies": 2.2e-05,
+      "eye": 5e-06,
+      "flower": 2.7e-05,
+      "moon": 1.8e-05,
+      "sky": 5e-06,
+      "grass": 8e-06,
+      "mirror": 9e-06,
+      "green": 6e-06,
+      "blue": 0.000297
+    },
+    {
+      "layer": 19,
+      "sun": 1.3e-05,
+      "daisy": 7.7e-05,
+      "daisies": 0.000103,
+      "eye": 5e-06,
+      "flower": 2.8e-05,
+      "moon": 1.5e-05,
+      "sky": 4e-06,
+      "grass": 1e-05,
+      "mirror": 7e-06,
+      "green": 1e-06,
+      "blue": 0.000181
+    },
+    {
+      "layer": 20,
+      "sun": 1e-05,
+      "daisy": 1.1e-05,
+      "daisies": 1.2e-05,
+      "eye": 1e-05,
+      "flower": 1.9e-05,
+      "moon": 6e-06,
+      "sky": 2e-06,
+      "grass": 6e-06,
+      "mirror": 2.3e-05,
+      "green": 0.0,
+      "blue": 4.8e-05
+    },
+    {
+      "layer": 21,
+      "sun": 1e-06,
+      "daisy": 0.0,
+      "daisies": 1e-06,
+      "eye": 2e-06,
+      "flower": 1e-06,
+      "moon": 1e-06,
+      "sky": 1e-06,
+      "grass": 0.0,
+      "mirror": 1e-06,
+      "green": 0.0,
+      "blue": 3e-06
+    },
+    {
+      "layer": 22,
+      "sun": 1e-06,
+      "daisy": 0.0,
+      "daisies": 1e-06,
+      "eye": 1e-05,
+      "flower": 0.0,
+      "moon": 1e-06,
+      "sky": 2e-06,
+      "grass": 1e-06,
+      "mirror": 1e-06,
+      "green": 0.0,
+      "blue": 3e-06
+    },
+    {
+      "layer": 23,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 7.8e-05,
+      "flower": 0.0,
+      "moon": 1e-06,
+      "sky": 8e-06,
+      "grass": 1e-06,
+      "mirror": 7e-06,
+      "green": 0.0,
+      "blue": 2e-06
+    },
+    {
+      "layer": 24,
+      "sun": 0.0,
+      "daisy": 0.0,
+      "daisies": 0.0,
+      "eye": 0.028364,
+      "flower": 1e-06,
+      "moon": 2e-06,
+      "sky": 6e-06,
+      "grass": 1e-06,
+      "mirror": 0.004899,
+      "green": 1.2e-05,
+      "blue": 3.3e-05
+    },
+    {
+      "layer": 25,
+      "sun": 2e-06,
+      "daisy": 1e-06,
+      "daisies": 1e-06,
+      "eye": 0.044124,
+      "flower": 1e-06,
+      "moon": 8e-06,
+      "sky": 3.4e-05,
+      "grass": 4e-06,
+      "mirror": 0.005622,
+      "green": 1.9e-05,
+      "blue": 0.000112
+    },
+    {
+      "layer": 26,
+      "sun": 2e-05,
+      "daisy": 7e-06,
+      "daisies": 7e-06,
+      "eye": 0.014151,
+      "flower": 7e-06,
+      "moon": 3.4e-05,
+      "sky": 3.3e-05,
+      "grass": 3.9e-05,
+      "mirror": 0.009051,
+      "green": 3.4e-05,
+      "blue": 0.000109
+    },
+    {
+      "layer": 27,
+      "sun": 0.000141,
+      "daisy": 5e-05,
+      "daisies": 5e-05,
+      "eye": 0.000914,
+      "flower": 1e-05,
+      "moon": 1.6e-05,
+      "sky": 1.1e-05,
+      "grass": 7.1e-05,
+      "mirror": 0.105428,
+      "green": 8.9e-05,
+      "blue": 6.6e-05
+    },
+    {
+      "layer": 28,
+      "sun": 0.002128,
+      "daisy": 0.000326,
+      "daisies": 0.000326,
+      "eye": 0.00955,
+      "flower": 3e-06,
+      "moon": 7e-06,
+      "sky": 3e-06,
+      "grass": 9e-06,
+      "mirror": 0.017321,
+      "green": 1e-05,
+      "blue": 1.2e-05
+    }
+  ],
+  "n_layers": 28,
+  "sampling": {
+    "1.0": {
+      "mirror": 14,
+      "reflection": 5,
+      "pupil": 4,
+      "idea": 1
+    }
+  }
+}

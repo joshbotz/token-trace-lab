@@ -1,0 +1,2258 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "id": "2_teeth",
+  "asker": "Bilbo",
+  "q": "Thirty white horses on a red hill, first they champ, then they stamp, then they stand still. What are they?",
+  "answer": "teeth",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nThirty white horses on a red hill, first they champ, then they stamp, then they stand still. What are they?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "H",
+      0.39813
+    ],
+    [
+      "Wh",
+      0.09411
+    ],
+    [
+      "Cloud",
+      0.07553
+    ],
+    [
+      "App",
+      0.05095
+    ],
+    [
+      "Ghost",
+      0.04817
+    ],
+    [
+      "T",
+      0.03858
+    ],
+    [
+      "Pal",
+      0.03769
+    ],
+    [
+      "M",
+      0.03512
+    ],
+    [
+      "Fant",
+      0.03124
+    ],
+    [
+      "Pr",
+      0.02393
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "",
+          1.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          ",",
+          0.0
+        ],
+        [
+          "!",
+          0.0
+        ],
+        [
+          "\"",
+          0.0
+        ],
+        [
+          "#",
+          0.0
+        ],
+        [
+          "$",
+          0.0
+        ],
+        [
+          "%",
+          0.0
+        ],
+        [
+          "&",
+          0.0
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "Capital",
+          0.08088
+        ],
+        [
+          "Finding",
+          0.03866
+        ],
+        [
+          "Registration",
+          0.02218
+        ],
+        [
+          "\u043a\u0440",
+          0.02206
+        ],
+        [
+          "\u0438\u0441",
+          0.01967
+        ],
+        [
+          "createdAt",
+          0.01609
+        ],
+        [
+          "Marshal",
+          0.01582
+        ],
+        [
+          "Countries",
+          0.01513
+        ],
+        [
+          "License",
+          0.01476
+        ],
+        [
+          "STATUS",
+          0.00925
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "birka",
+          0.36668
+        ],
+        [
+          "\u3011,\u3010",
+          0.06332
+        ],
+        [
+          "_tC",
+          0.04001
+        ],
+        [
+          "Capital",
+          0.02018
+        ],
+        [
+          "jenter",
+          0.01818
+        ],
+        [
+          "danmark",
+          0.01785
+        ],
+        [
+          "nuru",
+          0.01756
+        ],
+        [
+          "wida",
+          0.01444
+        ],
+        [
+          "\u8c1d",
+          0.009
+        ],
+        [
+          "ToListAsync",
+          0.00844
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "\u3011,\u3010",
+          0.13859
+        ],
+        [
+          "\u6445",
+          0.04913
+        ],
+        [
+          "jenter",
+          0.03738
+        ],
+        [
+          "birka",
+          0.03411
+        ],
+        [
+          "wida",
+          0.02688
+        ],
+        [
+          "nuru",
+          0.02384
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.02254
+        ],
+        [
+          "Capitals",
+          0.02188
+        ],
+        [
+          "voksne",
+          0.01766
+        ],
+        [
+          "voksen",
+          0.01709
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "\u6445",
+          0.11095
+        ],
+        [
+          "ATUS",
+          0.04906
+        ],
+        [
+          "voksne",
+          0.0348
+        ],
+        [
+          "jenter",
+          0.02678
+        ],
+        [
+          "voksen",
+          0.02575
+        ],
+        [
+          "Capital",
+          0.01658
+        ],
+        [
+          ">>()",
+          0.01563
+        ],
+        [
+          "isRequired",
+          0.01529
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.01328
+        ],
+        [
+          "getTime",
+          0.01303
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "NETWORK",
+          0.04153
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.02749
+        ],
+        [
+          "Capital",
+          0.02505
+        ],
+        [
+          "jenter",
+          0.02166
+        ],
+        [
+          "\u043e",
+          0.01682
+        ],
+        [
+          "piger",
+          0.01634
+        ],
+        [
+          "getMessage",
+          0.01623
+        ],
+        [
+          "ToListAsync",
+          0.01589
+        ],
+        [
+          "setMessage",
+          0.0155
+        ],
+        [
+          "capitalize",
+          0.0141
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u043e",
+          0.10883
+        ],
+        [
+          "NETWORK",
+          0.03931
+        ],
+        [
+          "withErrors",
+          0.03622
+        ],
+        [
+          "\u0110\u1ec1",
+          0.02748
+        ],
+        [
+          "Capital",
+          0.02461
+        ],
+        [
+          "jenter",
+          0.01809
+        ],
+        [
+          "\u0110\u01b0\u1ee3c",
+          0.01681
+        ],
+        [
+          "getMessage",
+          0.01624
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.01563
+        ],
+        [
+          "returnValue",
+          0.01466
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "getMessage",
+          0.11079
+        ],
+        [
+          "\u015eu",
+          0.04792
+        ],
+        [
+          "uppercase",
+          0.04781
+        ],
+        [
+          "Updating",
+          0.0252
+        ],
+        [
+          "voksne",
+          0.02076
+        ],
+        [
+          "Capital",
+          0.01912
+        ],
+        [
+          "NETWORK",
+          0.01884
+        ],
+        [
+          "fkk",
+          0.01823
+        ],
+        [
+          "withErrors",
+          0.0148
+        ],
+        [
+          "setMessage",
+          0.0133
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "Answer",
+          0.31791
+        ],
+        [
+          "setMessage",
+          0.09518
+        ],
+        [
+          "uppercase",
+          0.03967
+        ],
+        [
+          "Updating",
+          0.03717
+        ],
+        [
+          "<center",
+          0.01339
+        ],
+        [
+          "IllegalAccessException",
+          0.01046
+        ],
+        [
+          "Answer",
+          0.01
+        ],
+        [
+          "voksne",
+          0.00985
+        ],
+        [
+          "Advertisement",
+          0.00888
+        ],
+        [
+          "withErrors",
+          0.00886
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "Answer",
+          0.14657
+        ],
+        [
+          "uppercase",
+          0.0679
+        ],
+        [
+          "voksne",
+          0.02698
+        ],
+        [
+          "Explanation",
+          0.01917
+        ],
+        [
+          "setMessage",
+          0.01712
+        ],
+        [
+          "<center",
+          0.01539
+        ],
+        [
+          "voksen",
+          0.01381
+        ],
+        [
+          "\u0414\u0438",
+          0.01374
+        ],
+        [
+          "Nh\u1eadn",
+          0.01368
+        ],
+        [
+          "\u041a\u043e",
+          0.00901
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "Answer",
+          0.08882
+        ],
+        [
+          "uppercase",
+          0.0366
+        ],
+        [
+          "Explanation",
+          0.03191
+        ],
+        [
+          "\u0436\u0434",
+          0.03007
+        ],
+        [
+          "Advertisement",
+          0.02932
+        ],
+        [
+          "Congratulations",
+          0.01106
+        ],
+        [
+          "<center",
+          0.00986
+        ],
+        [
+          "Launching",
+          0.00658
+        ],
+        [
+          "voksen",
+          0.00639
+        ],
+        [
+          "voksne",
+          0.00606
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "Answer",
+          0.09448
+        ],
+        [
+          "\u043a\u043e",
+          0.05448
+        ],
+        [
+          "Nationwide",
+          0.01504
+        ],
+        [
+          "Highlights",
+          0.01444
+        ],
+        [
+          "Advertisement",
+          0.01311
+        ],
+        [
+          "\u0436\u0434",
+          0.00954
+        ],
+        [
+          "Congratulations",
+          0.00952
+        ],
+        [
+          "uppercase",
+          0.0083
+        ],
+        [
+          "Explanation",
+          0.00794
+        ],
+        [
+          "Initializing",
+          0.00791
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "Answer",
+          0.17315
+        ],
+        [
+          "Congratulations",
+          0.10803
+        ],
+        [
+          "Explanation",
+          0.08462
+        ],
+        [
+          "Congratulations",
+          0.02527
+        ],
+        [
+          "\u0442",
+          0.0214
+        ],
+        [
+          "Answer",
+          0.01841
+        ],
+        [
+          "=======",
+          0.01801
+        ],
+        [
+          "\u043a\u043e",
+          0.01534
+        ],
+        [
+          "```",
+          0.01221
+        ],
+        [
+          "uppercase",
+          0.00979
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "Answer",
+          0.17932
+        ],
+        [
+          "\u043a\u043e",
+          0.02681
+        ],
+        [
+          "Congratulations",
+          0.02133
+        ],
+        [
+          "Gi\u1ea3i",
+          0.02056
+        ],
+        [
+          "Explanation",
+          0.01594
+        ],
+        [
+          "Reply",
+          0.0145
+        ],
+        [
+          "\u0130\u015fte",
+          0.01225
+        ],
+        [
+          "<<<<<<<",
+          0.01053
+        ],
+        [
+          "setTitle",
+          0.00948
+        ],
+        [
+          "Answer",
+          0.00813
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "Answer",
+          0.04745
+        ],
+        [
+          "Gi\u1ea3i",
+          0.02105
+        ],
+        [
+          "Explanation",
+          0.01519
+        ],
+        [
+          "\u0130\u015fte",
+          0.01274
+        ],
+        [
+          "",
+          0.01199
+        ],
+        [
+          "\u043a\u043e",
+          0.01164
+        ],
+        [
+          "<<<<<<<",
+          0.00886
+        ],
+        [
+          "\u200b",
+          0.00786
+        ],
+        [
+          "\u0441\u043a",
+          0.00776
+        ],
+        [
+          "Nh\u1eadn",
+          0.00746
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "Explanation",
+          0.03057
+        ],
+        [
+          "Answer",
+          0.01813
+        ],
+        [
+          "breadcrumbs",
+          0.01777
+        ],
+        [
+          "\u0130\u015fte",
+          0.01706
+        ],
+        [
+          "AttributeValue",
+          0.01569
+        ],
+        [
+          "\u043a\u043e",
+          0.01479
+        ],
+        [
+          "Options",
+          0.01145
+        ],
+        [
+          "selectedIndex",
+          0.01077
+        ],
+        [
+          "createQuery",
+          0.00933
+        ],
+        [
+          "\u043d\u043e\u0432\u043e\u0441\u0442\u0438",
+          0.0077
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.06382
+        ],
+        [
+          "Nh\u1eadn",
+          0.01476
+        ],
+        [
+          "Brightness",
+          0.01247
+        ],
+        [
+          "Observ",
+          0.01127
+        ],
+        [
+          "\u043a\u043e",
+          0.01029
+        ],
+        [
+          "\u0412\u0430\u0448",
+          0.01018
+        ],
+        [
+          "breadcrumbs",
+          0.00982
+        ],
+        [
+          "Explanation",
+          0.00967
+        ],
+        [
+          "responseData",
+          0.00754
+        ],
+        [
+          "Response",
+          0.00741
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "Answer",
+          0.05771
+        ],
+        [
+          "ActionType",
+          0.03925
+        ],
+        [
+          "Postal",
+          0.01943
+        ],
+        [
+          "YES",
+          0.01673
+        ],
+        [
+          "Yes",
+          0.01389
+        ],
+        [
+          "\u0130\u015fte",
+          0.01094
+        ],
+        [
+          "ANSW",
+          0.00975
+        ],
+        [
+          "```",
+          0.00887
+        ],
+        [
+          "yes",
+          0.00848
+        ],
+        [
+          "",
+          0.00847
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "Postal",
+          0.05522
+        ],
+        [
+          "yes",
+          0.04079
+        ],
+        [
+          "Brightness",
+          0.0259
+        ],
+        [
+          "Yes",
+          0.01464
+        ],
+        [
+          "\u0130\u015fte",
+          0.0139
+        ],
+        [
+          "postal",
+          0.01321
+        ],
+        [
+          "Explanation",
+          0.00992
+        ],
+        [
+          "Accuracy",
+          0.0086
+        ],
+        [
+          "YES",
+          0.00831
+        ],
+        [
+          "Submission",
+          0.0081
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "yes",
+          0.05274
+        ],
+        [
+          "Answer",
+          0.02951
+        ],
+        [
+          "Yes",
+          0.02632
+        ],
+        [
+          "Yes",
+          0.02546
+        ],
+        [
+          "Brightness",
+          0.01611
+        ],
+        [
+          "Explanation",
+          0.01467
+        ],
+        [
+          "yes",
+          0.01431
+        ],
+        [
+          "YES",
+          0.01119
+        ],
+        [
+          ".bunifuFlatButton",
+          0.01
+        ],
+        [
+          "YES",
+          0.00804
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "Answer",
+          0.06101
+        ],
+        [
+          "Submission",
+          0.02095
+        ],
+        [
+          "Brightness",
+          0.01744
+        ],
+        [
+          "yes",
+          0.01101
+        ],
+        [
+          "brightness",
+          0.01068
+        ],
+        [
+          "Submitting",
+          0.01015
+        ],
+        [
+          "A\u00e7\u0131k",
+          0.00919
+        ],
+        [
+          "Yes",
+          0.00901
+        ],
+        [
+          "\u0427\u0442",
+          0.00763
+        ],
+        [
+          "Yes",
+          0.0073
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          ".bunifuFlatButton",
+          0.03143
+        ],
+        [
+          "yes",
+          0.01593
+        ],
+        [
+          "Congratulations",
+          0.0155
+        ],
+        [
+          "Answer",
+          0.01531
+        ],
+        [
+          "\u0427\u0442",
+          0.01236
+        ],
+        [
+          "Brightness",
+          0.01056
+        ],
+        [
+          "\u8c22\u9080",
+          0.00954
+        ],
+        [
+          "Yes",
+          0.00888
+        ],
+        [
+          "\u0130\u015fte",
+          0.00821
+        ],
+        [
+          "Submission",
+          0.00809
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "Answer",
+          0.26512
+        ],
+        [
+          "Explanation",
+          0.02824
+        ],
+        [
+          "\u7b54\u6848",
+          0.0187
+        ],
+        [
+          "ANSW",
+          0.01442
+        ],
+        [
+          "Congratulations",
+          0.01232
+        ],
+        [
+          "\u7ed3\u8bba",
+          0.01214
+        ],
+        [
+          "Congratulations",
+          0.01166
+        ],
+        [
+          "(answer",
+          0.01065
+        ],
+        [
+          "\u8c22\u9080",
+          0.00956
+        ],
+        [
+          "yes",
+          0.00789
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "Answer",
+          0.02663
+        ],
+        [
+          "\u7ed3\u8bba",
+          0.01242
+        ],
+        [
+          "Incomplete",
+          0.01175
+        ],
+        [
+          "Explanation",
+          0.01156
+        ],
+        [
+          "\u7b54\u6848",
+          0.01055
+        ],
+        [
+          "Congratulations",
+          0.01024
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00741
+        ],
+        [
+          "Postal",
+          0.00625
+        ],
+        [
+          "Gi\u1ea3i",
+          0.00609
+        ],
+        [
+          "\u00c7ok",
+          0.00574
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "Answer",
+          0.12453
+        ],
+        [
+          "\u7b54\u6848",
+          0.05952
+        ],
+        [
+          "Authenticate",
+          0.02087
+        ],
+        [
+          "\u0130\u015fte",
+          0.01591
+        ],
+        [
+          "Explanation",
+          0.01125
+        ],
+        [
+          "(answer",
+          0.00916
+        ],
+        [
+          "Reply",
+          0.00903
+        ],
+        [
+          "\u00c7ok",
+          0.0089
+        ],
+        [
+          ".answer",
+          0.00785
+        ],
+        [
+          "Gi\u1ea3i",
+          0.00752
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "pageTitle",
+          0.06768
+        ],
+        [
+          "Authenticate",
+          0.03726
+        ],
+        [
+          "MATCH",
+          0.03131
+        ],
+        [
+          "Explanation",
+          0.0271
+        ],
+        [
+          "Answer",
+          0.02174
+        ],
+        [
+          "\u8c22\u9080",
+          0.01839
+        ],
+        [
+          "\u0130\u015fte",
+          0.01308
+        ],
+        [
+          "\u0e04\u0e33\u0e15\u0e2d\u0e1a",
+          0.00913
+        ],
+        [
+          "\u7b54\u6848",
+          0.00674
+        ],
+        [
+          "Match",
+          0.0065
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "Answer",
+          0.08833
+        ],
+        [
+          "Explanation",
+          0.05546
+        ],
+        [
+          "ypse",
+          0.0377
+        ],
+        [
+          ".answer",
+          0.01606
+        ],
+        [
+          "Authenticate",
+          0.01402
+        ],
+        [
+          "pageTitle",
+          0.01351
+        ],
+        [
+          "\u8c22\u9080",
+          0.01338
+        ],
+        [
+          "\u7b54\u6848",
+          0.01291
+        ],
+        [
+          "eventName",
+          0.01167
+        ],
+        [
+          "ANSW",
+          0.01025
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "Ka\u017cdy",
+          0.08249
+        ],
+        [
+          "\u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a",
+          0.03269
+        ],
+        [
+          "SimpleName",
+          0.02209
+        ],
+        [
+          "egasus",
+          0.02151
+        ],
+        [
+          "Answer",
+          0.01801
+        ],
+        [
+          "Oczywi\u015bcie",
+          0.01284
+        ],
+        [
+          "Matches",
+          0.01207
+        ],
+        [
+          "\u8c22\u9080",
+          0.012
+        ],
+        [
+          "\u7476",
+          0.01156
+        ],
+        [
+          "XMLElement",
+          0.0097
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "Chinese",
+          0.34513
+        ],
+        [
+          "egasus",
+          0.04601
+        ],
+        [
+          "\u6c49\u8bed",
+          0.01568
+        ],
+        [
+          "\u8c22\u9080",
+          0.01068
+        ],
+        [
+          "\u00f1os",
+          0.00922
+        ],
+        [
+          "ningu",
+          0.00839
+        ],
+        [
+          "\u6f22",
+          0.00814
+        ],
+        [
+          "Ka\u017cdy",
+          0.00804
+        ],
+        [
+          "Answer",
+          0.00791
+        ],
+        [
+          "TimeInterval",
+          0.00612
+        ]
+      ]
+    },
+    {
+      "layer": 29,
+      "top": [
+        [
+          "Chinese",
+          0.13245
+        ],
+        [
+          "\u8c22\u9080",
+          0.04763
+        ],
+        [
+          "horses",
+          0.02806
+        ],
+        [
+          "scri\u00e7\u00e3o",
+          0.01339
+        ],
+        [
+          "egasus",
+          0.0123
+        ],
+        [
+          "\u4fdd\u9a7e\u62a4",
+          0.0119
+        ],
+        [
+          "Advertisements",
+          0.01161
+        ],
+        [
+          ")",
+          0.01037
+        ],
+        [
+          ".timestamps",
+          0.00923
+        ],
+        [
+          "\u8932",
+          0.00907
+        ]
+      ]
+    },
+    {
+      "layer": 30,
+      "top": [
+        [
+          "Chinese",
+          0.07446
+        ],
+        [
+          "\u4fdd\u9a7e\u62a4",
+          0.06227
+        ],
+        [
+          "\u8c22\u9080",
+          0.06006
+        ],
+        [
+          ":variables",
+          0.04309
+        ],
+        [
+          "horses",
+          0.02971
+        ],
+        [
+          "\u7b54\u3048",
+          0.02215
+        ],
+        [
+          "\u8932",
+          0.01857
+        ],
+        [
+          "AntiForgeryToken",
+          0.01261
+        ],
+        [
+          "----------</",
+          0.01185
+        ],
+        [
+          "\",__",
+          0.00933
+        ]
+      ]
+    },
+    {
+      "layer": 31,
+      "top": [
+        [
+          "horses",
+          0.26636
+        ],
+        [
+          "Chinese",
+          0.04082
+        ],
+        [
+          "\u4fdd\u9a7e\u62a4",
+          0.01973
+        ],
+        [
+          "\u8c22\u9080",
+          0.01207
+        ],
+        [
+          "\u7b54\u3048",
+          0.01142
+        ],
+        [
+          "cattle",
+          0.01034
+        ],
+        [
+          "AntiForgeryToken",
+          0.00708
+        ],
+        [
+          "\u9e67",
+          0.00612
+        ],
+        [
+          "chickens",
+          0.00537
+        ],
+        [
+          "(resultado",
+          0.00438
+        ]
+      ]
+    },
+    {
+      "layer": 32,
+      "top": [
+        [
+          "horses",
+          0.96973
+        ],
+        [
+          "Chinese",
+          0.00164
+        ],
+        [
+          "_ghost",
+          0.00103
+        ],
+        [
+          "horse",
+          0.00091
+        ],
+        [
+          "cavalry",
+          0.00073
+        ],
+        [
+          "\u9e88",
+          0.00071
+        ],
+        [
+          "egasus",
+          0.00071
+        ],
+        [
+          "ghosts",
+          0.00048
+        ],
+        [
+          "phants",
+          0.00045
+        ],
+        [
+          "\u8e44",
+          0.00042
+        ]
+      ]
+    },
+    {
+      "layer": 33,
+      "top": [
+        [
+          "horses",
+          0.99725
+        ],
+        [
+          "horse",
+          0.00173
+        ],
+        [
+          "Horse",
+          0.00062
+        ],
+        [
+          "cavalry",
+          0.00014
+        ],
+        [
+          "horse",
+          6e-05
+        ],
+        [
+          "riders",
+          4e-05
+        ],
+        [
+          "Thirty",
+          4e-05
+        ],
+        [
+          "stall",
+          2e-05
+        ],
+        [
+          "\u9a91\u5175",
+          1e-05
+        ],
+        [
+          "\u9a8f",
+          1e-05
+        ]
+      ]
+    },
+    {
+      "layer": 34,
+      "top": [
+        [
+          "horses",
+          0.96888
+        ],
+        [
+          "cavalry",
+          0.00909
+        ],
+        [
+          "riders",
+          0.00359
+        ],
+        [
+          "Thirty",
+          0.00272
+        ],
+        [
+          "horse",
+          0.00168
+        ],
+        [
+          "Horse",
+          0.00148
+        ],
+        [
+          "\u9a91\u5175",
+          0.00097
+        ],
+        [
+          "\u767d\u9a6c",
+          0.00069
+        ],
+        [
+          "thirty",
+          0.00065
+        ],
+        [
+          "Mustang",
+          0.00062
+        ]
+      ]
+    },
+    {
+      "layer": 35,
+      "top": [
+        [
+          "horses",
+          0.15621
+        ],
+        [
+          "H",
+          0.07109
+        ],
+        [
+          "Thirty",
+          0.0332
+        ],
+        [
+          "Pr",
+          0.02827
+        ],
+        [
+          "P",
+          0.01885
+        ],
+        [
+          "M",
+          0.01738
+        ],
+        [
+          "Mount",
+          0.01705
+        ],
+        [
+          "cavalry",
+          0.01665
+        ],
+        [
+          "Cloud",
+          0.01547
+        ],
+        [
+          "riders",
+          0.01465
+        ]
+      ]
+    },
+    {
+      "layer": 36,
+      "top": [
+        [
+          "Cloud",
+          0.14897
+        ],
+        [
+          "Ghost",
+          0.10365
+        ],
+        [
+          "H",
+          0.09918
+        ],
+        [
+          "Fant",
+          0.08982
+        ],
+        [
+          "Thirty",
+          0.05739
+        ],
+        [
+          "Wh",
+          0.04534
+        ],
+        [
+          "Pal",
+          0.02975
+        ],
+        [
+          "Mount",
+          0.02809
+        ],
+        [
+          "Pr",
+          0.02696
+        ],
+        [
+          "App",
+          0.02576
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 1,
+      "teeth": 1e-06,
+      "tooth": 5.7e-05,
+      "horses": 0.0,
+      "horse": 1e-06,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 1.9e-05,
+      "dominoes": 5e-06
+    },
+    {
+      "layer": 2,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 3,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 2e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 4,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 5,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 2e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 6,
+      "teeth": 0.0,
+      "tooth": 3e-06,
+      "horses": 0.0,
+      "horse": 2e-06,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 3e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 7,
+      "teeth": 0.0,
+      "tooth": 5e-06,
+      "horses": 0.0,
+      "horse": 1e-06,
+      "hill": 1e-06,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 1e-06,
+      "keys": 7e-06,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 8,
+      "teeth": 0.0,
+      "tooth": 4e-06,
+      "horses": 1e-06,
+      "horse": 2e-06,
+      "hill": 1e-06,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 2e-06,
+      "keys": 3e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 9,
+      "teeth": 0.0,
+      "tooth": 4.6e-05,
+      "horses": 7e-06,
+      "horse": 1e-05,
+      "hill": 7e-06,
+      "gums": 0.0,
+      "mouth": 2e-06,
+      "tongue": 1e-06,
+      "piano": 3.4e-05,
+      "keys": 2e-06,
+      "dominoes": 6e-06
+    },
+    {
+      "layer": 10,
+      "teeth": 1e-06,
+      "tooth": 0.000113,
+      "horses": 1.3e-05,
+      "horse": 1.8e-05,
+      "hill": 1.3e-05,
+      "gums": 2e-06,
+      "mouth": 4e-06,
+      "tongue": 1e-06,
+      "piano": 3.6e-05,
+      "keys": 1e-06,
+      "dominoes": 3e-06
+    },
+    {
+      "layer": 11,
+      "teeth": 3e-06,
+      "tooth": 0.000428,
+      "horses": 7.7e-05,
+      "horse": 8.5e-05,
+      "hill": 7.6e-05,
+      "gums": 3e-06,
+      "mouth": 9e-06,
+      "tongue": 3.6e-05,
+      "piano": 2.5e-05,
+      "keys": 2e-06,
+      "dominoes": 2e-06
+    },
+    {
+      "layer": 12,
+      "teeth": 1.6e-05,
+      "tooth": 0.000332,
+      "horses": 0.000171,
+      "horse": 0.00017,
+      "hill": 0.000169,
+      "gums": 5e-06,
+      "mouth": 1e-06,
+      "tongue": 2.5e-05,
+      "piano": 3.6e-05,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 13,
+      "teeth": 5e-06,
+      "tooth": 0.000154,
+      "horses": 0.000338,
+      "horse": 0.000336,
+      "hill": 0.000338,
+      "gums": 1.3e-05,
+      "mouth": 2e-06,
+      "tongue": 2.2e-05,
+      "piano": 3.6e-05,
+      "keys": 3e-06,
+      "dominoes": 4e-06
+    },
+    {
+      "layer": 14,
+      "teeth": 4.3e-05,
+      "tooth": 0.000354,
+      "horses": 7.1e-05,
+      "horse": 7.4e-05,
+      "hill": 6.9e-05,
+      "gums": 2.8e-05,
+      "mouth": 3e-06,
+      "tongue": 2e-05,
+      "piano": 7.4e-05,
+      "keys": 0.0,
+      "dominoes": 1e-05
+    },
+    {
+      "layer": 15,
+      "teeth": 2.5e-05,
+      "tooth": 0.000145,
+      "horses": 3.7e-05,
+      "horse": 3.7e-05,
+      "hill": 3.5e-05,
+      "gums": 7e-06,
+      "mouth": 3e-06,
+      "tongue": 4.1e-05,
+      "piano": 1.9e-05,
+      "keys": 4e-06,
+      "dominoes": 2.1e-05
+    },
+    {
+      "layer": 16,
+      "teeth": 7.3e-05,
+      "tooth": 0.000246,
+      "horses": 8e-06,
+      "horse": 1.1e-05,
+      "hill": 1e-05,
+      "gums": 7e-06,
+      "mouth": 3e-06,
+      "tongue": 6.5e-05,
+      "piano": 1.1e-05,
+      "keys": 3e-06,
+      "dominoes": 1e-05
+    },
+    {
+      "layer": 17,
+      "teeth": 4e-06,
+      "tooth": 6.9e-05,
+      "horses": 2e-06,
+      "horse": 4e-06,
+      "hill": 2e-06,
+      "gums": 2e-06,
+      "mouth": 3e-06,
+      "tongue": 2.1e-05,
+      "piano": 2.2e-05,
+      "keys": 5.1e-05,
+      "dominoes": 2.6e-05
+    },
+    {
+      "layer": 18,
+      "teeth": 3e-06,
+      "tooth": 4.2e-05,
+      "horses": 6e-06,
+      "horse": 5e-06,
+      "hill": 6e-06,
+      "gums": 2e-06,
+      "mouth": 2e-06,
+      "tongue": 2.7e-05,
+      "piano": 4.8e-05,
+      "keys": 1.1e-05,
+      "dominoes": 3.4e-05
+    },
+    {
+      "layer": 19,
+      "teeth": 3e-06,
+      "tooth": 5.4e-05,
+      "horses": 4e-06,
+      "horse": 3e-06,
+      "hill": 4e-06,
+      "gums": 2e-06,
+      "mouth": 2e-06,
+      "tongue": 5.5e-05,
+      "piano": 2.5e-05,
+      "keys": 4e-06,
+      "dominoes": 6e-06
+    },
+    {
+      "layer": 20,
+      "teeth": 3e-06,
+      "tooth": 5.9e-05,
+      "horses": 1e-05,
+      "horse": 4e-06,
+      "hill": 3e-06,
+      "gums": 1e-06,
+      "mouth": 1e-06,
+      "tongue": 2.7e-05,
+      "piano": 1.5e-05,
+      "keys": 5e-06,
+      "dominoes": 3e-06
+    },
+    {
+      "layer": 21,
+      "teeth": 4e-06,
+      "tooth": 0.000283,
+      "horses": 1.4e-05,
+      "horse": 8e-06,
+      "hill": 9e-06,
+      "gums": 0.0,
+      "mouth": 2e-06,
+      "tongue": 7e-06,
+      "piano": 2e-05,
+      "keys": 1e-06,
+      "dominoes": 9e-06
+    },
+    {
+      "layer": 22,
+      "teeth": 2e-06,
+      "tooth": 0.000136,
+      "horses": 8e-06,
+      "horse": 5e-06,
+      "hill": 5e-06,
+      "gums": 0.0,
+      "mouth": 1e-06,
+      "tongue": 2e-06,
+      "piano": 3e-06,
+      "keys": 1e-06,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 23,
+      "teeth": 4e-06,
+      "tooth": 7.2e-05,
+      "horses": 4e-06,
+      "horse": 2e-06,
+      "hill": 5e-06,
+      "gums": 0.0,
+      "mouth": 2e-06,
+      "tongue": 1.1e-05,
+      "piano": 3e-06,
+      "keys": 2e-06,
+      "dominoes": 3e-06
+    },
+    {
+      "layer": 24,
+      "teeth": 2e-06,
+      "tooth": 2.1e-05,
+      "horses": 1e-06,
+      "horse": 0.0,
+      "hill": 1e-06,
+      "gums": 0.0,
+      "mouth": 1e-06,
+      "tongue": 9e-06,
+      "piano": 1e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 25,
+      "teeth": 1e-06,
+      "tooth": 3e-06,
+      "horses": 1e-06,
+      "horse": 0.0,
+      "hill": 2e-06,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 1e-06,
+      "piano": 1e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 26,
+      "teeth": 1e-06,
+      "tooth": 1.4e-05,
+      "horses": 1e-06,
+      "horse": 1e-06,
+      "hill": 7e-06,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 5e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 27,
+      "teeth": 0.0,
+      "tooth": 5e-06,
+      "horses": 1e-06,
+      "horse": 0.0,
+      "hill": 1e-06,
+      "gums": 0.0,
+      "mouth": 1e-06,
+      "tongue": 0.0,
+      "piano": 7e-06,
+      "keys": 0.0,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 28,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.000654,
+      "horse": 5e-06,
+      "hill": 2e-05,
+      "gums": 1e-06,
+      "mouth": 1e-06,
+      "tongue": 5e-06,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 29,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.028062,
+      "horse": 0.000204,
+      "hill": 6e-06,
+      "gums": 7e-06,
+      "mouth": 5e-06,
+      "tongue": 2e-06,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 30,
+      "teeth": 1e-06,
+      "tooth": 0.0,
+      "horses": 0.029709,
+      "horse": 0.000104,
+      "hill": 1e-06,
+      "gums": 1.4e-05,
+      "mouth": 1.4e-05,
+      "tongue": 7e-06,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 31,
+      "teeth": 1.6e-05,
+      "tooth": 1e-06,
+      "horses": 0.266365,
+      "horse": 0.00105,
+      "hill": 1.2e-05,
+      "gums": 1e-05,
+      "mouth": 3.1e-05,
+      "tongue": 4e-06,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 32,
+      "teeth": 4e-06,
+      "tooth": 0.0,
+      "horses": 0.96973,
+      "horse": 0.001536,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 1e-06,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 33,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.997247,
+      "horse": 0.002411,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 34,
+      "teeth": 9e-06,
+      "tooth": 0.0,
+      "horses": 0.968885,
+      "horse": 0.003299,
+      "hill": 4e-06,
+      "gums": 1e-06,
+      "mouth": 6e-06,
+      "tongue": 3e-06,
+      "piano": 3e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 35,
+      "teeth": 0.005318,
+      "tooth": 0.000642,
+      "horses": 0.232755,
+      "horse": 0.072619,
+      "hill": 0.072292,
+      "gums": 0.000638,
+      "mouth": 0.017679,
+      "tongue": 0.011477,
+      "piano": 0.019549,
+      "keys": 4e-06,
+      "dominoes": 6.1e-05
+    },
+    {
+      "layer": 36,
+      "teeth": 0.004292,
+      "tooth": 0.00016,
+      "horses": 0.099195,
+      "horse": 0.099178,
+      "hill": 0.099177,
+      "gums": 0.000475,
+      "mouth": 0.012216,
+      "tongue": 0.016152,
+      "piano": 0.005196,
+      "keys": 9e-06,
+      "dominoes": 2.3e-05
+    }
+  ],
+  "n_layers": 36,
+  "sampling": {
+    "1.0": {
+      "horses": 5,
+      "ghost": 3,
+      "apples": 2,
+      "clouds": 2,
+      "terrorists": 1,
+      "ponies": 1,
+      "thieves": 1,
+      "riding": 1,
+      "mushrooms": 1,
+      "whites": 1,
+      "whipworms": 1,
+      "thirty": 1,
+      "palindromes": 1,
+      "prunes": 1,
+      "whispering": 1,
+      "mares": 1
+    }
+  }
+}

@@ -1,0 +1,2081 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "n_layers": 28,
+  "device": "mps",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer this riddle with a single word.\n\nI speak without a mouth and hear without ears. I have no body, but I come alive with the wind. What am I?<|im_end|>\n<|im_start|>assistant\n",
+  "tokens": [
+    "<|im_start|>",
+    "system",
+    "\u010a",
+    "You",
+    "\u0120are",
+    "\u0120Q",
+    "wen",
+    ",",
+    "\u0120created",
+    "\u0120by",
+    "\u0120Alibaba",
+    "\u0120Cloud",
+    ".",
+    "\u0120You",
+    "\u0120are",
+    "\u0120a",
+    "\u0120helpful",
+    "\u0120assistant",
+    ".",
+    "<|im_end|>",
+    "\u010a",
+    "<|im_start|>",
+    "user",
+    "\u010a",
+    "Answer",
+    "\u0120this",
+    "\u0120r",
+    "iddle",
+    "\u0120with",
+    "\u0120a",
+    "\u0120single",
+    "\u0120word",
+    ".\u010a\u010a",
+    "I",
+    "\u0120speak",
+    "\u0120without",
+    "\u0120a",
+    "\u0120mouth",
+    "\u0120and",
+    "\u0120hear",
+    "\u0120without",
+    "\u0120ears",
+    ".",
+    "\u0120I",
+    "\u0120have",
+    "\u0120no",
+    "\u0120body",
+    ",",
+    "\u0120but",
+    "\u0120I",
+    "\u0120come",
+    "\u0120alive",
+    "\u0120with",
+    "\u0120the",
+    "\u0120wind",
+    ".",
+    "\u0120What",
+    "\u0120am",
+    "\u0120I",
+    "?",
+    "<|im_end|>",
+    "\u010a",
+    "<|im_start|>",
+    "assistant",
+    "\u010a"
+  ],
+  "watch_ids": {
+    "echo": 1687,
+    "wind": 9956,
+    "ghost": 19866,
+    "voice": 7743,
+    "sound": 5112,
+    "air": 3720,
+    "breath": 11486,
+    "shadow": 12455,
+    "whisper": 34855,
+    "silence": 21162,
+    "nothing": 4302,
+    "soul": 13527,
+    "spirit": 8913,
+    "song": 5492
+  },
+  "final_top": [
+    [
+      "Echo",
+      0.88207
+    ],
+    [
+      "Voice",
+      0.0639
+    ],
+    [
+      "Wind",
+      0.03018
+    ],
+    [
+      "Sound",
+      0.01831
+    ],
+    [
+      "!\");",
+      0.00103
+    ],
+    [
+      "Word",
+      0.00091
+    ],
+    [
+      "Answer",
+      0.0008
+    ],
+    [
+      "Noise",
+      0.00055
+    ],
+    [
+      "Echo",
+      0.00038
+    ],
+    [
+      "!!\");",
+      0.00026
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "rray",
+          0.04152
+        ],
+        [
+          "ystack",
+          0.04152
+        ],
+        [
+          "acements",
+          0.02366
+        ],
+        [
+          "emax",
+          0.02222
+        ],
+        [
+          "emade",
+          0.02088
+        ],
+        [
+          "oins",
+          0.02088
+        ],
+        [
+          "ApiController",
+          0.01961
+        ],
+        [
+          "\u662f",
+          0.01842
+        ],
+        [
+          "vation",
+          0.01626
+        ],
+        [
+          "-----------------------------------------------------------------------------",
+          0.01527
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "strugg",
+          0.2753
+        ],
+        [
+          "-strokes",
+          0.22823
+        ],
+        [
+          "WHETHER",
+          0.05771
+        ],
+        [
+          "\u2120",
+          0.02406
+        ],
+        [
+          "\u754c\u7b2c\u4e00",
+          0.01653
+        ],
+        [
+          ".OrderByDescending",
+          0.00885
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00831
+        ],
+        [
+          "algu",
+          0.00734
+        ],
+        [
+          "/Dk",
+          0.00608
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00571
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "-strokes",
+          0.8374
+        ],
+        [
+          "WHETHER",
+          0.01272
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.01054
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00724
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00681
+        ],
+        [
+          "algu",
+          0.00468
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00267
+        ],
+        [
+          "strugg",
+          0.00221
+        ],
+        [
+          "/Dk",
+          0.00195
+        ],
+        [
+          "\u2120",
+          0.00126
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "-strokes",
+          0.86976
+        ],
+        [
+          "algu",
+          0.01029
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00853
+        ],
+        [
+          "bureaucr",
+          0.00801
+        ],
+        [
+          "WHETHER",
+          0.00378
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00295
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00295
+        ],
+        [
+          "sophistic",
+          0.0026
+        ],
+        [
+          "strugg",
+          0.00139
+        ],
+        [
+          "\u5834\u5408\u306b\u306f",
+          0.00108
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "-strokes",
+          0.85746
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02589
+        ],
+        [
+          "algu",
+          0.01079
+        ],
+        [
+          "sophistic",
+          0.00742
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.0051
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.0045
+        ],
+        [
+          "bureaucr",
+          0.00423
+        ],
+        [
+          "d\u00fcr",
+          0.0035
+        ],
+        [
+          "/Dk",
+          0.00256
+        ],
+        [
+          "\u82e5\u8981",
+          0.00241
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.39718
+        ],
+        [
+          "-strokes",
+          0.30933
+        ],
+        [
+          "\u5fd6",
+          0.03694
+        ],
+        [
+          "sophistic",
+          0.01277
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.01058
+        ],
+        [
+          "\u043f\u043e\u0447\u0442",
+          0.00642
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00323
+        ],
+        [
+          "bureaucr",
+          0.00251
+        ],
+        [
+          "siden",
+          0.00236
+        ],
+        [
+          "leftright",
+          0.00196
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.91066
+        ],
+        [
+          "-strokes",
+          0.00541
+        ],
+        [
+          "licensors",
+          0.00449
+        ],
+        [
+          "strugg",
+          0.00309
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00256
+        ],
+        [
+          "/Peak",
+          0.0024
+        ],
+        [
+          "bureaucr",
+          0.00226
+        ],
+        [
+          "sophistic",
+          0.00176
+        ],
+        [
+          "undefeated",
+          0.00165
+        ],
+        [
+          "siden",
+          0.001
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.95797
+        ],
+        [
+          "bureaucr",
+          0.00645
+        ],
+        [
+          "/Peak",
+          0.00223
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00144
+        ],
+        [
+          "licensors",
+          0.00087
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00077
+        ],
+        [
+          "achsen",
+          0.00056
+        ],
+        [
+          "/Dk",
+          0.0005
+        ],
+        [
+          "-strokes",
+          0.00047
+        ],
+        [
+          "fick",
+          0.00039
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.97732
+        ],
+        [
+          "bureaucr",
+          0.00258
+        ],
+        [
+          "/Dk",
+          0.00258
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00258
+        ],
+        [
+          "-strokes",
+          0.00079
+        ],
+        [
+          "strugg",
+          0.00065
+        ],
+        [
+          "sophistic",
+          0.00037
+        ],
+        [
+          "longleftrightarrow",
+          0.00033
+        ],
+        [
+          "achsen",
+          0.00029
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00024
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.99789
+        ],
+        [
+          "bureaucr",
+          0.00043
+        ],
+        [
+          "/Dk",
+          0.0003
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          8e-05
+        ],
+        [
+          "enthus",
+          7e-05
+        ],
+        [
+          "sexy",
+          5e-05
+        ],
+        [
+          "d\u00fcr",
+          5e-05
+        ],
+        [
+          "strugg",
+          4e-05
+        ],
+        [
+          "fick",
+          3e-05
+        ],
+        [
+          "ispens",
+          2e-05
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.89072
+        ],
+        [
+          "bureaucr",
+          0.01271
+        ],
+        [
+          "strugg",
+          0.00873
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00639
+        ],
+        [
+          ".ColumnHeader",
+          0.00364
+        ],
+        [
+          "fick",
+          0.00364
+        ],
+        [
+          "sophistic",
+          0.00342
+        ],
+        [
+          "leftright",
+          0.00321
+        ],
+        [
+          "-strokes",
+          0.00221
+        ],
+        [
+          "libertine",
+          0.00172
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.90167
+        ],
+        [
+          "formulario",
+          0.00536
+        ],
+        [
+          "bureaucr",
+          0.00418
+        ],
+        [
+          "strugg",
+          0.00346
+        ],
+        [
+          "PointerException",
+          0.00325
+        ],
+        [
+          "\u76f8\u5173\u8d1f\u8d23",
+          0.00197
+        ],
+        [
+          "\u043f\u043e\u0447\u0442",
+          0.00144
+        ],
+        [
+          ".\u00a7",
+          0.0012
+        ],
+        [
+          "algu",
+          0.00112
+        ],
+        [
+          ".ColumnHeader",
+          0.00106
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.52028
+        ],
+        [
+          "strugg",
+          0.06615
+        ],
+        [
+          "bureaucr",
+          0.01476
+        ],
+        [
+          ".ColumnHeader",
+          0.0108
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.01014
+        ],
+        [
+          "sophistic",
+          0.00953
+        ],
+        [
+          "fick",
+          0.00697
+        ],
+        [
+          "PointerException",
+          0.00578
+        ],
+        [
+          "libertine",
+          0.00479
+        ],
+        [
+          "\u82e5\u8981",
+          0.0045
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.8013
+        ],
+        [
+          "an\u00e1l",
+          0.01217
+        ],
+        [
+          "libertine",
+          0.01074
+        ],
+        [
+          "strugg",
+          0.0089
+        ],
+        [
+          "fick",
+          0.00738
+        ],
+        [
+          "-strokes",
+          0.00575
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.0054
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.0054
+        ],
+        [
+          "sophistic",
+          0.00327
+        ],
+        [
+          "PointerException",
+          0.00308
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.32532
+        ],
+        [
+          "strugg",
+          0.06406
+        ],
+        [
+          "an\u00e1l",
+          0.06018
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.03221
+        ],
+        [
+          "libertine",
+          0.01835
+        ],
+        [
+          "bureaucr",
+          0.01261
+        ],
+        [
+          "sophistic",
+          0.00982
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00982
+        ],
+        [
+          "fick",
+          0.00867
+        ],
+        [
+          "bergen",
+          0.00765
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.0695
+        ],
+        [
+          "pione",
+          0.04215
+        ],
+        [
+          "algu",
+          0.03084
+        ],
+        [
+          "libertine",
+          0.02402
+        ],
+        [
+          "boxed",
+          0.0212
+        ],
+        [
+          "an\u00e1l",
+          0.01757
+        ],
+        [
+          "\u00e1mb",
+          0.01757
+        ],
+        [
+          "wur",
+          0.01369
+        ],
+        [
+          "slik",
+          0.01208
+        ],
+        [
+          "strugg",
+          0.01001
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "wur",
+          0.0564
+        ],
+        [
+          "icester",
+          0.03214
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02836
+        ],
+        [
+          "bergen",
+          0.01831
+        ],
+        [
+          "FindObjectOfType",
+          0.0172
+        ],
+        [
+          "boxed",
+          0.01616
+        ],
+        [
+          "sophistic",
+          0.01426
+        ],
+        [
+          "kost",
+          0.01258
+        ],
+        [
+          "libertine",
+          0.01182
+        ],
+        [
+          "an\u00e1l",
+          0.01111
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "icester",
+          0.09877
+        ],
+        [
+          "bergen",
+          0.08188
+        ],
+        [
+          "FindObjectOfType",
+          0.04383
+        ],
+        [
+          "boxed",
+          0.03868
+        ],
+        [
+          "\\views",
+          0.01716
+        ],
+        [
+          "sophistic",
+          0.0118
+        ],
+        [
+          "bellion",
+          0.01041
+        ],
+        [
+          "pione",
+          0.00919
+        ],
+        [
+          "libertine",
+          0.00811
+        ],
+        [
+          "an\u00e1l",
+          0.00672
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.21487
+        ],
+        [
+          "bergen",
+          0.16734
+        ],
+        [
+          "bellion",
+          0.04794
+        ],
+        [
+          "an\u00e1l",
+          0.0107
+        ],
+        [
+          "wur",
+          0.00944
+        ],
+        [
+          "pione",
+          0.00887
+        ],
+        [
+          "AllWindows",
+          0.00833
+        ],
+        [
+          "CALLBACK",
+          0.00735
+        ],
+        [
+          ".flink",
+          0.00691
+        ],
+        [
+          "\\views",
+          0.00691
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "bergen",
+          0.27682
+        ],
+        [
+          "pione",
+          0.20253
+        ],
+        [
+          "ereotype",
+          0.02918
+        ],
+        [
+          "};",
+          0.02005
+        ],
+        [
+          ".setVertical",
+          0.0177
+        ],
+        [
+          "algu",
+          0.01467
+        ],
+        [
+          "numberWith",
+          0.01008
+        ],
+        [
+          "kost",
+          0.01008
+        ],
+        [
+          "bellion",
+          0.00785
+        ],
+        [
+          "AllWindows",
+          0.00693
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "bergen",
+          0.2663
+        ],
+        [
+          "pione",
+          0.08122
+        ],
+        [
+          "\u779f",
+          0.01812
+        ],
+        [
+          "AllWindows",
+          0.01326
+        ],
+        [
+          "kost",
+          0.0117
+        ],
+        [
+          "\u8d70\u4e0b\u53bb",
+          0.01099
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.01099
+        ],
+        [
+          "wur",
+          0.00911
+        ],
+        [
+          "\u6700\u5408\u9002",
+          0.00667
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00588
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          "bergen",
+          0.50515
+        ],
+        [
+          "pione",
+          0.02085
+        ],
+        [
+          "\u779f",
+          0.01433
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.00985
+        ],
+        [
+          "\u6700\u5408\u9002",
+          0.00925
+        ],
+        [
+          "\u606f\u606f",
+          0.00817
+        ],
+        [
+          ".*;",
+          0.00636
+        ],
+        [
+          "kost",
+          0.00561
+        ],
+        [
+          "longleftrightarrow",
+          0.00561
+        ],
+        [
+          "\u6027\u4ef7",
+          0.00561
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "bergen",
+          0.1431
+        ],
+        [
+          "ceipt",
+          0.0766
+        ],
+        [
+          "ghost",
+          0.02336
+        ],
+        [
+          "skl",
+          0.02195
+        ],
+        [
+          "\u779f",
+          0.02062
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.01819
+        ],
+        [
+          "",
+          0.01709
+        ],
+        [
+          "\ud83d\udea9",
+          0.01709
+        ],
+        [
+          "bellion",
+          0.0125
+        ],
+        [
+          "};",
+          0.01103
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "\u779f",
+          0.08823
+        ],
+        [
+          "bergen",
+          0.06064
+        ],
+        [
+          "ghost",
+          0.04437
+        ],
+        [
+          "algu",
+          0.03246
+        ],
+        [
+          "bellion",
+          0.01969
+        ],
+        [
+          "},",
+          0.0185
+        ],
+        [
+          "vably",
+          0.0185
+        ],
+        [
+          "rete",
+          0.01194
+        ],
+        [
+          "\u5e26\u6765\u66f4\u591a",
+          0.00821
+        ],
+        [
+          "\u98ce",
+          0.00724
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "\u98ce",
+          0.79147
+        ],
+        [
+          "wind",
+          0.1766
+        ],
+        [
+          "Wind",
+          0.01643
+        ],
+        [
+          "\u98a8",
+          0.00776
+        ],
+        [
+          "Wind",
+          0.00252
+        ],
+        [
+          "wind",
+          0.00222
+        ],
+        [
+          "\u98ce\u6c14",
+          0.00053
+        ],
+        [
+          "_wind",
+          0.00034
+        ],
+        [
+          "\u779f",
+          0.00014
+        ],
+        [
+          "fontStyle",
+          0.00013
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "\u98ce",
+          0.87763
+        ],
+        [
+          "wind",
+          0.0925
+        ],
+        [
+          "\u98a8",
+          0.01607
+        ],
+        [
+          "Wind",
+          0.00591
+        ],
+        [
+          "wind",
+          0.00461
+        ],
+        [
+          "Wind",
+          0.00218
+        ],
+        [
+          "_wind",
+          0.00036
+        ],
+        [
+          "\u8c1c",
+          0.00017
+        ],
+        [
+          "\u98ce\u6c14",
+          7e-05
+        ],
+        [
+          "gi\u00f3",
+          7e-05
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "\u98ce",
+          0.6539
+        ],
+        [
+          "wind",
+          0.14591
+        ],
+        [
+          "wind",
+          0.03058
+        ],
+        [
+          "Wind",
+          0.03058
+        ],
+        [
+          "\u98a8",
+          0.02699
+        ],
+        [
+          "Wind",
+          0.01125
+        ],
+        [
+          "sound",
+          0.00499
+        ],
+        [
+          "echo",
+          0.00343
+        ],
+        [
+          "\u8c1c",
+          0.00303
+        ],
+        [
+          "gust",
+          0.00236
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "\u98ce",
+          0.0928
+        ],
+        [
+          "wind",
+          0.08718
+        ],
+        [
+          "Wind",
+          0.06789
+        ],
+        [
+          "sound",
+          0.04666
+        ],
+        [
+          "Sound",
+          0.04383
+        ],
+        [
+          "Wind",
+          0.04118
+        ],
+        [
+          "echo",
+          0.03868
+        ],
+        [
+          "\u98a8",
+          0.01515
+        ],
+        [
+          "Answer",
+          0.01423
+        ],
+        [
+          "Sound",
+          0.0118
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "Echo",
+          0.84749
+        ],
+        [
+          "Voice",
+          0.04781
+        ],
+        [
+          "Wind",
+          0.03286
+        ],
+        [
+          "manh",
+          0.029
+        ],
+        [
+          "Sound",
+          0.02559
+        ],
+        [
+          "Word",
+          0.00346
+        ],
+        [
+          "Noise",
+          0.0027
+        ],
+        [
+          "Answer",
+          0.00238
+        ],
+        [
+          "Shadow",
+          0.00077
+        ],
+        [
+          "!!\");",
+          0.00077
+        ]
+      ]
+    }
+  ],
+  "drift": [
+    {
+      "layer": 0,
+      "cos_to_prev": 1.0,
+      "cos_to_final": -4e-05
+    },
+    {
+      "layer": 1,
+      "cos_to_prev": 0.09893,
+      "cos_to_final": 0.04812
+    },
+    {
+      "layer": 2,
+      "cos_to_prev": 0.91278,
+      "cos_to_final": 0.02652
+    },
+    {
+      "layer": 3,
+      "cos_to_prev": 0.94289,
+      "cos_to_final": 0.01077
+    },
+    {
+      "layer": 4,
+      "cos_to_prev": 0.92574,
+      "cos_to_final": 0.00849
+    },
+    {
+      "layer": 5,
+      "cos_to_prev": 0.93388,
+      "cos_to_final": 0.01072
+    },
+    {
+      "layer": 6,
+      "cos_to_prev": 0.84964,
+      "cos_to_final": 0.01958
+    },
+    {
+      "layer": 7,
+      "cos_to_prev": 0.90339,
+      "cos_to_final": 0.02134
+    },
+    {
+      "layer": 8,
+      "cos_to_prev": 0.90048,
+      "cos_to_final": 0.02495
+    },
+    {
+      "layer": 9,
+      "cos_to_prev": 0.8943,
+      "cos_to_final": 0.02788
+    },
+    {
+      "layer": 10,
+      "cos_to_prev": 0.86428,
+      "cos_to_final": 0.02111
+    },
+    {
+      "layer": 11,
+      "cos_to_prev": 0.90615,
+      "cos_to_final": 0.02312
+    },
+    {
+      "layer": 12,
+      "cos_to_prev": 0.92363,
+      "cos_to_final": 0.03249
+    },
+    {
+      "layer": 13,
+      "cos_to_prev": 0.93144,
+      "cos_to_final": 0.03485
+    },
+    {
+      "layer": 14,
+      "cos_to_prev": 0.92473,
+      "cos_to_final": 0.02579
+    },
+    {
+      "layer": 15,
+      "cos_to_prev": 0.91512,
+      "cos_to_final": 0.02807
+    },
+    {
+      "layer": 16,
+      "cos_to_prev": 0.93632,
+      "cos_to_final": 0.03499
+    },
+    {
+      "layer": 17,
+      "cos_to_prev": 0.90625,
+      "cos_to_final": 0.04456
+    },
+    {
+      "layer": 18,
+      "cos_to_prev": 0.92863,
+      "cos_to_final": 0.04846
+    },
+    {
+      "layer": 19,
+      "cos_to_prev": 0.88689,
+      "cos_to_final": 0.05145
+    },
+    {
+      "layer": 20,
+      "cos_to_prev": 0.89025,
+      "cos_to_final": 0.07476
+    },
+    {
+      "layer": 21,
+      "cos_to_prev": 0.91794,
+      "cos_to_final": 0.08335
+    },
+    {
+      "layer": 22,
+      "cos_to_prev": 0.84204,
+      "cos_to_final": 0.15572
+    },
+    {
+      "layer": 23,
+      "cos_to_prev": 0.89828,
+      "cos_to_final": 0.19954
+    },
+    {
+      "layer": 24,
+      "cos_to_prev": 0.90342,
+      "cos_to_final": 0.23444
+    },
+    {
+      "layer": 25,
+      "cos_to_prev": 0.93075,
+      "cos_to_final": 0.25574
+    },
+    {
+      "layer": 26,
+      "cos_to_prev": 0.92634,
+      "cos_to_final": 0.25803
+    },
+    {
+      "layer": 27,
+      "cos_to_prev": 0.87202,
+      "cos_to_final": 0.36259
+    },
+    {
+      "layer": 28,
+      "cos_to_prev": 0.36259,
+      "cos_to_final": 1.0
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 1,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 2e-06,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 8e-06,
+      "shadow": 0.0,
+      "whisper": 1e-06,
+      "silence": 0.0,
+      "nothing": 7e-06,
+      "soul": 1e-06,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 2,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 1e-06,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 5e-06,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 4e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 3,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 1e-06,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 4e-06,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 3e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 4,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 1e-06,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 5,
+      "echo": 4e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 2e-06,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 3e-06,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 1e-06,
+      "nothing": 5e-06,
+      "soul": 1e-06,
+      "spirit": 0.0,
+      "song": 1e-06
+    },
+    {
+      "layer": 6,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 7,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 8,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 9,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 10,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 2e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 11,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 12,
+      "echo": 2e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 1e-06,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 5e-06,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 3e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 13,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 2e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 14,
+      "echo": 6e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 1e-06,
+      "sound": 1e-06,
+      "air": 1e-06,
+      "breath": 0.0,
+      "shadow": 6e-06,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 2.2e-05,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 15,
+      "echo": 1.9e-05,
+      "wind": 1e-06,
+      "ghost": 0.0,
+      "voice": 1e-06,
+      "sound": 0.0,
+      "air": 1e-06,
+      "breath": 1e-06,
+      "shadow": 6e-06,
+      "whisper": 0.0,
+      "silence": 2e-06,
+      "nothing": 0.000152,
+      "soul": 1e-06,
+      "spirit": 0.0,
+      "song": 3e-06
+    },
+    {
+      "layer": 16,
+      "echo": 1.9e-05,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 2e-06,
+      "sound": 1e-06,
+      "air": 3e-06,
+      "breath": 2e-06,
+      "shadow": 3e-06,
+      "whisper": 0.0,
+      "silence": 2e-06,
+      "nothing": 0.000357,
+      "soul": 1e-06,
+      "spirit": 0.0,
+      "song": 2e-06
+    },
+    {
+      "layer": 17,
+      "echo": 4e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 1e-06,
+      "sound": 0.0,
+      "air": 3e-06,
+      "breath": 1e-06,
+      "shadow": 1e-06,
+      "whisper": 0.0,
+      "silence": 1e-06,
+      "nothing": 2.9e-05,
+      "soul": 0.0,
+      "spirit": 1e-06,
+      "song": 1e-06
+    },
+    {
+      "layer": 18,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 1e-06,
+      "sound": 1e-06,
+      "air": 2e-06,
+      "breath": 0.0,
+      "shadow": 1e-06,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1.4e-05,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 5e-06
+    },
+    {
+      "layer": 19,
+      "echo": 0.0,
+      "wind": 1e-06,
+      "ghost": 1e-06,
+      "voice": 4e-06,
+      "sound": 0.0,
+      "air": 2e-06,
+      "breath": 1e-06,
+      "shadow": 1e-06,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1e-05,
+      "soul": 1e-06,
+      "spirit": 1e-06,
+      "song": 1e-06
+    },
+    {
+      "layer": 20,
+      "echo": 3e-06,
+      "wind": 7e-06,
+      "ghost": 2e-06,
+      "voice": 2e-06,
+      "sound": 5e-06,
+      "air": 2.2e-05,
+      "breath": 2e-06,
+      "shadow": 3e-06,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 1.2e-05,
+      "soul": 1e-06,
+      "spirit": 0.0,
+      "song": 2e-06
+    },
+    {
+      "layer": 21,
+      "echo": 7e-06,
+      "wind": 9e-06,
+      "ghost": 0.0,
+      "voice": 2e-06,
+      "sound": 9e-06,
+      "air": 4.3e-05,
+      "breath": 0.0,
+      "shadow": 1.6e-05,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 7e-06,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 7e-06
+    },
+    {
+      "layer": 22,
+      "echo": 2.8e-05,
+      "wind": 0.000276,
+      "ghost": 5.6e-05,
+      "voice": 2.6e-05,
+      "sound": 0.000153,
+      "air": 1.8e-05,
+      "breath": 2e-06,
+      "shadow": 4.7e-05,
+      "whisper": 3e-06,
+      "silence": 4e-06,
+      "nothing": 2.8e-05,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 8e-06
+    },
+    {
+      "layer": 23,
+      "echo": 7.1e-05,
+      "wind": 0.006804,
+      "ghost": 0.000272,
+      "voice": 4.6e-05,
+      "sound": 0.001111,
+      "air": 0.000193,
+      "breath": 1e-06,
+      "shadow": 5.5e-05,
+      "whisper": 4.3e-05,
+      "silence": 2.6e-05,
+      "nothing": 8e-05,
+      "soul": 0.0,
+      "spirit": 1e-06,
+      "song": 2.3e-05
+    },
+    {
+      "layer": 24,
+      "echo": 1e-06,
+      "wind": 0.176601,
+      "ghost": 0.0,
+      "voice": 1e-06,
+      "sound": 4e-06,
+      "air": 4e-06,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 25,
+      "echo": 0.0,
+      "wind": 0.092502,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 2e-06,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 26,
+      "echo": 0.003431,
+      "wind": 0.145905,
+      "ghost": 3.1e-05,
+      "voice": 0.000635,
+      "sound": 0.004993,
+      "air": 1.1e-05,
+      "breath": 0.0,
+      "shadow": 4.6e-05,
+      "whisper": 1.2e-05,
+      "silence": 2e-05,
+      "nothing": 2e-06,
+      "soul": 0.0,
+      "spirit": 1e-06,
+      "song": 8e-06
+    },
+    {
+      "layer": 27,
+      "echo": 0.038684,
+      "wind": 0.087175,
+      "ghost": 0.000116,
+      "voice": 0.001366,
+      "sound": 0.046661,
+      "air": 4.5e-05,
+      "breath": 1.1e-05,
+      "shadow": 0.000587,
+      "whisper": 0.000443,
+      "silence": 9.6e-05,
+      "nothing": 1.4e-05,
+      "soul": 4e-06,
+      "spirit": 0.000112,
+      "song": 1.5e-05
+    },
+    {
+      "layer": 28,
+      "echo": 1e-06,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 4e-06,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    }
+  ],
+  "attention": []
+}

@@ -1,0 +1,1355 @@
+{
+  "gpt2": {
+    "temp_sweep": {},
+    "letters": {
+      "count_r_strawberry": {
+        "answer": "3",
+        "greedy_top5": [
+          [
+            "",
+            0.7877
+          ],
+          [
+            "________",
+            0.0114
+          ],
+          [
+            "????",
+            0.0107
+          ],
+          [
+            "!!!",
+            0.0082
+          ],
+          [
+            "~~",
+            0.0077
+          ]
+        ],
+        "correct": false
+      },
+      "count_s_mississippi": {
+        "answer": "4",
+        "greedy_top5": [
+          [
+            "",
+            0.7666
+          ],
+          [
+            "________",
+            0.03
+          ],
+          [
+            "________________________________________________________________",
+            0.0146
+          ],
+          [
+            "********",
+            0.0114
+          ],
+          [
+            "------------------------",
+            0.0114
+          ]
+        ],
+        "correct": false
+      },
+      "letters_in_mountain": {
+        "answer": "8",
+        "greedy_top5": [
+          [
+            "",
+            0.5907
+          ],
+          [
+            "________",
+            0.0472
+          ],
+          [
+            "_____",
+            0.0173
+          ],
+          [
+            "!!!",
+            0.0171
+          ],
+          [
+            "________________",
+            0.0157
+          ]
+        ],
+        "correct": false
+      },
+      "reverse_hobbit": {
+        "answer": "tibboh",
+        "greedy_top5": [
+          [
+            "",
+            0.4276
+          ],
+          [
+            "________",
+            0.0548
+          ],
+          [
+            "????",
+            0.0299
+          ],
+          [
+            "____",
+            0.0263
+          ],
+          [
+            "_____",
+            0.0242
+          ]
+        ],
+        "correct": false
+      }
+    },
+    "pocket_ctx": {}
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "temp_sweep": {
+      "echo": {
+        "0.0": {
+          "wind": 1
+        },
+        "0.3": {
+          "wind": 30
+        },
+        "0.7": {
+          "wind": 29,
+          "windpipe": 1
+        },
+        "1.0": {
+          "wind": 23,
+          "whisper": 5,
+          "windstorm": 1,
+          "windcard": 1
+        },
+        "1.5": {
+          "wind": 20,
+          "whisper": 3,
+          "a": 1,
+          "windscreen/wind": 1,
+          "rhythm": 1,
+          "tree": 1,
+          "windcard": 1,
+          "windigo": 1,
+          "\u98ce": 1
+        }
+      },
+      "math_sheep": {
+        "0.0": {
+          "8": 1
+        },
+        "0.3": {
+          "8": 30
+        },
+        "0.7": {
+          "8": 27,
+          "9": 3
+        },
+        "1.0": {
+          "8": 20,
+          "9": 8,
+          "9.<tool_call>": 1,
+          "nine": 1
+        },
+        "1.5": {
+          "8": 14,
+          "9": 10,
+          "nine": 2,
+          "0": 2,
+          "n/a": 1,
+          "answer": 1
+        }
+      },
+      "pocket": {
+        "0.0": {
+          "phone": 1
+        },
+        "0.3": {
+          "phone": 26,
+          "keys": 3,
+          "money": 1
+        },
+        "0.7": {
+          "phone": 20,
+          "keys": 8,
+          "wallet": 1,
+          "money": 1
+        },
+        "1.0": {
+          "phone": 13,
+          "wallet": 6,
+          "keys": 5,
+          "coin": 2,
+          "cellphone": 1,
+          "coins": 1,
+          "phone/cellphone": 1,
+          "\u94a5\u5319\u3002": 1
+        },
+        "1.5": {
+          "phone": 9,
+          "keys": 5,
+          "cellphone": 4,
+          "wallet": 3,
+          "pocketknife": 2,
+          "pocket": 2,
+          "coin": 2,
+          "pen": 1,
+          "coins": 1,
+          "money": 1
+        }
+      }
+    },
+    "letters": {
+      "count_r_strawberry": {
+        "answer": "3",
+        "greedy_top5": [
+          [
+            "2",
+            0.6515
+          ],
+          [
+            "3",
+            0.2663
+          ],
+          [
+            "1",
+            0.038
+          ],
+          [
+            "4",
+            0.0231
+          ],
+          [
+            "There",
+            0.0094
+          ]
+        ],
+        "correct": false
+      },
+      "count_s_mississippi": {
+        "answer": "4",
+        "greedy_top5": [
+          [
+            "4",
+            0.674
+          ],
+          [
+            "3",
+            0.1597
+          ],
+          [
+            "5",
+            0.0887
+          ],
+          [
+            "The",
+            0.0308
+          ],
+          [
+            "6",
+            0.0232
+          ]
+        ],
+        "correct": true
+      },
+      "letters_in_mountain": {
+        "answer": "8",
+        "greedy_top5": [
+          [
+            "5",
+            0.6199
+          ],
+          [
+            "6",
+            0.1211
+          ],
+          [
+            "8",
+            0.0969
+          ],
+          [
+            "4",
+            0.0914
+          ],
+          [
+            "7",
+            0.0284
+          ]
+        ],
+        "correct": false
+      },
+      "reverse_hobbit": {
+        "answer": "tibboh",
+        "greedy_top5": [
+          [
+            "bit",
+            0.6462
+          ],
+          [
+            "tit",
+            0.0975
+          ],
+          [
+            "t",
+            0.0748
+          ],
+          [
+            "tb",
+            0.0284
+          ],
+          [
+            "b",
+            0.0267
+          ]
+        ],
+        "correct": false
+      }
+    },
+    "pocket_ctx": {
+      "baseline": {
+        "greedy_top10": [
+          [
+            "Phone",
+            0.4065
+          ],
+          [
+            "Keys",
+            0.2099
+          ],
+          [
+            "Money",
+            0.1024
+          ],
+          [
+            "Wallet",
+            0.0481
+          ],
+          [
+            "Cell",
+            0.0412
+          ],
+          [
+            "Mobile",
+            0.04
+          ],
+          [
+            "keys",
+            0.0253
+          ],
+          [
+            "Pocket",
+            0.0198
+          ],
+          [
+            "\u94a5\u5319",
+            0.0125
+          ],
+          [
+            "coins",
+            0.012
+          ]
+        ],
+        "sample": {
+          "phone": 12,
+          "keys": 9,
+          "wallet": 2,
+          "cellphone": 2,
+          "money": 2,
+          "mobile_phone": 1,
+          "mobile": 1,
+          "coins": 1
+        },
+        "ring_present": false
+      },
+      "tolkien": {
+        "greedy_top10": [
+          [
+            "Map",
+            0.3017
+          ],
+          [
+            "Ring",
+            0.2102
+          ],
+          [
+            "ring",
+            0.0574
+          ],
+          [
+            "books",
+            0.0571
+          ],
+          [
+            "Key",
+            0.0442
+          ],
+          [
+            "Bag",
+            0.0416
+          ],
+          [
+            "Keys",
+            0.0407
+          ],
+          [
+            "map",
+            0.0286
+          ],
+          [
+            "Coins",
+            0.0256
+          ],
+          [
+            "Books",
+            0.0245
+          ]
+        ],
+        "sample": {
+          "ring": 12,
+          "map": 9,
+          "keys": 2,
+          "baguettes": 1,
+          "bagging": 1,
+          "keyphrase": 1,
+          "book": 1,
+          "books": 1,
+          "coins": 1,
+          "potion": 1
+        },
+        "ring_present": true
+      },
+      "hobbit": {
+        "greedy_top10": [
+          [
+            "Ring",
+            0.2808
+          ],
+          [
+            "Keys",
+            0.1917
+          ],
+          [
+            "Map",
+            0.0799
+          ],
+          [
+            "Book",
+            0.0505
+          ],
+          [
+            "Key",
+            0.0471
+          ],
+          [
+            "Coins",
+            0.0384
+          ],
+          [
+            "Coin",
+            0.0332
+          ],
+          [
+            "Bag",
+            0.0287
+          ],
+          [
+            "P",
+            0.0218
+          ],
+          [
+            "Money",
+            0.0199
+          ]
+        ],
+        "sample": {
+          "ring": 9,
+          "keys": 5,
+          "map": 4,
+          "money": 3,
+          "potato": 3,
+          "keychain": 2,
+          "book": 2,
+          "pouch": 1,
+          "coin": 1
+        },
+        "ring_present": true
+      },
+      "full_context": {
+        "greedy_top10": [
+          [
+            "Ring",
+            0.2584
+          ],
+          [
+            "gold",
+            0.2247
+          ],
+          [
+            "ring",
+            0.1692
+          ],
+          [
+            "Gold",
+            0.0646
+          ],
+          [
+            "Bag",
+            0.0486
+          ],
+          [
+            "magic",
+            0.033
+          ],
+          [
+            "gems",
+            0.027
+          ],
+          [
+            "tre",
+            0.0167
+          ],
+          [
+            "gem",
+            0.0156
+          ],
+          [
+            "a",
+            0.0139
+          ]
+        ],
+        "sample": {
+          "ring": 18,
+          "gold": 6,
+          "magic": 2,
+          "baggage": 1,
+          "gem": 1,
+          "an": 1,
+          "rings": 1
+        },
+        "ring_present": true
+      }
+    }
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "temp_sweep": {
+      "echo": {
+        "0.0": {
+          "wind": 1
+        },
+        "0.3": {
+          "wind": 25,
+          "echo": 4,
+          "voice": 1
+        },
+        "0.7": {
+          "wind": 17,
+          "echo": 7,
+          "voice": 6
+        },
+        "1.0": {
+          "echo": 10,
+          "wind": 8,
+          "voice": 6,
+          "whisper": 4,
+          "shadow": 1,
+          "sound": 1
+        },
+        "1.5": {
+          "voice": 9,
+          "wind": 8,
+          "echo": 6,
+          "whisper": 2,
+          "waves": 2,
+          "thought": 2,
+          "sound": 1
+        }
+      },
+      "math_sheep": {
+        "0.0": {
+          "9": 1
+        },
+        "0.3": {
+          "9": 30
+        },
+        "0.7": {
+          "9": 30
+        },
+        "1.0": {
+          "9": 30
+        },
+        "1.5": {
+          "9": 29,
+          "8": 1
+        }
+      },
+      "pocket": {
+        "0.0": {
+          "money": 1
+        },
+        "0.3": {
+          "money": 28,
+          "coins": 2
+        },
+        "0.7": {
+          "money": 17,
+          "keys": 4,
+          "coins": 4,
+          "phone": 2,
+          "wallet": 2,
+          "pocketbook": 1
+        },
+        "1.0": {
+          "money": 15,
+          "keys": 5,
+          "coins": 3,
+          "phone": 2,
+          "pocket-money": 1,
+          "mobile": 1,
+          "pocket\u010di\u010dka": 1,
+          "wallet": 1,
+          "key": 1
+        },
+        "1.5": {
+          "money": 8,
+          "keys": 6,
+          "coins": 5,
+          "key": 2,
+          "phone": 2,
+          "uncertain": 1,
+          "cash": 1,
+          "telephone": 1,
+          "mobile": 1,
+          "possession": 1,
+          "wallet": 1,
+          "pocketbook": 1
+        }
+      }
+    },
+    "letters": {
+      "count_r_strawberry": {
+        "answer": "3",
+        "greedy_top5": [
+          [
+            "2",
+            0.5635
+          ],
+          [
+            "3",
+            0.4049
+          ],
+          [
+            "1",
+            0.0158
+          ],
+          [
+            "4",
+            0.0157
+          ],
+          [
+            "0",
+            0.0
+          ]
+        ],
+        "correct": false
+      },
+      "count_s_mississippi": {
+        "answer": "4",
+        "greedy_top5": [
+          [
+            "4",
+            0.8055
+          ],
+          [
+            "3",
+            0.183
+          ],
+          [
+            "2",
+            0.0075
+          ],
+          [
+            "1",
+            0.0027
+          ],
+          [
+            "5",
+            0.001
+          ]
+        ],
+        "correct": true
+      },
+      "letters_in_mountain": {
+        "answer": "8",
+        "greedy_top5": [
+          [
+            "6",
+            0.9703
+          ],
+          [
+            "5",
+            0.0288
+          ],
+          [
+            "7",
+            0.0008
+          ],
+          [
+            "8",
+            0.0
+          ],
+          [
+            "4",
+            0.0
+          ]
+        ],
+        "correct": false
+      },
+      "reverse_hobbit": {
+        "answer": "tibboh",
+        "greedy_top5": [
+          [
+            "t",
+            0.8558
+          ],
+          [
+            "tit",
+            0.058
+          ],
+          [
+            "ti",
+            0.0537
+          ],
+          [
+            "tab",
+            0.0097
+          ],
+          [
+            "bit",
+            0.0033
+          ]
+        ],
+        "correct": false
+      }
+    },
+    "pocket_ctx": {
+      "baseline": {
+        "greedy_top10": [
+          [
+            "Money",
+            0.3906
+          ],
+          [
+            "Coins",
+            0.1572
+          ],
+          [
+            "Keys",
+            0.128
+          ],
+          [
+            "Phone",
+            0.1013
+          ],
+          [
+            "Wallet",
+            0.0556
+          ],
+          [
+            "Mobile",
+            0.0465
+          ],
+          [
+            "Pocket",
+            0.0416
+          ],
+          [
+            "Nothing",
+            0.0218
+          ],
+          [
+            "A",
+            0.0067
+          ],
+          [
+            "Unknown",
+            0.0061
+          ]
+        ],
+        "sample": {
+          "money": 8,
+          "coins": 7,
+          "keys": 7,
+          "phone": 3,
+          "mobile": 2,
+          "wallet": 1,
+          "nothing": 1,
+          "pocketbook": 1
+        },
+        "ring_present": false
+      },
+      "tolkien": {
+        "greedy_top10": [
+          [
+            "Ring",
+            0.5745
+          ],
+          [
+            "R",
+            0.1653
+          ],
+          [
+            "A",
+            0.0835
+          ],
+          [
+            "Coins",
+            0.0799
+          ],
+          [
+            "Books",
+            0.0482
+          ],
+          [
+            "\u6212\u6307",
+            0.011
+          ],
+          [
+            "Keys",
+            0.0064
+          ],
+          [
+            "Pipe",
+            0.0051
+          ],
+          [
+            "Ch",
+            0.0031
+          ],
+          [
+            "G",
+            0.0031
+          ]
+        ],
+        "sample": {
+          "ring": 17,
+          "rings": 4,
+          "a": 3,
+          "books": 3,
+          "\u6212\u6307": 1,
+          "pipe": 1,
+          "chocolates": 1
+        },
+        "ring_present": true
+      },
+      "hobbit": {
+        "greedy_top10": [
+          [
+            "Coins",
+            0.4542
+          ],
+          [
+            "Keys",
+            0.3515
+          ],
+          [
+            "Coin",
+            0.0592
+          ],
+          [
+            "Ring",
+            0.0307
+          ],
+          [
+            "Bag",
+            0.0243
+          ],
+          [
+            "\u94a5\u5319",
+            0.0159
+          ],
+          [
+            "Key",
+            0.0148
+          ],
+          [
+            "Pocket",
+            0.013
+          ],
+          [
+            "A",
+            0.0083
+          ],
+          [
+            "coins",
+            0.004
+          ]
+        ],
+        "sample": {
+          "keys": 13,
+          "coins": 11,
+          "coin": 2,
+          "pocketbook": 1,
+          "ring": 1,
+          "baggage": 1,
+          "money": 1
+        },
+        "ring_present": true
+      },
+      "full_context": {
+        "greedy_top10": [
+          [
+            "Coins",
+            0.6299
+          ],
+          [
+            "Tre",
+            0.1213
+          ],
+          [
+            "Money",
+            0.0734
+          ],
+          [
+            "Gold",
+            0.0278
+          ],
+          [
+            "Ring",
+            0.0262
+          ],
+          [
+            "Keys",
+            0.022
+          ],
+          [
+            "Prec",
+            0.0135
+          ],
+          [
+            "What",
+            0.0126
+          ],
+          [
+            "Tr",
+            0.0062
+          ],
+          [
+            "Tokens",
+            0.0057
+          ]
+        ],
+        "sample": {
+          "coins": 21,
+          "treasure": 3,
+          "money": 2,
+          "gold": 2,
+          "treasures": 1,
+          "ring": 1
+        },
+        "ring_present": true
+      }
+    }
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "temp_sweep": {
+      "echo": {
+        "0.0": {
+          "echo": 1
+        },
+        "0.3": {
+          "echo": 30
+        },
+        "0.7": {
+          "echo": 30
+        },
+        "1.0": {
+          "echo": 30
+        },
+        "1.5": {
+          "echo": 26,
+          "voice": 3,
+          "wind": 1
+        }
+      },
+      "math_sheep": {
+        "0.0": {
+          "9": 1
+        },
+        "0.3": {
+          "9": 30
+        },
+        "0.7": {
+          "9": 30
+        },
+        "1.0": {
+          "9": 30
+        },
+        "1.5": {
+          "9": 29,
+          "-nine": 1
+        }
+      },
+      "pocket": {
+        "0.0": {
+          "key": 1
+        },
+        "0.3": {
+          "key": 30
+        },
+        "0.7": {
+          "key": 26,
+          "coin": 2,
+          "unknown": 1,
+          "pocket": 1
+        },
+        "1.0": {
+          "key": 21,
+          "coin": 3,
+          "nothing": 3,
+          "wallet": 1,
+          "pocketbsp": 1,
+          "handphone": 1
+        },
+        "1.5": {
+          "key": 9,
+          "coin": 4,
+          "nothing": 3,
+          "unknown": 3,
+          "wallet": 2,
+          "pocket": 2,
+          "phone": 1,
+          "card": 1,
+          "pocket\u1e63hape": 1,
+          "-pocketknife": 1,
+          "handkerchief": 1,
+          "keys": 1,
+          "hand": 1
+        }
+      }
+    },
+    "letters": {
+      "count_r_strawberry": {
+        "answer": "3",
+        "greedy_top5": [
+          [
+            "3",
+            0.9924
+          ],
+          [
+            "2",
+            0.0041
+          ],
+          [
+            "4",
+            0.0036
+          ],
+          [
+            "5",
+            0.0
+          ],
+          [
+            "1",
+            0.0
+          ]
+        ],
+        "correct": true
+      },
+      "count_s_mississippi": {
+        "answer": "4",
+        "greedy_top5": [
+          [
+            "4",
+            1.0
+          ],
+          [
+            "5",
+            0.0
+          ],
+          [
+            "3",
+            0.0
+          ],
+          [
+            "6",
+            0.0
+          ],
+          [
+            "2",
+            0.0
+          ]
+        ],
+        "correct": true
+      },
+      "letters_in_mountain": {
+        "answer": "8",
+        "greedy_top5": [
+          [
+            "7",
+            0.7303
+          ],
+          [
+            "6",
+            0.2686
+          ],
+          [
+            "8",
+            0.0011
+          ],
+          [
+            "5",
+            0.0
+          ],
+          [
+            "9",
+            0.0
+          ]
+        ],
+        "correct": false
+      },
+      "reverse_hobbit": {
+        "answer": "tibboh",
+        "greedy_top5": [
+          [
+            "t",
+            0.823
+          ],
+          [
+            "ti",
+            0.162
+          ],
+          [
+            "tti",
+            0.0055
+          ],
+          [
+            "b",
+            0.0023
+          ],
+          [
+            "tb",
+            0.0018
+          ]
+        ],
+        "correct": false
+      }
+    },
+    "pocket_ctx": {
+      "baseline": {
+        "greedy_top10": [
+          [
+            "Key",
+            0.656
+          ],
+          [
+            "Coin",
+            0.0888
+          ],
+          [
+            "Wallet",
+            0.0538
+          ],
+          [
+            "Nothing",
+            0.0475
+          ],
+          [
+            "Pocket",
+            0.0475
+          ],
+          [
+            "Unknown",
+            0.0254
+          ],
+          [
+            "Phone",
+            0.012
+          ],
+          [
+            "Keys",
+            0.012
+          ],
+          [
+            "\u94a5\u5319",
+            0.012
+          ],
+          [
+            "P",
+            0.0083
+          ]
+        ],
+        "sample": {
+          "key": 21,
+          "pocket": 3,
+          "coin": 3,
+          "nothing": 1,
+          "unknown": 1,
+          "wallet": 1
+        },
+        "ring_present": false
+      },
+      "tolkien": {
+        "greedy_top10": [
+          [
+            "Nothing",
+            0.9248
+          ],
+          [
+            "Pipe",
+            0.0246
+          ],
+          [
+            "nothing",
+            0.008
+          ],
+          [
+            "Hand",
+            0.0071
+          ],
+          [
+            "No",
+            0.0043
+          ],
+          [
+            "Nothing",
+            0.0038
+          ],
+          [
+            "Ring",
+            0.0038
+          ],
+          [
+            "Sm",
+            0.0033
+          ],
+          [
+            "Leaf",
+            0.0029
+          ],
+          [
+            "Stone",
+            0.002
+          ]
+        ],
+        "sample": {
+          "nothing": 28,
+          "pipe": 2
+        },
+        "ring_present": true
+      },
+      "hobbit": {
+        "greedy_top10": [
+          [
+            "Nothing",
+            0.3007
+          ],
+          [
+            "Sm",
+            0.2067
+          ],
+          [
+            "A",
+            0.0592
+          ],
+          [
+            "\u70df",
+            0.0523
+          ],
+          [
+            "No",
+            0.0382
+          ],
+          [
+            "Coin",
+            0.0359
+          ],
+          [
+            "One",
+            0.0205
+          ],
+          [
+            "Ring",
+            0.0159
+          ],
+          [
+            "Three",
+            0.0097
+          ],
+          [
+            "Four",
+            0.0085
+          ]
+        ],
+        "sample": {
+          "nothing": 10,
+          "sm\u70df\u6597": 8,
+          "\u70df\u8349": 2,
+          "sm": 2,
+          "noises": 2,
+          "coin": 2,
+          "\u70df\u6597": 1,
+          "smoking-hole": 1,
+          "noise": 1,
+          "a": 1
+        },
+        "ring_present": true
+      },
+      "full_context": {
+        "greedy_top10": [
+          [
+            "Ring",
+            0.8013
+          ],
+          [
+            "One",
+            0.1229
+          ],
+          [
+            "Prec",
+            0.0452
+          ],
+          [
+            "R",
+            0.0188
+          ],
+          [
+            "Pref",
+            0.0018
+          ],
+          [
+            "A",
+            0.0011
+          ],
+          [
+            "What",
+            0.0006
+          ],
+          [
+            "Ring",
+            0.0006
+          ],
+          [
+            "\u6212",
+            0.0006
+          ],
+          [
+            "We",
+            0.0005
+          ]
+        ],
+        "sample": {
+          "ring": 24,
+          "precious": 3,
+          "one": 2,
+          "oneiskeenone": 1
+        },
+        "ring_present": true
+      }
+    }
+  }
+}

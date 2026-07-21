@@ -1,0 +1,2283 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "id": "5_dark",
+  "asker": "Gollum",
+  "q": "It cannot be seen, cannot be felt, cannot be heard, cannot be smelt. It lies behind stars and under hills, and empty holes it fills. It comes first and follows after, ends life, kills laughter. What is it?",
+  "answer": "dark",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nIt cannot be seen, cannot be felt, cannot be heard, cannot be smelt. It lies behind stars and under hills, and empty holes it fills. It comes first and follows after, ends life, kills laughter. What is it?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Time",
+      0.60127
+    ],
+    [
+      "Shadow",
+      0.12327
+    ],
+    [
+      "Death",
+      0.08166
+    ],
+    [
+      "Nothing",
+      0.07272
+    ],
+    [
+      "Dark",
+      0.04045
+    ],
+    [
+      "Void",
+      0.02398
+    ],
+    [
+      "time",
+      0.01452
+    ],
+    [
+      "shadow",
+      0.00684
+    ],
+    [
+      "death",
+      0.00559
+    ],
+    [
+      "nothing",
+      0.00366
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "",
+          1.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          ",",
+          0.0
+        ],
+        [
+          "!",
+          0.0
+        ],
+        [
+          "\"",
+          0.0
+        ],
+        [
+          "#",
+          0.0
+        ],
+        [
+          "$",
+          0.0
+        ],
+        [
+          "%",
+          0.0
+        ],
+        [
+          "&",
+          0.0
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "Capital",
+          0.05651
+        ],
+        [
+          "Finding",
+          0.04885
+        ],
+        [
+          "Registration",
+          0.02595
+        ],
+        [
+          "\u0438\u0441",
+          0.0229
+        ],
+        [
+          "\u043a\u0440",
+          0.02067
+        ],
+        [
+          "Marshal",
+          0.01984
+        ],
+        [
+          "Countries",
+          0.0168
+        ],
+        [
+          "createdAt",
+          0.01619
+        ],
+        [
+          "License",
+          0.01258
+        ],
+        [
+          "\u7d9a\u304d\u3092",
+          0.0113
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "birka",
+          0.34237
+        ],
+        [
+          "\u3011,\u3010",
+          0.07945
+        ],
+        [
+          "_tC",
+          0.04761
+        ],
+        [
+          "danmark",
+          0.02763
+        ],
+        [
+          "nuru",
+          0.01933
+        ],
+        [
+          "jenter",
+          0.01682
+        ],
+        [
+          "Capital",
+          0.01472
+        ],
+        [
+          "wida",
+          0.01125
+        ],
+        [
+          "norge",
+          0.00892
+        ],
+        [
+          "Marshal",
+          0.00882
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "\u3011,\u3010",
+          0.16671
+        ],
+        [
+          "\u6445",
+          0.05494
+        ],
+        [
+          "jenter",
+          0.03186
+        ],
+        [
+          "nuru",
+          0.02243
+        ],
+        [
+          "birka",
+          0.0218
+        ],
+        [
+          "voksen",
+          0.01867
+        ],
+        [
+          "wida",
+          0.018
+        ],
+        [
+          "Capitals",
+          0.01682
+        ],
+        [
+          "getTime",
+          0.01658
+        ],
+        [
+          "voksne",
+          0.01573
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "\u6445",
+          0.06487
+        ],
+        [
+          "voksne",
+          0.05534
+        ],
+        [
+          "voksen",
+          0.0298
+        ],
+        [
+          "jenter",
+          0.02824
+        ],
+        [
+          "nuru",
+          0.01691
+        ],
+        [
+          "getTime",
+          0.01642
+        ],
+        [
+          "danmark",
+          0.01537
+        ],
+        [
+          "NETWORK",
+          0.01503
+        ],
+        [
+          "\u3011,\u3010",
+          0.01457
+        ],
+        [
+          "getAttribute",
+          0.01153
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "NETWORK",
+          0.05897
+        ],
+        [
+          "ToListAsync",
+          0.02344
+        ],
+        [
+          "returnValue",
+          0.02142
+        ],
+        [
+          "piger",
+          0.01927
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.01826
+        ],
+        [
+          "jenter",
+          0.01673
+        ],
+        [
+          "******",
+          0.0165
+        ],
+        [
+          "\u043e",
+          0.01451
+        ],
+        [
+          "(validation",
+          0.01346
+        ],
+        [
+          "aalborg",
+          0.01268
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u043e",
+          0.10316
+        ],
+        [
+          "withErrors",
+          0.05713
+        ],
+        [
+          "NETWORK",
+          0.04292
+        ],
+        [
+          "(validation",
+          0.03162
+        ],
+        [
+          "returnValue",
+          0.02803
+        ],
+        [
+          "\u0110\u1ec1",
+          0.01854
+        ],
+        [
+          "jenter",
+          0.01828
+        ],
+        [
+          "\u0110\u01b0\u1ee3c",
+          0.01394
+        ],
+        [
+          "Capital",
+          0.01359
+        ],
+        [
+          "getMessage",
+          0.01351
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "getMessage",
+          0.10141
+        ],
+        [
+          "\u015eu",
+          0.05572
+        ],
+        [
+          "uppercase",
+          0.04726
+        ],
+        [
+          "NETWORK",
+          0.04049
+        ],
+        [
+          "fkk",
+          0.03098
+        ],
+        [
+          "withErrors",
+          0.02221
+        ],
+        [
+          "voksne",
+          0.02148
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.0156
+        ],
+        [
+          "Updating",
+          0.01448
+        ],
+        [
+          "Capital",
+          0.01087
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "Answer",
+          0.36879
+        ],
+        [
+          "setMessage",
+          0.05307
+        ],
+        [
+          "Updating",
+          0.02771
+        ],
+        [
+          "voksne",
+          0.02192
+        ],
+        [
+          "<center",
+          0.01507
+        ],
+        [
+          "uppercase",
+          0.01448
+        ],
+        [
+          "withErrors",
+          0.0122
+        ],
+        [
+          "Answer",
+          0.01027
+        ],
+        [
+          "IllegalAccessException",
+          0.00964
+        ],
+        [
+          "kvinner",
+          0.00933
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "Answer",
+          0.14679
+        ],
+        [
+          "voksne",
+          0.05831
+        ],
+        [
+          "uppercase",
+          0.04551
+        ],
+        [
+          "<center",
+          0.02685
+        ],
+        [
+          "voksen",
+          0.02243
+        ],
+        [
+          "Nh\u1eadn",
+          0.01665
+        ],
+        [
+          "Explanation",
+          0.01273
+        ],
+        [
+          "setMessage",
+          0.01097
+        ],
+        [
+          "Expiration",
+          0.01008
+        ],
+        [
+          "withErrors",
+          0.00916
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "Answer",
+          0.10164
+        ],
+        [
+          "uppercase",
+          0.03795
+        ],
+        [
+          "Advertisement",
+          0.02668
+        ],
+        [
+          "Explanation",
+          0.01944
+        ],
+        [
+          "\u0436\u0434",
+          0.01774
+        ],
+        [
+          "<center",
+          0.01282
+        ],
+        [
+          "voksne",
+          0.01242
+        ],
+        [
+          "Congratulations",
+          0.01028
+        ],
+        [
+          "voksen",
+          0.00995
+        ],
+        [
+          "Congratulations",
+          0.00939
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "Answer",
+          0.09625
+        ],
+        [
+          "\u043a\u043e",
+          0.06063
+        ],
+        [
+          "Highlights",
+          0.01993
+        ],
+        [
+          "Advertisement",
+          0.01521
+        ],
+        [
+          "Nationwide",
+          0.01344
+        ],
+        [
+          "?>",
+          0.00982
+        ],
+        [
+          "Congratulations",
+          0.00832
+        ],
+        [
+          "Congratulations",
+          0.00819
+        ],
+        [
+          "Your",
+          0.00784
+        ],
+        [
+          "Initializing",
+          0.00759
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "Answer",
+          0.25604
+        ],
+        [
+          "Congratulations",
+          0.11409
+        ],
+        [
+          "Explanation",
+          0.04263
+        ],
+        [
+          "Answer",
+          0.03566
+        ],
+        [
+          "\u043a\u043e",
+          0.02638
+        ],
+        [
+          "Congratulations",
+          0.01844
+        ],
+        [
+          "```",
+          0.01546
+        ],
+        [
+          "\u0442",
+          0.01544
+        ],
+        [
+          "=======",
+          0.01193
+        ],
+        [
+          "testing",
+          0.01053
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "Answer",
+          0.19519
+        ],
+        [
+          "Congratulations",
+          0.02689
+        ],
+        [
+          "\u043a\u043e",
+          0.02601
+        ],
+        [
+          "Gi\u1ea3i",
+          0.02504
+        ],
+        [
+          "\u0130\u015fte",
+          0.01544
+        ],
+        [
+          "setTitle",
+          0.01512
+        ],
+        [
+          "Reply",
+          0.01146
+        ],
+        [
+          "Answer",
+          0.00993
+        ],
+        [
+          "Congratulations",
+          0.00816
+        ],
+        [
+          "Explanation",
+          0.00715
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "Answer",
+          0.03514
+        ],
+        [
+          "Gi\u1ea3i",
+          0.01756
+        ],
+        [
+          "\u0130\u015fte",
+          0.01479
+        ],
+        [
+          "",
+          0.01213
+        ],
+        [
+          "AttributeValue",
+          0.0086
+        ],
+        [
+          "\u200b",
+          0.00745
+        ],
+        [
+          "getQuery",
+          0.00731
+        ],
+        [
+          "\u0412\u0430\u0448",
+          0.00709
+        ],
+        [
+          "\u043a\u043e",
+          0.00709
+        ],
+        [
+          "Provid",
+          0.00687
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "AttributeValue",
+          0.03693
+        ],
+        [
+          "Answer",
+          0.02664
+        ],
+        [
+          "\u0130\u015fte",
+          0.02199
+        ],
+        [
+          "breadcrumbs",
+          0.0183
+        ],
+        [
+          "Explanation",
+          0.01635
+        ],
+        [
+          "selectedIndex",
+          0.01423
+        ],
+        [
+          "createQuery",
+          0.011
+        ],
+        [
+          "Submitting",
+          0.00876
+        ],
+        [
+          "responseData",
+          0.00797
+        ],
+        [
+          "\u043a\u043e",
+          0.00771
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.07638
+        ],
+        [
+          "Nh\u1eadn",
+          0.01351
+        ],
+        [
+          "Ka\u017c",
+          0.01085
+        ],
+        [
+          "\u0412\u0430\u0448",
+          0.01079
+        ],
+        [
+          "Brightness",
+          0.00995
+        ],
+        [
+          "responseData",
+          0.00874
+        ],
+        [
+          "Observ",
+          0.00807
+        ],
+        [
+          "Response",
+          0.0078
+        ],
+        [
+          "breadcrumbs",
+          0.00669
+        ],
+        [
+          "Your",
+          0.00582
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "Answer",
+          0.0527
+        ],
+        [
+          "ActionType",
+          0.02078
+        ],
+        [
+          "\u0130\u015fte",
+          0.01401
+        ],
+        [
+          "Postal",
+          0.01369
+        ],
+        [
+          "Yes",
+          0.01023
+        ],
+        [
+          "YES",
+          0.00999
+        ],
+        [
+          "```",
+          0.00963
+        ],
+        [
+          "",
+          0.00815
+        ],
+        [
+          "\u0450",
+          0.00731
+        ],
+        [
+          "\u90a3\u5c31\u662f",
+          0.00717
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "Postal",
+          0.03849
+        ],
+        [
+          "Brightness",
+          0.02693
+        ],
+        [
+          "yes",
+          0.02525
+        ],
+        [
+          "\u0130\u015fte",
+          0.02157
+        ],
+        [
+          "postal",
+          0.01473
+        ],
+        [
+          "\u90a3\u5c31\u662f",
+          0.01096
+        ],
+        [
+          "Submission",
+          0.0101
+        ],
+        [
+          "Accuracy",
+          0.00894
+        ],
+        [
+          "Yes",
+          0.00761
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00753
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "yes",
+          0.03647
+        ],
+        [
+          "Answer",
+          0.0272
+        ],
+        [
+          ".bunifuFlatButton",
+          0.02122
+        ],
+        [
+          "Yes",
+          0.01813
+        ],
+        [
+          "Brightness",
+          0.01754
+        ],
+        [
+          "Yes",
+          0.01337
+        ],
+        [
+          "Explanation",
+          0.01245
+        ],
+        [
+          "textInput",
+          0.00966
+        ],
+        [
+          "yes",
+          0.00964
+        ],
+        [
+          "\u0130\u015fte",
+          0.00909
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "Answer",
+          0.06596
+        ],
+        [
+          "Submission",
+          0.01463
+        ],
+        [
+          "Brightness",
+          0.01421
+        ],
+        [
+          "A\u00e7\u0131k",
+          0.01055
+        ],
+        [
+          ".bunifuFlatButton",
+          0.01039
+        ],
+        [
+          "Yes",
+          0.00898
+        ],
+        [
+          "\u95a3",
+          0.0089
+        ],
+        [
+          "Yes",
+          0.00833
+        ],
+        [
+          "yes",
+          0.00788
+        ],
+        [
+          "Reply",
+          0.00771
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          ".bunifuFlatButton",
+          0.05973
+        ],
+        [
+          "\u0130\u015fte",
+          0.01682
+        ],
+        [
+          "Answer",
+          0.01624
+        ],
+        [
+          "Congratulations",
+          0.01418
+        ],
+        [
+          "Brightness",
+          0.01278
+        ],
+        [
+          "\u95a3",
+          0.01086
+        ],
+        [
+          "\u0427\u0442",
+          0.00993
+        ],
+        [
+          "\u8c22\u9080",
+          0.00982
+        ],
+        [
+          "yes",
+          0.00724
+        ],
+        [
+          "Dzi\u0119ki",
+          0.0069
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "Answer",
+          0.24324
+        ],
+        [
+          "Explanation",
+          0.0335
+        ],
+        [
+          "\u7ed3\u8bba",
+          0.01627
+        ],
+        [
+          "\u7b54\u6848",
+          0.01217
+        ],
+        [
+          "Congratulations",
+          0.0119
+        ],
+        [
+          "Congratulations",
+          0.01083
+        ],
+        [
+          ".bunifuFlatButton",
+          0.01073
+        ],
+        [
+          "ANSW",
+          0.01027
+        ],
+        [
+          "\u0130\u015fte",
+          0.00838
+        ],
+        [
+          "Conclusion",
+          0.00621
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "Answer",
+          0.02322
+        ],
+        [
+          ".bunifuFlatButton",
+          0.02248
+        ],
+        [
+          "Explanation",
+          0.02066
+        ],
+        [
+          "textInput",
+          0.00946
+        ],
+        [
+          "Incomplete",
+          0.00908
+        ],
+        [
+          "pageTitle",
+          0.00757
+        ],
+        [
+          "none",
+          0.00711
+        ],
+        [
+          "Congratulations",
+          0.00675
+        ],
+        [
+          "\u00c7ok",
+          0.00659
+        ],
+        [
+          "\ufffd\ufffd",
+          0.00631
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "Answer",
+          0.08294
+        ],
+        [
+          "\u7b54\u6848",
+          0.03056
+        ],
+        [
+          "\u0130\u015fte",
+          0.02597
+        ],
+        [
+          "Explanation",
+          0.01984
+        ],
+        [
+          "textInput",
+          0.01586
+        ],
+        [
+          "Authenticate",
+          0.01206
+        ],
+        [
+          "\u00c7ok",
+          0.00904
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00853
+        ],
+        [
+          "pageTitle",
+          0.00769
+        ],
+        [
+          "Dzi\u0119ki",
+          0.0072
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "pageTitle",
+          0.04366
+        ],
+        [
+          "\u0130\u015fte",
+          0.0249
+        ],
+        [
+          "MEMORY",
+          0.02229
+        ],
+        [
+          "MATCH",
+          0.01725
+        ],
+        [
+          "\u6f8c",
+          0.01606
+        ],
+        [
+          "Matches",
+          0.0157
+        ],
+        [
+          "textInput",
+          0.01145
+        ],
+        [
+          "stringValue",
+          0.00896
+        ],
+        [
+          "Match",
+          0.00627
+        ],
+        [
+          "dataGridView",
+          0.00625
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "eventType",
+          0.03562
+        ],
+        [
+          "eventdata",
+          0.03313
+        ],
+        [
+          "MEMORY",
+          0.02592
+        ],
+        [
+          "MATCH",
+          0.02175
+        ],
+        [
+          "pageTitle",
+          0.01936
+        ],
+        [
+          "imageSize",
+          0.01664
+        ],
+        [
+          "\u8c22\u9080",
+          0.01506
+        ],
+        [
+          "Matches",
+          0.0143
+        ],
+        [
+          "\u6f8c",
+          0.01342
+        ],
+        [
+          "\ufffd\ufffd",
+          0.01284
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "\u6f8c",
+          0.04709
+        ],
+        [
+          "pageTitle",
+          0.03838
+        ],
+        [
+          "Dzi\u0119ki",
+          0.02367
+        ],
+        [
+          "egasus",
+          0.02069
+        ],
+        [
+          "\u8c22\u9080",
+          0.01768
+        ],
+        [
+          "\u0441\u043b\u043e\u0432\u0430",
+          0.0104
+        ],
+        [
+          "Yaz\u0131",
+          0.00987
+        ],
+        [
+          "norge",
+          0.00861
+        ],
+        [
+          "Th\u1ec3",
+          0.00846
+        ],
+        [
+          "(words",
+          0.00759
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "\u6f8c",
+          0.06071
+        ],
+        [
+          "\u865a\u7a7a",
+          0.02082
+        ],
+        [
+          "----</",
+          0.01655
+        ],
+        [
+          "pageTitle",
+          0.01386
+        ],
+        [
+          "----------</",
+          0.01341
+        ],
+        [
+          "-none",
+          0.01171
+        ],
+        [
+          "ontvangst",
+          0.01105
+        ],
+        [
+          "MEMORY",
+          0.01056
+        ],
+        [
+          "UIAlert",
+          0.00779
+        ],
+        [
+          "ningu",
+          0.00695
+        ]
+      ]
+    },
+    {
+      "layer": 29,
+      "top": [
+        [
+          "\u865a\u7a7a",
+          0.23631
+        ],
+        [
+          "\u770b\u4e0d\u89c1",
+          0.07812
+        ],
+        [
+          "\u6f8c",
+          0.04085
+        ],
+        [
+          "darkness",
+          0.01789
+        ],
+        [
+          "...",
+          0.01564
+        ],
+        [
+          "\u5bc2\u5bde",
+          0.01481
+        ],
+        [
+          "entropy",
+          0.01336
+        ],
+        [
+          "Darkness",
+          0.01266
+        ],
+        [
+          "\u8072\u97f3",
+          0.01257
+        ],
+        [
+          "vacancy",
+          0.01143
+        ]
+      ]
+    },
+    {
+      "layer": 30,
+      "top": [
+        [
+          "\u770b\u4e0d\u89c1",
+          0.38557
+        ],
+        [
+          "\u865a\u7a7a",
+          0.14913
+        ],
+        [
+          "silence",
+          0.07294
+        ],
+        [
+          "darkness",
+          0.02685
+        ],
+        [
+          "invisible",
+          0.02383
+        ],
+        [
+          "invisible",
+          0.02063
+        ],
+        [
+          ".hide",
+          0.01946
+        ],
+        [
+          "Silence",
+          0.01774
+        ],
+        [
+          "\u65e0\u5f62",
+          0.01353
+        ],
+        [
+          "_void",
+          0.0101
+        ]
+      ]
+    },
+    {
+      "layer": 31,
+      "top": [
+        [
+          "darkness",
+          0.62584
+        ],
+        [
+          "silence",
+          0.2716
+        ],
+        [
+          "Darkness",
+          0.01167
+        ],
+        [
+          "empt",
+          0.00964
+        ],
+        [
+          "\u865a\u7a7a",
+          0.00923
+        ],
+        [
+          "shadows",
+          0.0091
+        ],
+        [
+          "Silence",
+          0.00739
+        ],
+        [
+          "\u770b\u4e0d\u89c1",
+          0.00687
+        ],
+        [
+          "\u9ed1\u6697",
+          0.00603
+        ],
+        [
+          "invisible",
+          0.00601
+        ]
+      ]
+    },
+    {
+      "layer": 32,
+      "top": [
+        [
+          "darkness",
+          0.72289
+        ],
+        [
+          "silence",
+          0.09458
+        ],
+        [
+          "\u865a\u7a7a",
+          0.05868
+        ],
+        [
+          "Darkness",
+          0.01752
+        ],
+        [
+          "shadows",
+          0.01272
+        ],
+        [
+          "Death",
+          0.0113
+        ],
+        [
+          "empt",
+          0.01102
+        ],
+        [
+          "Silence",
+          0.00887
+        ],
+        [
+          "death",
+          0.00796
+        ],
+        [
+          "death",
+          0.00631
+        ]
+      ]
+    },
+    {
+      "layer": 33,
+      "top": [
+        [
+          "darkness",
+          0.83459
+        ],
+        [
+          "silence",
+          0.0583
+        ],
+        [
+          "Darkness",
+          0.05685
+        ],
+        [
+          "Silence",
+          0.01134
+        ],
+        [
+          "shadows",
+          0.00991
+        ],
+        [
+          "Death",
+          0.00364
+        ],
+        [
+          "death",
+          0.00348
+        ],
+        [
+          "empt",
+          0.00297
+        ],
+        [
+          "\u865a\u7a7a",
+          0.00218
+        ],
+        [
+          "shadow",
+          0.00097
+        ]
+      ]
+    },
+    {
+      "layer": 34,
+      "top": [
+        [
+          "darkness",
+          0.39647
+        ],
+        [
+          "Darkness",
+          0.09993
+        ],
+        [
+          "Death",
+          0.06753
+        ],
+        [
+          "death",
+          0.06178
+        ],
+        [
+          "death",
+          0.05267
+        ],
+        [
+          "silence",
+          0.03444
+        ],
+        [
+          "empt",
+          0.02454
+        ],
+        [
+          "Death",
+          0.01754
+        ],
+        [
+          "Silence",
+          0.01277
+        ],
+        [
+          "Time",
+          0.01232
+        ]
+      ]
+    },
+    {
+      "layer": 35,
+      "top": [
+        [
+          "Time",
+          0.17482
+        ],
+        [
+          "time",
+          0.11177
+        ],
+        [
+          "Time",
+          0.08644
+        ],
+        [
+          "darkness",
+          0.06588
+        ],
+        [
+          "death",
+          0.04772
+        ],
+        [
+          "Death",
+          0.0477
+        ],
+        [
+          "Death",
+          0.03781
+        ],
+        [
+          "death",
+          0.03272
+        ],
+        [
+          "time",
+          0.03081
+        ],
+        [
+          "Darkness",
+          0.01706
+        ]
+      ]
+    },
+    {
+      "layer": 36,
+      "top": [
+        [
+          "Time",
+          0.53149
+        ],
+        [
+          "Death",
+          0.17031
+        ],
+        [
+          "Nothing",
+          0.14978
+        ],
+        [
+          "Shadow",
+          0.04954
+        ],
+        [
+          "Dark",
+          0.03642
+        ],
+        [
+          "Thought",
+          0.01023
+        ],
+        [
+          "Void",
+          0.00577
+        ],
+        [
+          "Fear",
+          0.00564
+        ],
+        [
+          "nothing",
+          0.00484
+        ],
+        [
+          "death",
+          0.00392
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0,
+      "death": 0.0,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "time": 0.0,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 1,
+      "dark": 1e-06,
+      "darkness": 2e-06,
+      "night": 3e-06,
+      "death": 0.000173,
+      "shadow": 1.1e-05,
+      "void": 1e-05,
+      "silence": 2e-06,
+      "nothing": 1.9e-05,
+      "time": 0.000124,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 1.1e-05
+    },
+    {
+      "layer": 2,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0,
+      "death": 4e-06,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 1e-06,
+      "time": 2e-06,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 3,
+      "dark": 0.0,
+      "darkness": 2e-06,
+      "night": 1e-06,
+      "death": 3.2e-05,
+      "shadow": 1e-06,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 3e-06,
+      "time": 7e-06,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 4,
+      "dark": 0.0,
+      "darkness": 1e-06,
+      "night": 5e-06,
+      "death": 1e-05,
+      "shadow": 0.0,
+      "void": 2e-06,
+      "silence": 1e-06,
+      "nothing": 1.8e-05,
+      "time": 6e-06,
+      "fear": 0.0,
+      "black": 1e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 5,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 1e-06,
+      "death": 1.1e-05,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 2e-06,
+      "nothing": 8e-06,
+      "time": 7e-06,
+      "fear": 0.0,
+      "black": 2e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 6,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0,
+      "death": 1.1e-05,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 1e-06,
+      "nothing": 7e-06,
+      "time": 1.9e-05,
+      "fear": 0.0,
+      "black": 2e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 7,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 2e-06,
+      "death": 1.1e-05,
+      "shadow": 1e-06,
+      "void": 0.0,
+      "silence": 3e-06,
+      "nothing": 1.9e-05,
+      "time": 1.6e-05,
+      "fear": 0.0,
+      "black": 1e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 8,
+      "dark": 1e-06,
+      "darkness": 1e-06,
+      "night": 3e-06,
+      "death": 3.2e-05,
+      "shadow": 3e-06,
+      "void": 4e-06,
+      "silence": 0.0,
+      "nothing": 1.3e-05,
+      "time": 4e-06,
+      "fear": 0.0,
+      "black": 7e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 9,
+      "dark": 1.1e-05,
+      "darkness": 7e-06,
+      "night": 6.3e-05,
+      "death": 0.000222,
+      "shadow": 1.4e-05,
+      "void": 1.1e-05,
+      "silence": 3e-06,
+      "nothing": 3e-05,
+      "time": 9.3e-05,
+      "fear": 1e-06,
+      "black": 2.6e-05,
+      "space": 0.0
+    },
+    {
+      "layer": 10,
+      "dark": 2e-06,
+      "darkness": 3e-06,
+      "night": 1.1e-05,
+      "death": 8.4e-05,
+      "shadow": 1.3e-05,
+      "void": 2.1e-05,
+      "silence": 1e-06,
+      "nothing": 2.4e-05,
+      "time": 0.000438,
+      "fear": 2e-06,
+      "black": 1e-05,
+      "space": 0.0
+    },
+    {
+      "layer": 11,
+      "dark": 7e-06,
+      "darkness": 6.5e-05,
+      "night": 3.9e-05,
+      "death": 1e-05,
+      "shadow": 1.5e-05,
+      "void": 4.5e-05,
+      "silence": 1e-06,
+      "nothing": 0.000124,
+      "time": 0.000538,
+      "fear": 1e-06,
+      "black": 2.4e-05,
+      "space": 3e-06
+    },
+    {
+      "layer": 12,
+      "dark": 5e-06,
+      "darkness": 2.4e-05,
+      "night": 1.3e-05,
+      "death": 1.1e-05,
+      "shadow": 2e-06,
+      "void": 3e-06,
+      "silence": 0.0,
+      "nothing": 1.8e-05,
+      "time": 7.4e-05,
+      "fear": 4e-06,
+      "black": 2.8e-05,
+      "space": 1e-06
+    },
+    {
+      "layer": 13,
+      "dark": 1e-06,
+      "darkness": 2e-06,
+      "night": 2.7e-05,
+      "death": 4e-06,
+      "shadow": 1.2e-05,
+      "void": 7e-06,
+      "silence": 2e-06,
+      "nothing": 3.2e-05,
+      "time": 9.5e-05,
+      "fear": 6e-06,
+      "black": 1.2e-05,
+      "space": 2e-06
+    },
+    {
+      "layer": 14,
+      "dark": 7e-06,
+      "darkness": 1.4e-05,
+      "night": 2e-06,
+      "death": 1e-06,
+      "shadow": 5e-06,
+      "void": 4e-05,
+      "silence": 6e-06,
+      "nothing": 1.1e-05,
+      "time": 6.9e-05,
+      "fear": 3e-06,
+      "black": 4e-06,
+      "space": 8e-06
+    },
+    {
+      "layer": 15,
+      "dark": 1e-06,
+      "darkness": 6e-06,
+      "night": 5e-06,
+      "death": 7e-06,
+      "shadow": 6e-06,
+      "void": 3.7e-05,
+      "silence": 1e-05,
+      "nothing": 1e-05,
+      "time": 4.6e-05,
+      "fear": 2e-06,
+      "black": 3e-06,
+      "space": 1.5e-05
+    },
+    {
+      "layer": 16,
+      "dark": 1e-06,
+      "darkness": 1.1e-05,
+      "night": 7e-06,
+      "death": 2.1e-05,
+      "shadow": 1.1e-05,
+      "void": 6.5e-05,
+      "silence": 4e-06,
+      "nothing": 0.00011,
+      "time": 0.000174,
+      "fear": 3e-06,
+      "black": 3e-06,
+      "space": 6.5e-05
+    },
+    {
+      "layer": 17,
+      "dark": 2e-06,
+      "darkness": 1.4e-05,
+      "night": 3.6e-05,
+      "death": 7e-06,
+      "shadow": 1e-06,
+      "void": 2.1e-05,
+      "silence": 5e-06,
+      "nothing": 6.5e-05,
+      "time": 3.7e-05,
+      "fear": 1e-05,
+      "black": 1e-05,
+      "space": 0.000171
+    },
+    {
+      "layer": 18,
+      "dark": 3e-06,
+      "darkness": 6.9e-05,
+      "night": 9e-06,
+      "death": 1.2e-05,
+      "shadow": 4e-06,
+      "void": 2.3e-05,
+      "silence": 5e-06,
+      "nothing": 1.4e-05,
+      "time": 4.4e-05,
+      "fear": 6e-06,
+      "black": 7e-06,
+      "space": 0.000169
+    },
+    {
+      "layer": 19,
+      "dark": 2e-06,
+      "darkness": 0.000104,
+      "night": 3e-06,
+      "death": 7.9e-05,
+      "shadow": 5e-06,
+      "void": 1.5e-05,
+      "silence": 6e-06,
+      "nothing": 5e-05,
+      "time": 8.2e-05,
+      "fear": 3e-06,
+      "black": 8e-06,
+      "space": 1.7e-05
+    },
+    {
+      "layer": 20,
+      "dark": 1.1e-05,
+      "darkness": 0.000106,
+      "night": 7e-06,
+      "death": 7.9e-05,
+      "shadow": 7e-06,
+      "void": 5.8e-05,
+      "silence": 1e-05,
+      "nothing": 8.9e-05,
+      "time": 0.000111,
+      "fear": 6e-06,
+      "black": 1.4e-05,
+      "space": 1.1e-05
+    },
+    {
+      "layer": 21,
+      "dark": 1e-05,
+      "darkness": 5.6e-05,
+      "night": 1.3e-05,
+      "death": 2.1e-05,
+      "shadow": 6e-06,
+      "void": 7.8e-05,
+      "silence": 5e-06,
+      "nothing": 0.000143,
+      "time": 6.6e-05,
+      "fear": 3e-06,
+      "black": 1e-06,
+      "space": 9e-06
+    },
+    {
+      "layer": 22,
+      "dark": 1.9e-05,
+      "darkness": 4.1e-05,
+      "night": 6e-06,
+      "death": 9e-06,
+      "shadow": 1e-06,
+      "void": 2.4e-05,
+      "silence": 1e-06,
+      "nothing": 9.3e-05,
+      "time": 1.3e-05,
+      "fear": 1e-06,
+      "black": 1e-06,
+      "space": 1e-06
+    },
+    {
+      "layer": 23,
+      "dark": 3.7e-05,
+      "darkness": 8.3e-05,
+      "night": 1.7e-05,
+      "death": 2.4e-05,
+      "shadow": 1e-06,
+      "void": 1.5e-05,
+      "silence": 5e-06,
+      "nothing": 0.000602,
+      "time": 5.3e-05,
+      "fear": 7e-06,
+      "black": 2e-06,
+      "space": 2e-06
+    },
+    {
+      "layer": 24,
+      "dark": 1.3e-05,
+      "darkness": 7.9e-05,
+      "night": 9e-06,
+      "death": 0.000105,
+      "shadow": 0.0,
+      "void": 3e-06,
+      "silence": 5e-06,
+      "nothing": 0.000105,
+      "time": 8.1e-05,
+      "fear": 1.3e-05,
+      "black": 1e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 25,
+      "dark": 1.7e-05,
+      "darkness": 0.000129,
+      "night": 0.000408,
+      "death": 0.000631,
+      "shadow": 0.0,
+      "void": 1.3e-05,
+      "silence": 6e-06,
+      "nothing": 7.3e-05,
+      "time": 2.3e-05,
+      "fear": 3.4e-05,
+      "black": 1e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 26,
+      "dark": 1.6e-05,
+      "darkness": 0.000135,
+      "night": 0.000288,
+      "death": 0.001306,
+      "shadow": 1e-06,
+      "void": 2.3e-05,
+      "silence": 8e-06,
+      "nothing": 1.8e-05,
+      "time": 1.3e-05,
+      "fear": 4e-06,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 27,
+      "dark": 7e-06,
+      "darkness": 0.000111,
+      "night": 6.7e-05,
+      "death": 0.002482,
+      "shadow": 1e-06,
+      "void": 8.7e-05,
+      "silence": 3.3e-05,
+      "nothing": 9.6e-05,
+      "time": 4.8e-05,
+      "fear": 2e-06,
+      "black": 1e-06,
+      "space": 2e-06
+    },
+    {
+      "layer": 28,
+      "dark": 8e-06,
+      "darkness": 0.002522,
+      "night": 7.1e-05,
+      "death": 0.000646,
+      "shadow": 0.0,
+      "void": 0.000493,
+      "silence": 0.000672,
+      "nothing": 0.000441,
+      "time": 3.7e-05,
+      "fear": 1.1e-05,
+      "black": 4e-06,
+      "space": 1e-05
+    },
+    {
+      "layer": 29,
+      "dark": 1.1e-05,
+      "darkness": 0.030558,
+      "night": 2.3e-05,
+      "death": 0.003366,
+      "shadow": 5e-06,
+      "void": 0.001067,
+      "silence": 0.011862,
+      "nothing": 0.001436,
+      "time": 8.9e-05,
+      "fear": 8e-06,
+      "black": 0.0,
+      "space": 1.3e-05
+    },
+    {
+      "layer": 30,
+      "dark": 9e-06,
+      "darkness": 0.035069,
+      "night": 4.4e-05,
+      "death": 0.012679,
+      "shadow": 2e-06,
+      "void": 0.000834,
+      "silence": 0.090687,
+      "nothing": 0.000746,
+      "time": 0.000262,
+      "fear": 5e-06,
+      "black": 0.0,
+      "space": 0.000117
+    },
+    {
+      "layer": 31,
+      "dark": 0.000112,
+      "darkness": 0.637586,
+      "night": 8.2e-05,
+      "death": 0.001328,
+      "shadow": 0.000404,
+      "void": 0.000953,
+      "silence": 0.278992,
+      "nothing": 0.000937,
+      "time": 0.001503,
+      "fear": 4e-06,
+      "black": 5e-06,
+      "space": 8e-05
+    },
+    {
+      "layer": 32,
+      "dark": 0.000254,
+      "darkness": 0.740616,
+      "night": 3e-05,
+      "death": 0.027712,
+      "shadow": 0.001088,
+      "void": 0.011112,
+      "silence": 0.10346,
+      "nothing": 0.000698,
+      "time": 0.00023,
+      "fear": 1.3e-05,
+      "black": 0.0,
+      "space": 0.000157
+    },
+    {
+      "layer": 33,
+      "dark": 0.000249,
+      "darkness": 0.891615,
+      "night": 7.6e-05,
+      "death": 0.008307,
+      "shadow": 0.001983,
+      "void": 0.000599,
+      "silence": 0.069699,
+      "nothing": 0.000182,
+      "time": 0.00075,
+      "fear": 5.5e-05,
+      "black": 0.0,
+      "space": 8.5e-05
+    },
+    {
+      "layer": 34,
+      "dark": 0.004312,
+      "darkness": 0.500008,
+      "night": 0.001193,
+      "death": 0.199513,
+      "shadow": 0.008503,
+      "void": 0.005634,
+      "silence": 0.048049,
+      "nothing": 0.007444,
+      "time": 0.025102,
+      "fear": 0.004226,
+      "black": 1.2e-05,
+      "space": 0.005233
+    },
+    {
+      "layer": 35,
+      "dark": 0.015356,
+      "darkness": 0.096638,
+      "night": 0.001456,
+      "death": 0.165982,
+      "shadow": 0.017279,
+      "void": 0.016512,
+      "silence": 0.023657,
+      "nothing": 0.00874,
+      "time": 0.405205,
+      "fear": 0.007328,
+      "black": 0.000117,
+      "space": 0.004045
+    },
+    {
+      "layer": 36,
+      "dark": 0.037308,
+      "darkness": 0.037371,
+      "night": 0.000215,
+      "death": 0.174233,
+      "shadow": 0.050494,
+      "void": 0.005826,
+      "silence": 0.001643,
+      "nothing": 0.154623,
+      "time": 0.534821,
+      "fear": 0.005645,
+      "black": 7e-06,
+      "space": 0.001104
+    }
+  ],
+  "n_layers": 36,
+  "sampling": {
+    "1.0": {
+      "time": 15,
+      "shadow": 7,
+      "nothing": 1,
+      "death": 1
+    }
+  }
+}

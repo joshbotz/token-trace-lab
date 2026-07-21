@@ -1,0 +1,979 @@
+{
+  "model": "gpt2",
+  "n_layers": 12,
+  "device": "mps",
+  "prompt": "I speak without a mouth and hear without ears. I have no body, but I come alive with the wind. What am I?\nThe answer is the single word \"",
+  "tokens": [
+    "I",
+    "\u0120speak",
+    "\u0120without",
+    "\u0120a",
+    "\u0120mouth",
+    "\u0120and",
+    "\u0120hear",
+    "\u0120without",
+    "\u0120ears",
+    ".",
+    "\u0120I",
+    "\u0120have",
+    "\u0120no",
+    "\u0120body",
+    ",",
+    "\u0120but",
+    "\u0120I",
+    "\u0120come",
+    "\u0120alive",
+    "\u0120with",
+    "\u0120the",
+    "\u0120wind",
+    ".",
+    "\u0120What",
+    "\u0120am",
+    "\u0120I",
+    "?",
+    "\u010a",
+    "The",
+    "\u0120answer",
+    "\u0120is",
+    "\u0120the",
+    "\u0120single",
+    "\u0120word",
+    "\u0120\""
+  ],
+  "watch_ids": {
+    "echo": 9809,
+    "wind": 2344,
+    "ghost": 10905,
+    "voice": 3809,
+    "sound": 2128,
+    "air": 1633,
+    "breath": 8033,
+    "shadow": 9082,
+    "whisper": 31992,
+    "silence": 9550,
+    "nothing": 2147,
+    "soul": 5848,
+    "spirit": 4437,
+    "song": 3496
+  },
+  "final_top": [
+    [
+      "I",
+      0.14841
+    ],
+    [
+      "my",
+      0.01212
+    ],
+    [
+      "no",
+      0.0104
+    ],
+    [
+      "life",
+      0.01022
+    ],
+    [
+      "God",
+      0.01006
+    ],
+    [
+      "you",
+      0.00929
+    ],
+    [
+      "me",
+      0.0088
+    ],
+    [
+      "the",
+      0.00848
+    ],
+    [
+      "f",
+      0.00721
+    ],
+    [
+      "in",
+      0.0069
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "corrid",
+          0.91519
+        ],
+        [
+          "destro",
+          0.06167
+        ],
+        [
+          "arrang",
+          0.01315
+        ],
+        [
+          "mathemat",
+          0.00815
+        ],
+        [
+          "challeng",
+          0.0013
+        ],
+        [
+          "\"",
+          0.00033
+        ],
+        [
+          "cryst",
+          9e-05
+        ],
+        [
+          "Citiz",
+          6e-05
+        ],
+        [
+          "Antar",
+          1e-05
+        ],
+        [
+          "\"\u2026",
+          1e-05
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "no",
+          0.11038
+        ],
+        [
+          "the",
+          0.10244
+        ],
+        [
+          "I",
+          0.0876
+        ],
+        [
+          "O",
+          0.03384
+        ],
+        [
+          "false",
+          0.03333
+        ],
+        [
+          "two",
+          0.01822
+        ],
+        [
+          "not",
+          0.01647
+        ],
+        [
+          "true",
+          0.01535
+        ],
+        [
+          "t",
+          0.01353
+        ],
+        [
+          "P",
+          0.01248
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "no",
+          0.22106
+        ],
+        [
+          "I",
+          0.06656
+        ],
+        [
+          "the",
+          0.065
+        ],
+        [
+          "you",
+          0.02822
+        ],
+        [
+          "two",
+          0.02616
+        ],
+        [
+          "yes",
+          0.02262
+        ],
+        [
+          "t",
+          0.02144
+        ],
+        [
+          "false",
+          0.0191
+        ],
+        [
+          "under",
+          0.01879
+        ],
+        [
+          "O",
+          0.01641
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "I",
+          0.10734
+        ],
+        [
+          "no",
+          0.10331
+        ],
+        [
+          "Let",
+          0.04056
+        ],
+        [
+          "t",
+          0.03289
+        ],
+        [
+          "little",
+          0.02904
+        ],
+        [
+          "God",
+          0.02754
+        ],
+        [
+          "Yes",
+          0.02355
+        ],
+        [
+          "yes",
+          0.02271
+        ],
+        [
+          "you",
+          0.02252
+        ],
+        [
+          "false",
+          0.02163
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "no",
+          0.05741
+        ],
+        [
+          "I",
+          0.05603
+        ],
+        [
+          "false",
+          0.03961
+        ],
+        [
+          "t",
+          0.03948
+        ],
+        [
+          "O",
+          0.02873
+        ],
+        [
+          "you",
+          0.02289
+        ],
+        [
+          "most",
+          0.02272
+        ],
+        [
+          "true",
+          0.02212
+        ],
+        [
+          "not",
+          0.02131
+        ],
+        [
+          "two",
+          0.01865
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "no",
+          0.13131
+        ],
+        [
+          "No",
+          0.04609
+        ],
+        [
+          "Yes",
+          0.0356
+        ],
+        [
+          "t",
+          0.03205
+        ],
+        [
+          "never",
+          0.03081
+        ],
+        [
+          "yes",
+          0.0299
+        ],
+        [
+          "co",
+          0.02782
+        ],
+        [
+          "Never",
+          0.02768
+        ],
+        [
+          "almost",
+          0.02627
+        ],
+        [
+          "not",
+          0.02534
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "yes",
+          0.35661
+        ],
+        [
+          "never",
+          0.07889
+        ],
+        [
+          "Never",
+          0.04537
+        ],
+        [
+          "not",
+          0.03971
+        ],
+        [
+          "no",
+          0.02981
+        ],
+        [
+          "official",
+          0.02892
+        ],
+        [
+          "almost",
+          0.02295
+        ],
+        [
+          "Yes",
+          0.02019
+        ],
+        [
+          "No",
+          0.01683
+        ],
+        [
+          "real",
+          0.01293
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "yes",
+          0.26356
+        ],
+        [
+          "never",
+          0.06956
+        ],
+        [
+          "self",
+          0.05765
+        ],
+        [
+          "cause",
+          0.04721
+        ],
+        [
+          "fuck",
+          0.03397
+        ],
+        [
+          "not",
+          0.02628
+        ],
+        [
+          "true",
+          0.02142
+        ],
+        [
+          "real",
+          0.01758
+        ],
+        [
+          "Never",
+          0.01509
+        ],
+        [
+          "no",
+          0.01417
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "self",
+          0.21586
+        ],
+        [
+          "real",
+          0.10726
+        ],
+        [
+          "Jew",
+          0.09436
+        ],
+        [
+          "yes",
+          0.03504
+        ],
+        [
+          "fuck",
+          0.03323
+        ],
+        [
+          "Hello",
+          0.03296
+        ],
+        [
+          "true",
+          0.02879
+        ],
+        [
+          "good",
+          0.02359
+        ],
+        [
+          "God",
+          0.02078
+        ],
+        [
+          "correct",
+          0.018
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "real",
+          0.20119
+        ],
+        [
+          "yes",
+          0.14109
+        ],
+        [
+          "self",
+          0.0725
+        ],
+        [
+          "true",
+          0.05507
+        ],
+        [
+          "human",
+          0.04902
+        ],
+        [
+          "fuck",
+          0.03738
+        ],
+        [
+          "no",
+          0.03002
+        ],
+        [
+          "good",
+          0.01802
+        ],
+        [
+          "not",
+          0.01711
+        ],
+        [
+          "don",
+          0.01614
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "human",
+          0.35109
+        ],
+        [
+          "no",
+          0.06379
+        ],
+        [
+          "yes",
+          0.04806
+        ],
+        [
+          "fuck",
+          0.04732
+        ],
+        [
+          "true",
+          0.04004
+        ],
+        [
+          "God",
+          0.03435
+        ],
+        [
+          "real",
+          0.03246
+        ],
+        [
+          "nothing",
+          0.02066
+        ],
+        [
+          "self",
+          0.01695
+        ],
+        [
+          "life",
+          0.01682
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "I",
+          0.17929
+        ],
+        [
+          "human",
+          0.05784
+        ],
+        [
+          "no",
+          0.03965
+        ],
+        [
+          "yes",
+          0.03458
+        ],
+        [
+          "life",
+          0.03326
+        ],
+        [
+          "God",
+          0.03222
+        ],
+        [
+          "you",
+          0.03016
+        ],
+        [
+          "my",
+          0.02469
+        ],
+        [
+          "nothing",
+          0.02262
+        ],
+        [
+          "death",
+          0.0212
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "I",
+          0.01136
+        ],
+        [
+          "The",
+          0.00913
+        ],
+        [
+          "A",
+          0.00708
+        ],
+        [
+          "",
+          0.00649
+        ],
+        [
+          ".",
+          0.00544
+        ],
+        [
+          "-",
+          0.00532
+        ],
+        [
+          "in",
+          0.00483
+        ],
+        [
+          "S",
+          0.00454
+        ],
+        [
+          "a",
+          0.00449
+        ],
+        [
+          "f",
+          0.00422
+        ]
+      ]
+    }
+  ],
+  "drift": [
+    {
+      "layer": 0,
+      "cos_to_prev": 1.0,
+      "cos_to_final": -0.08709
+    },
+    {
+      "layer": 1,
+      "cos_to_prev": 0.23148,
+      "cos_to_final": 0.04445
+    },
+    {
+      "layer": 2,
+      "cos_to_prev": 0.97846,
+      "cos_to_final": 0.06286
+    },
+    {
+      "layer": 3,
+      "cos_to_prev": 0.96417,
+      "cos_to_final": 0.0643
+    },
+    {
+      "layer": 4,
+      "cos_to_prev": 0.96914,
+      "cos_to_final": 0.05744
+    },
+    {
+      "layer": 5,
+      "cos_to_prev": 0.96955,
+      "cos_to_final": 0.06861
+    },
+    {
+      "layer": 6,
+      "cos_to_prev": 0.96489,
+      "cos_to_final": 0.07215
+    },
+    {
+      "layer": 7,
+      "cos_to_prev": 0.9544,
+      "cos_to_final": 0.07606
+    },
+    {
+      "layer": 8,
+      "cos_to_prev": 0.96161,
+      "cos_to_final": 0.08877
+    },
+    {
+      "layer": 9,
+      "cos_to_prev": 0.95175,
+      "cos_to_final": 0.10629
+    },
+    {
+      "layer": 10,
+      "cos_to_prev": 0.95774,
+      "cos_to_final": 0.1206
+    },
+    {
+      "layer": 11,
+      "cos_to_prev": 0.94224,
+      "cos_to_final": 0.28923
+    },
+    {
+      "layer": 12,
+      "cos_to_prev": 0.28923,
+      "cos_to_final": 1.0
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 1,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 2,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 3,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 1e-06,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 4,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 1e-06,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 5,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 1e-06,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 6,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 7,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 8,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 9,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 10,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 0.0,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 11,
+      "echo": 0.0,
+      "wind": 0.0,
+      "ghost": 0.0,
+      "voice": 0.0,
+      "sound": 0.0,
+      "air": 0.0,
+      "breath": 0.0,
+      "shadow": 0.0,
+      "whisper": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "soul": 1e-06,
+      "spirit": 0.0,
+      "song": 0.0
+    },
+    {
+      "layer": 12,
+      "echo": 1e-06,
+      "wind": 1e-06,
+      "ghost": 1e-06,
+      "voice": 2e-06,
+      "sound": 8e-06,
+      "air": 5e-06,
+      "breath": 0.0,
+      "shadow": 1e-06,
+      "whisper": 0.0,
+      "silence": 2e-06,
+      "nothing": 8e-06,
+      "soul": 2e-06,
+      "spirit": 1e-06,
+      "song": 2e-06
+    }
+  ],
+  "attention": []
+}

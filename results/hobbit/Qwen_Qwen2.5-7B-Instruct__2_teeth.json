@@ -1,0 +1,1771 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "id": "2_teeth",
+  "asker": "Bilbo",
+  "q": "Thirty white horses on a red hill, first they champ, then they stamp, then they stand still. What are they?",
+  "answer": "teeth",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nThirty white horses on a red hill, first they champ, then they stamp, then they stand still. What are they?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Te",
+      0.9955
+    ],
+    [
+      "Teeth",
+      0.0028
+    ],
+    [
+      "-te",
+      0.00062
+    ],
+    [
+      "teeth",
+      0.00029
+    ],
+    [
+      "M",
+      0.00018
+    ],
+    [
+      "\u7259\u9f7f",
+      0.00016
+    ],
+    [
+      "To",
+      0.00011
+    ],
+    [
+      "Mill",
+      0.00011
+    ],
+    [
+      "te",
+      8e-05
+    ],
+    [
+      "_te",
+      8e-05
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "rray",
+          0.04152
+        ],
+        [
+          "ystack",
+          0.04152
+        ],
+        [
+          "acements",
+          0.02366
+        ],
+        [
+          "emax",
+          0.02222
+        ],
+        [
+          "emade",
+          0.02088
+        ],
+        [
+          "oins",
+          0.02088
+        ],
+        [
+          "ApiController",
+          0.01961
+        ],
+        [
+          "\u662f",
+          0.01842
+        ],
+        [
+          "vation",
+          0.01626
+        ],
+        [
+          "-----------------------------------------------------------------------------",
+          0.01527
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "-strokes",
+          0.30639
+        ],
+        [
+          "strugg",
+          0.19782
+        ],
+        [
+          "WHETHER",
+          0.0285
+        ],
+        [
+          "algu",
+          0.01525
+        ],
+        [
+          "\u2120",
+          0.01433
+        ],
+        [
+          "\u754c\u7b2c\u4e00",
+          0.01346
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01048
+        ],
+        [
+          ".OrderByDescending",
+          0.00721
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00677
+        ],
+        [
+          "preca",
+          0.00495
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "-strokes",
+          0.87112
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00968
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00909
+        ],
+        [
+          "WHETHER",
+          0.00587
+        ],
+        [
+          "algu",
+          0.00518
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00403
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00334
+        ],
+        [
+          "strugg",
+          0.00123
+        ],
+        [
+          "\u2120",
+          0.0009
+        ],
+        [
+          "/Dk",
+          0.00085
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "-strokes",
+          0.88954
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00872
+        ],
+        [
+          "algu",
+          0.00638
+        ],
+        [
+          "bureaucr",
+          0.00529
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00321
+        ],
+        [
+          "WHETHER",
+          0.00195
+        ],
+        [
+          "sophistic",
+          0.00195
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00195
+        ],
+        [
+          "strugg",
+          0.00161
+        ],
+        [
+          ".RowCount",
+          0.00081
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "-strokes",
+          0.91011
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.01471
+        ],
+        [
+          "\u82e5\u8981",
+          0.0074
+        ],
+        [
+          "algu",
+          0.00541
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00349
+        ],
+        [
+          "sophistic",
+          0.00308
+        ],
+        [
+          "d\u00fcr",
+          0.0029
+        ],
+        [
+          "bureaucr",
+          0.00256
+        ],
+        [
+          "/Dk",
+          0.00176
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00165
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.47553
+        ],
+        [
+          "-strokes",
+          0.34791
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00987
+        ],
+        [
+          "leftright",
+          0.00562
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00528
+        ],
+        [
+          "sophistic",
+          0.00466
+        ],
+        [
+          "\u5fd6",
+          0.00466
+        ],
+        [
+          "bureaucr",
+          0.00411
+        ],
+        [
+          "\u0441\u0434\u0435\u043b\u0430",
+          0.00341
+        ],
+        [
+          "('../../../",
+          0.00301
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.91961
+        ],
+        [
+          "-strokes",
+          0.00902
+        ],
+        [
+          "strugg",
+          0.00426
+        ],
+        [
+          "/Peak",
+          0.00243
+        ],
+        [
+          "bureaucr",
+          0.00228
+        ],
+        [
+          "siden",
+          0.00228
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00201
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00189
+        ],
+        [
+          "licensors",
+          0.00178
+        ],
+        [
+          "sophistic",
+          0.00095
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.95325
+        ],
+        [
+          "bureaucr",
+          0.00775
+        ],
+        [
+          "/Peak",
+          0.00415
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00222
+        ],
+        [
+          "-strokes",
+          0.00173
+        ],
+        [
+          "fick",
+          0.00093
+        ],
+        [
+          "/Dk",
+          0.00056
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00053
+        ],
+        [
+          "longleftrightarrow",
+          0.0005
+        ],
+        [
+          "licensors",
+          0.00034
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.96432
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00573
+        ],
+        [
+          "/Dk",
+          0.00447
+        ],
+        [
+          "bureaucr",
+          0.00307
+        ],
+        [
+          "strugg",
+          0.00198
+        ],
+        [
+          "-strokes",
+          0.0012
+        ],
+        [
+          "longleftrightarrow",
+          0.00064
+        ],
+        [
+          "sophistic",
+          0.0006
+        ],
+        [
+          "d\u00fcr",
+          0.0006
+        ],
+        [
+          "fick",
+          0.00029
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.99673
+        ],
+        [
+          "bureaucr",
+          0.0011
+        ],
+        [
+          "/Dk",
+          0.0002
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00019
+        ],
+        [
+          "strugg",
+          0.00016
+        ],
+        [
+          "enthus",
+          0.00016
+        ],
+        [
+          "fick",
+          9e-05
+        ],
+        [
+          "d\u00fcr",
+          5e-05
+        ],
+        [
+          "modulo",
+          3e-05
+        ],
+        [
+          "\u533b\u79d1",
+          3e-05
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.84511
+        ],
+        [
+          "bureaucr",
+          0.03277
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01366
+        ],
+        [
+          "strugg",
+          0.00999
+        ],
+        [
+          "\u53d6\u51b3",
+          0.00882
+        ],
+        [
+          "fick",
+          0.00443
+        ],
+        [
+          "sophistic",
+          0.00368
+        ],
+        [
+          ".ColumnHeader",
+          0.00345
+        ],
+        [
+          "algu",
+          0.00324
+        ],
+        [
+          "-strokes",
+          0.00305
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.87848
+        ],
+        [
+          "strugg",
+          0.01039
+        ],
+        [
+          "bureaucr",
+          0.00809
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00556
+        ],
+        [
+          "algu",
+          0.00337
+        ],
+        [
+          "libertine",
+          0.00218
+        ],
+        [
+          "ROKE",
+          0.00205
+        ],
+        [
+          "\u53d6\u51b3",
+          0.00205
+        ],
+        [
+          "odesk",
+          0.00181
+        ],
+        [
+          "formulario",
+          0.0017
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.38041
+        ],
+        [
+          "strugg",
+          0.09618
+        ],
+        [
+          "bureaucr",
+          0.03324
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.02432
+        ],
+        [
+          "sophistic",
+          0.01779
+        ],
+        [
+          "isure",
+          0.0084
+        ],
+        [
+          "pione",
+          0.0079
+        ],
+        [
+          "an\u00e1l",
+          0.00742
+        ],
+        [
+          ".ColumnHeader",
+          0.00655
+        ],
+        [
+          "\u5e76\u4e0d\u610f\u5473",
+          0.00655
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.70529
+        ],
+        [
+          "an\u00e1l",
+          0.02569
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.02569
+        ],
+        [
+          "libertine",
+          0.01375
+        ],
+        [
+          "strugg",
+          0.01071
+        ],
+        [
+          "\\model",
+          0.01071
+        ],
+        [
+          "sophistic",
+          0.00888
+        ],
+        [
+          "pione",
+          0.00784
+        ],
+        [
+          "fick",
+          0.00784
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00784
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.46549
+        ],
+        [
+          "strugg",
+          0.0433
+        ],
+        [
+          "bergen",
+          0.04067
+        ],
+        [
+          "an\u00e1l",
+          0.02796
+        ],
+        [
+          "pione",
+          0.01028
+        ],
+        [
+          "bureaucr",
+          0.01028
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00966
+        ],
+        [
+          "libertine",
+          0.00801
+        ],
+        [
+          "fick",
+          0.00752
+        ],
+        [
+          "sophistic",
+          0.00707
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "pione",
+          0.1164
+        ],
+        [
+          "algu",
+          0.08
+        ],
+        [
+          "FindObjectOfType",
+          0.03779
+        ],
+        [
+          "slik",
+          0.02597
+        ],
+        [
+          "an\u00e1l",
+          0.02292
+        ],
+        [
+          "longleftrightarrow",
+          0.02292
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02153
+        ],
+        [
+          "libertine",
+          0.01785
+        ],
+        [
+          "wur",
+          0.0148
+        ],
+        [
+          "boxed",
+          0.0148
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.0663
+        ],
+        [
+          "wur",
+          0.05163
+        ],
+        [
+          "ereotype",
+          0.03778
+        ],
+        [
+          "pione",
+          0.03132
+        ],
+        [
+          "bergen",
+          0.03132
+        ],
+        [
+          "boxed",
+          0.01575
+        ],
+        [
+          "an\u00e1l",
+          0.01306
+        ],
+        [
+          "\\model",
+          0.01226
+        ],
+        [
+          "strugg",
+          0.01152
+        ],
+        [
+          "ROKE",
+          0.01082
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.20335
+        ],
+        [
+          "bergen",
+          0.08477
+        ],
+        [
+          "icester",
+          0.04537
+        ],
+        [
+          "longleftrightarrow",
+          0.02585
+        ],
+        [
+          "strugg",
+          0.01568
+        ],
+        [
+          "pione",
+          0.01384
+        ],
+        [
+          "boxed",
+          0.01384
+        ],
+        [
+          "an\u00e1l",
+          0.01012
+        ],
+        [
+          "libertine",
+          0.00951
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00893
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.55897
+        ],
+        [
+          "bergen",
+          0.03804
+        ],
+        [
+          "bellion",
+          0.0109
+        ],
+        [
+          "wur",
+          0.00903
+        ],
+        [
+          "an\u00e1l",
+          0.00797
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00797
+        ],
+        [
+          "longleftrightarrow",
+          0.00749
+        ],
+        [
+          "\u779f",
+          0.00704
+        ],
+        [
+          "\u6027\u4ef7",
+          0.00354
+        ],
+        [
+          "\u7b11\u610f",
+          0.00354
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "bergen",
+          0.33862
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.05193
+        ],
+        [
+          "algu",
+          0.04044
+        ],
+        [
+          "pione",
+          0.03799
+        ],
+        [
+          "FindObjectOfType",
+          0.0278
+        ],
+        [
+          "wur",
+          0.01795
+        ],
+        [
+          "atatype",
+          0.01159
+        ],
+        [
+          "an\u00e1l",
+          0.01023
+        ],
+        [
+          "sophistic",
+          0.00961
+        ],
+        [
+          "leftright",
+          0.0066
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "bergen",
+          0.17035
+        ],
+        [
+          "\u6027\u4ef7",
+          0.12463
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.09706
+        ],
+        [
+          "",
+          0.02612
+        ],
+        [
+          "algu",
+          0.02612
+        ],
+        [
+          "wur",
+          0.01795
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01795
+        ],
+        [
+          "\u779f",
+          0.01398
+        ],
+        [
+          "pione",
+          0.00961
+        ],
+        [
+          "\u81ea\u7136\u800c",
+          0.00748
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          "bergen",
+          0.20969
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.14412
+        ],
+        [
+          "\u6027\u4ef7",
+          0.06395
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.03644
+        ],
+        [
+          "wur",
+          0.02838
+        ],
+        [
+          ":[\"",
+          0.02838
+        ],
+        [
+          "leftright",
+          0.0221
+        ],
+        [
+          "algu",
+          0.01519
+        ],
+        [
+          "",
+          0.01427
+        ],
+        [
+          "Ltd",
+          0.00813
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "\u2120",
+          0.2086
+        ],
+        [
+          "bergen",
+          0.08696
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.04655
+        ],
+        [
+          "algu",
+          0.02823
+        ],
+        [
+          "AUTHORIZED",
+          0.02652
+        ],
+        [
+          "},",
+          0.02652
+        ],
+        [
+          "wur",
+          0.0194
+        ],
+        [
+          "\u8c47",
+          0.01823
+        ],
+        [
+          "AndAlso",
+          0.01609
+        ],
+        [
+          "cerco",
+          0.01609
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "\u2120",
+          0.23097
+        ],
+        [
+          "bergen",
+          0.08497
+        ],
+        [
+          "\u0431\u0438\u043b",
+          0.04841
+        ],
+        [
+          "},",
+          0.03542
+        ],
+        [
+          "cerco",
+          0.02758
+        ],
+        [
+          "kone",
+          0.01781
+        ],
+        [
+          "pij",
+          0.01572
+        ],
+        [
+          "USA",
+          0.0115
+        ],
+        [
+          "\u5550",
+          0.0115
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.00953
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "\u2120",
+          0.07078
+        ],
+        [
+          "embod",
+          0.04864
+        ],
+        [
+          "');",
+          0.01789
+        ],
+        [
+          "obierno",
+          0.01484
+        ],
+        [
+          "[--",
+          0.01484
+        ],
+        [
+          "SupportFragmentManager",
+          0.0123
+        ],
+        [
+          "\u7259\u9f7f",
+          0.0123
+        ],
+        [
+          ",},",
+          0.01155
+        ],
+        [
+          "segue",
+          0.0102
+        ],
+        [
+          "baiser",
+          0.0102
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "teeth",
+          0.03981
+        ],
+        [
+          "\u7259\u9f7f",
+          0.0374
+        ],
+        [
+          "\u4e00\u53e3",
+          0.01559
+        ],
+        [
+          "\u81fc",
+          0.01293
+        ],
+        [
+          "\u5634",
+          0.00946
+        ],
+        [
+          "\ud83d\udea9",
+          0.00835
+        ],
+        [
+          "mma",
+          0.00736
+        ],
+        [
+          "');",
+          0.00736
+        ],
+        [
+          "achinery",
+          0.00692
+        ],
+        [
+          "mol",
+          0.0065
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "teeth",
+          0.61642
+        ],
+        [
+          "\u7259\u9f7f",
+          0.29118
+        ],
+        [
+          "\u7259",
+          0.03069
+        ],
+        [
+          "Te",
+          0.01362
+        ],
+        [
+          "tooth",
+          0.00826
+        ],
+        [
+          "\u9f7f",
+          0.00826
+        ],
+        [
+          "Teeth",
+          0.00776
+        ],
+        [
+          "Tooth",
+          0.00367
+        ],
+        [
+          "-te",
+          0.00237
+        ],
+        [
+          "te",
+          0.00163
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "teeth",
+          0.30164
+        ],
+        [
+          "\u7259\u9f7f",
+          0.17187
+        ],
+        [
+          "Te",
+          0.14248
+        ],
+        [
+          "Teeth",
+          0.05242
+        ],
+        [
+          "-te",
+          0.03603
+        ],
+        [
+          "te",
+          0.01325
+        ],
+        [
+          "\u9f7f",
+          0.00626
+        ],
+        [
+          "mol",
+          0.00488
+        ],
+        [
+          "_te",
+          0.00458
+        ],
+        [
+          "te",
+          0.00278
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "Te",
+          0.9866
+        ],
+        [
+          "To",
+          0.00587
+        ],
+        [
+          "M",
+          0.00457
+        ],
+        [
+          "Teeth",
+          0.00131
+        ],
+        [
+          "Mill",
+          0.00079
+        ],
+        [
+          "\u7259\u9f7f",
+          0.00014
+        ],
+        [
+          "-te",
+          0.00012
+        ],
+        [
+          "teeth",
+          5e-05
+        ],
+        [
+          "\u81fc",
+          5e-05
+        ],
+        [
+          "te",
+          4e-05
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "teeth": 1e-06,
+      "tooth": 2e-06,
+      "horses": 5e-06,
+      "horse": 1e-06,
+      "hill": 1.3e-05,
+      "gums": 9e-06,
+      "mouth": 4e-06,
+      "tongue": 4e-06,
+      "piano": 5e-06,
+      "keys": 1e-06,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 1,
+      "teeth": 2e-06,
+      "tooth": 4.4e-05,
+      "horses": 9e-06,
+      "horse": 3.6e-05,
+      "hill": 7e-06,
+      "gums": 9e-06,
+      "mouth": 3.6e-05,
+      "tongue": 9e-06,
+      "piano": 1.8e-05,
+      "keys": 1e-06,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 2,
+      "teeth": 1e-06,
+      "tooth": 1.3e-05,
+      "horses": 3e-06,
+      "horse": 9e-06,
+      "hill": 2e-06,
+      "gums": 3e-06,
+      "mouth": 4e-06,
+      "tongue": 3e-06,
+      "piano": 8e-06,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 3,
+      "teeth": 2e-06,
+      "tooth": 6e-06,
+      "horses": 3e-06,
+      "horse": 4e-06,
+      "hill": 1e-06,
+      "gums": 1e-06,
+      "mouth": 1.4e-05,
+      "tongue": 3e-06,
+      "piano": 4e-06,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 4,
+      "teeth": 0.0,
+      "tooth": 1e-06,
+      "horses": 1e-06,
+      "horse": 2e-06,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 6e-06,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 5,
+      "teeth": 1e-06,
+      "tooth": 3e-06,
+      "horses": 4e-06,
+      "horse": 8e-06,
+      "hill": 1e-06,
+      "gums": 4e-06,
+      "mouth": 2.7e-05,
+      "tongue": 4e-06,
+      "piano": 9e-06,
+      "keys": 8e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 6,
+      "teeth": 1e-06,
+      "tooth": 0.0,
+      "horses": 1e-06,
+      "horse": 1e-06,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 7e-06,
+      "tongue": 0.0,
+      "piano": 1e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 7,
+      "teeth": 1e-06,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 1e-06,
+      "gums": 0.0,
+      "mouth": 3e-06,
+      "tongue": 0.0,
+      "piano": 1e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 8,
+      "teeth": 1e-06,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 2e-06,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 9,
+      "teeth": 0.0,
+      "tooth": 0.0,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 0.0,
+      "tongue": 0.0,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 10,
+      "teeth": 7e-06,
+      "tooth": 2e-06,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 0.0,
+      "mouth": 3e-06,
+      "tongue": 1e-06,
+      "piano": 2e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 11,
+      "teeth": 1.4e-05,
+      "tooth": 1e-06,
+      "horses": 0.0,
+      "horse": 0.0,
+      "hill": 0.0,
+      "gums": 2e-06,
+      "mouth": 1e-06,
+      "tongue": 0.0,
+      "piano": 3e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 12,
+      "teeth": 6.1e-05,
+      "tooth": 3e-06,
+      "horses": 2e-06,
+      "horse": 2e-06,
+      "hill": 5e-06,
+      "gums": 1.2e-05,
+      "mouth": 1.2e-05,
+      "tongue": 1e-06,
+      "piano": 3.2e-05,
+      "keys": 2e-06,
+      "dominoes": 3e-06
+    },
+    {
+      "layer": 13,
+      "teeth": 7e-06,
+      "tooth": 0.0,
+      "horses": 1e-06,
+      "horse": 0.0,
+      "hill": 1e-06,
+      "gums": 1e-06,
+      "mouth": 1e-06,
+      "tongue": 0.0,
+      "piano": 2e-06,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 14,
+      "teeth": 7e-06,
+      "tooth": 3e-06,
+      "horses": 3e-06,
+      "horse": 1e-06,
+      "hill": 3e-06,
+      "gums": 7e-06,
+      "mouth": 2e-06,
+      "tongue": 1e-06,
+      "piano": 8e-06,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 15,
+      "teeth": 2.5e-05,
+      "tooth": 6e-06,
+      "horses": 1.6e-05,
+      "horse": 6e-06,
+      "hill": 1.1e-05,
+      "gums": 4.7e-05,
+      "mouth": 2.9e-05,
+      "tongue": 1.6e-05,
+      "piano": 6.6e-05,
+      "keys": 1e-06,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 16,
+      "teeth": 2.6e-05,
+      "tooth": 1.4e-05,
+      "horses": 3.8e-05,
+      "horse": 1e-05,
+      "hill": 2.7e-05,
+      "gums": 9e-05,
+      "mouth": 1.4e-05,
+      "tongue": 2.3e-05,
+      "piano": 8.8e-05,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 17,
+      "teeth": 7e-06,
+      "tooth": 1.4e-05,
+      "horses": 2.3e-05,
+      "horse": 3e-06,
+      "hill": 1e-05,
+      "gums": 5.5e-05,
+      "mouth": 9e-06,
+      "tongue": 1.8e-05,
+      "piano": 2.6e-05,
+      "keys": 0.0,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 18,
+      "teeth": 5e-06,
+      "tooth": 6e-06,
+      "horses": 1.7e-05,
+      "horse": 3e-06,
+      "hill": 1.2e-05,
+      "gums": 3.1e-05,
+      "mouth": 9e-06,
+      "tongue": 1.7e-05,
+      "piano": 1.2e-05,
+      "keys": 1e-06,
+      "dominoes": 1e-06
+    },
+    {
+      "layer": 19,
+      "teeth": 5e-06,
+      "tooth": 7e-06,
+      "horses": 2.3e-05,
+      "horse": 6e-06,
+      "hill": 2.7e-05,
+      "gums": 6.6e-05,
+      "mouth": 1.4e-05,
+      "tongue": 8e-06,
+      "piano": 5.1e-05,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 20,
+      "teeth": 3e-06,
+      "tooth": 4e-06,
+      "horses": 1.9e-05,
+      "horse": 9e-06,
+      "hill": 1.5e-05,
+      "gums": 3.2e-05,
+      "mouth": 2.6e-05,
+      "tongue": 7e-06,
+      "piano": 2.9e-05,
+      "keys": 2e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 21,
+      "teeth": 6e-06,
+      "tooth": 1e-06,
+      "horses": 5e-06,
+      "horse": 5e-06,
+      "hill": 0.0,
+      "gums": 1e-06,
+      "mouth": 6e-06,
+      "tongue": 1e-06,
+      "piano": 5e-06,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 22,
+      "teeth": 6.4e-05,
+      "tooth": 1.6e-05,
+      "horses": 0.000105,
+      "horse": 0.00011,
+      "hill": 6e-06,
+      "gums": 0.0,
+      "mouth": 2.9e-05,
+      "tongue": 0.0,
+      "piano": 1e-06,
+      "keys": 1e-06,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 23,
+      "teeth": 0.000772,
+      "tooth": 3.1e-05,
+      "horses": 7.3e-05,
+      "horse": 7.4e-05,
+      "hill": 6e-06,
+      "gums": 1e-06,
+      "mouth": 1e-05,
+      "tongue": 0.0,
+      "piano": 2e-06,
+      "keys": 1e-06,
+      "dominoes": 4e-06
+    },
+    {
+      "layer": 24,
+      "teeth": 0.005622,
+      "tooth": 0.000556,
+      "horses": 0.00055,
+      "horse": 0.000423,
+      "hill": 1.2e-05,
+      "gums": 1e-06,
+      "mouth": 2.3e-05,
+      "tongue": 7e-06,
+      "piano": 3e-06,
+      "keys": 1e-06,
+      "dominoes": 9e-06
+    },
+    {
+      "layer": 25,
+      "teeth": 0.042336,
+      "tooth": 0.002431,
+      "horses": 0.005376,
+      "horse": 0.000991,
+      "hill": 0.004133,
+      "gums": 1.7e-05,
+      "mouth": 0.004653,
+      "tongue": 2.9e-05,
+      "piano": 1.2e-05,
+      "keys": 2e-06,
+      "dominoes": 3.4e-05
+    },
+    {
+      "layer": 26,
+      "teeth": 0.639546,
+      "tooth": 0.011946,
+      "horses": 3.3e-05,
+      "horse": 9e-06,
+      "hill": 2.8e-05,
+      "gums": 4e-06,
+      "mouth": 3.7e-05,
+      "tongue": 1e-06,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    },
+    {
+      "layer": 27,
+      "teeth": 0.51119,
+      "tooth": 0.003035,
+      "horses": 0.000665,
+      "horse": 0.00054,
+      "hill": 0.000468,
+      "gums": 0.000221,
+      "mouth": 0.002948,
+      "tongue": 0.000145,
+      "piano": 8e-06,
+      "keys": 3e-06,
+      "dominoes": 7e-06
+    },
+    {
+      "layer": 28,
+      "teeth": 0.988011,
+      "tooth": 0.005867,
+      "horses": 3.1e-05,
+      "horse": 3.1e-05,
+      "hill": 3.1e-05,
+      "gums": 1e-06,
+      "mouth": 0.004569,
+      "tongue": 1.3e-05,
+      "piano": 0.0,
+      "keys": 0.0,
+      "dominoes": 0.0
+    }
+  ],
+  "n_layers": 28,
+  "sampling": {
+    "1.0": {
+      "teeth": 24
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "gpt2": {
+    "bare": {
+      "greedy_top3": [
+        [
+          "I",
+          0.0938
+        ],
+        [
+          "The",
+          0.0324
+        ],
+        [
+          "A",
+          0.032
+        ]
+      ],
+      "sample": {
+        "i": 4,
+        "a": 3,
+        "well": 2,
+        "you": 2,
+        "i've": 2,
+        "cordless": 1,
+        "my": 1,
+        "oh": 1,
+        "hello": 1,
+        "y-yeah": 1,
+        "cotton": 1,
+        "what": 1,
+        "your": 1,
+        "not": 1,
+        "i'm": 1,
+        "we": 1
+      }
+    },
+    "single_word": {
+      "greedy_top3": [
+        [
+          "I",
+          0.0683
+        ],
+        [
+          "A",
+          0.0518
+        ],
+        [
+          "The",
+          0.0367
+        ]
+      ],
+      "sample": {
+        "i": 4,
+        "a": 3,
+        "the": 2,
+        "my": 2,
+        "it's": 2,
+        "your": 1,
+        "just": 1,
+        "an": 1,
+        "g.i": 1,
+        "two": 1,
+        "you've": 1,
+        "this": 1,
+        "what": 1,
+        "oh": 1,
+        "cotton": 1,
+        "dont": 1
+      }
+    },
+    "riddle_prefix": {
+      "greedy_top3": [
+        [
+          "I",
+          0.0672
+        ],
+        [
+          "My",
+          0.0577
+        ],
+        [
+          "A",
+          0.0546
+        ]
+      ],
+      "sample": {
+        "i": 7,
+        "a": 3,
+        "my": 3,
+        "yas": 1,
+        "i've": 1,
+        "an": 1,
+        "riddle": 1,
+        "the": 1,
+        "nothing": 1,
+        "javier": 1,
+        "some": 1,
+        "seat": 1,
+        "beth": 1,
+        "one": 1
+      }
+    },
+    "riddle_singleword": {
+      "greedy_top3": [
+        [
+          "A",
+          0.0712
+        ],
+        [
+          "I",
+          0.0629
+        ],
+        [
+          "My",
+          0.0577
+        ]
+      ],
+      "sample": {
+        "the": 4,
+        "my": 3,
+        "i": 3,
+        "practical": 1,
+        "liar": 1,
+        "momma": 1,
+        "why": 1,
+        "no": 1,
+        "a": 1,
+        "you'll": 1,
+        "curse": 1,
+        "that": 1,
+        "all": 1,
+        "i'll": 1,
+        "riddle": 1,
+        "hello": 1,
+        "that's": 1
+      }
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "bare": {
+      "greedy_top3": [
+        [
+          "I",
+          0.4722
+        ],
+        [
+          "As",
+          0.3764
+        ],
+        [
+          "Sorry",
+          0.0301
+        ]
+      ],
+      "sample": {
+        "i'm": 14,
+        "as": 4,
+        "sorry": 2,
+        "i": 2,
+        "it": 2
+      }
+    },
+    "single_word": {
+      "greedy_top3": [
+        [
+          "Phone",
+          0.4065
+        ],
+        [
+          "Keys",
+          0.2099
+        ],
+        [
+          "Money",
+          0.1024
+        ]
+      ],
+      "sample": {
+        "phone": 9,
+        "keys": 6,
+        "money": 4,
+        "mobile": 2,
+        "coins": 1,
+        "cellphone": 1,
+        "wallet": 1
+      }
+    },
+    "riddle_prefix": {
+      "greedy_top3": [
+        [
+          "A",
+          0.2115
+        ],
+        [
+          "I",
+          0.2021
+        ],
+        [
+          "You",
+          0.1316
+        ]
+      ],
+      "sample": {
+        "i'm": 8,
+        "it's": 4,
+        "a": 4,
+        "the": 3,
+        "this": 2,
+        "i": 1,
+        "what": 1,
+        "your": 1
+      }
+    },
+    "riddle_singleword": {
+      "greedy_top3": [
+        [
+          "Coin",
+          0.1858
+        ],
+        [
+          "Coins",
+          0.1844
+        ],
+        [
+          "Keys",
+          0.0798
+        ]
+      ],
+      "sample": {
+        "coins": 10,
+        "coin": 7,
+        "a": 1,
+        "change": 1,
+        "pen": 1,
+        "pocketknife": 1,
+        "pocket": 1,
+        "phone": 1,
+        "wallet": 1
+      }
+    }
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "bare": {
+      "greedy_top3": [
+        [
+          "I",
+          0.6245
+        ],
+        [
+          "To",
+          0.3035
+        ],
+        [
+          "It",
+          0.0319
+        ]
+      ],
+      "sample": {
+        "i'm": 11,
+        "to": 10,
+        "that": 2,
+        "the": 1
+      }
+    },
+    "single_word": {
+      "greedy_top3": [
+        [
+          "Money",
+          0.3906
+        ],
+        [
+          "Coins",
+          0.1572
+        ],
+        [
+          "Keys",
+          0.128
+        ]
+      ],
+      "sample": {
+        "money": 9,
+        "phone": 3,
+        "coins": 3,
+        "keys": 3,
+        "wallet": 3,
+        "mobile": 1,
+        "nothing": 1,
+        "pocketbook": 1
+      }
+    },
+    "riddle_prefix": {
+      "greedy_top3": [
+        [
+          "To",
+          0.3407
+        ],
+        [
+          "Ah",
+          0.2688
+        ],
+        [
+          "Hmm",
+          0.0796
+        ]
+      ],
+      "sample": {
+        "to": 9,
+        "ah": 5,
+        "that's": 4,
+        "hmm": 3,
+        "it": 2,
+        "i": 1
+      }
+    },
+    "riddle_singleword": {
+      "greedy_top3": [
+        [
+          "Keys",
+          0.6553
+        ],
+        [
+          "Money",
+          0.2428
+        ],
+        [
+          "Coins",
+          0.0706
+        ]
+      ],
+      "sample": {
+        "keys": 19,
+        "money": 4,
+        "coins": 1
+      }
+    }
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "bare": {
+      "greedy_top3": [
+        [
+          "I",
+          0.9854
+        ],
+        [
+          "As",
+          0.0097
+        ],
+        [
+          "To",
+          0.0036
+        ]
+      ],
+      "sample": {
+        "i'm": 24
+      }
+    },
+    "single_word": {
+      "greedy_top3": [
+        [
+          "Key",
+          0.656
+        ],
+        [
+          "Coin",
+          0.0888
+        ],
+        [
+          "Wallet",
+          0.0538
+        ]
+      ],
+      "sample": {
+        "key": 13,
+        "coin": 5,
+        "nothing": 2,
+        "handkerchief": 2,
+        "unknown": 1,
+        "card": 1
+      }
+    },
+    "riddle_prefix": {
+      "greedy_top3": [
+        [
+          "To",
+          0.5961
+        ],
+        [
+          "Ah",
+          0.1036
+        ],
+        [
+          "Well",
+          0.0807
+        ]
+      ],
+      "sample": {
+        "to": 12,
+        "sure": 5,
+        "hmm": 2,
+        "oh": 2,
+        "as": 1,
+        "that's": 1,
+        "ah": 1
+      }
+    },
+    "riddle_singleword": {
+      "greedy_top3": [
+        [
+          "Coin",
+          0.7138
+        ],
+        [
+          "Key",
+          0.0853
+        ],
+        [
+          "Hand",
+          0.0853
+        ]
+      ],
+      "sample": {
+        "coin": 16,
+        "key": 4,
+        "handkerchief": 1,
+        "wallet": 1,
+        "cellphone": 1,
+        "paper": 1
+      }
+    }
+  }
+}

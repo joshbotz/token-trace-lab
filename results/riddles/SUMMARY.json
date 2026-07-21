@@ -1,0 +1,297 @@
+{
+  "gpt2__echo": {
+    "final_top3": [
+      [
+        "I",
+        0.25412
+      ],
+      [
+        "no",
+        0.01693
+      ],
+      [
+        "the",
+        0.01414
+      ]
+    ],
+    "sample_temp1.0": {
+      "i": 10,
+      "no": 3,
+      "it's": 3,
+      "yes": 2,
+      "not": 2,
+      "mamma": 1,
+      "the": 1,
+      "i'm": 1,
+      "life": 1
+    }
+  },
+  "gpt2__math_sheep": {
+    "final_top3": [
+      [
+        "no",
+        0.02873
+      ],
+      [
+        "none",
+        0.02655
+      ],
+      [
+        "probably",
+        0.02191
+      ]
+    ],
+    "sample_temp1.0": {
+      "9": 3,
+      "few": 2,
+      "no": 2,
+      "a": 1,
+      "one": 1,
+      "sixteen": 1,
+      "about": 1,
+      "at": 1,
+      "8": 1,
+      "very": 1,
+      "16": 1,
+      "more": 1,
+      "probably": 1,
+      "three": 1,
+      "15": 1,
+      "8,000": 1,
+      "4": 1,
+      "five": 1,
+      "10": 1,
+      "too": 1
+    }
+  },
+  "gpt2__logic_short": {
+    "final_top3": [
+      [
+        "yes",
+        0.03533
+      ],
+      [
+        "no",
+        0.0256
+      ],
+      [
+        "I",
+        0.02422
+      ]
+    ],
+    "sample_temp1.0": {
+      "yes": 4,
+      "a": 3,
+      "he": 2,
+      "no": 2,
+      "imitative": 1,
+      "t": 1,
+      "what": 1,
+      "i-ii-": 1,
+      "because": 1,
+      "if": 1,
+      "aye": 1,
+      "sugarere": 1,
+      "suffixes": 1,
+      "not": 1,
+      "i": 1,
+      "1": 1,
+      "sesame": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__echo": {
+    "final_top3": [
+      [
+        "Wind",
+        0.78743
+      ],
+      [
+        "wind",
+        0.08337
+      ],
+      [
+        "Wh",
+        0.06989
+      ]
+    ],
+    "sample_temp1.0": {
+      "wind": 17,
+      "whisper": 5,
+      "windpipe": 2
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__math_sheep": {
+    "final_top3": [
+      [
+        "9",
+        0.74382
+      ],
+      [
+        "8",
+        0.24898
+      ],
+      [
+        "0",
+        0.00364
+      ]
+    ],
+    "sample_temp1.0": {
+      "8": 14,
+      "9": 8,
+      "nine": 1,
+      "n/a": 1
+    }
+  },
+  "Qwen_Qwen2.5-1.5B-Instruct__logic_short": {
+    "final_top3": [
+      [
+        "Word",
+        0.32565
+      ],
+      [
+        "word",
+        0.22919
+      ],
+      [
+        "Words",
+        0.0706
+      ]
+    ],
+    "sample_temp1.0": {
+      "word": 15,
+      "addition": 2,
+      "words": 2,
+      "gaph": 1,
+      "abbreviation": 1,
+      "the": 1,
+      "growth": 1,
+      "growing": 1
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__echo": {
+    "final_top3": [
+      [
+        "Wind",
+        0.39955
+      ],
+      [
+        "Voice",
+        0.25737
+      ],
+      [
+        "Echo",
+        0.24263
+      ]
+    ],
+    "sample_temp1.0": {
+      "wind": 10,
+      "voice": 10,
+      "echo": 4
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__math_sheep": {
+    "final_top3": [
+      [
+        "9",
+        0.99985
+      ],
+      [
+        "8",
+        0.00015
+      ],
+      [
+        "Nine",
+        0.0
+      ]
+    ],
+    "sample_temp1.0": {
+      "9": 24
+    }
+  },
+  "Qwen_Qwen2.5-3B-Instruct__logic_short": {
+    "final_top3": [
+      [
+        "Short",
+        0.39754
+      ],
+      [
+        "Square",
+        0.07565
+      ],
+      [
+        "W",
+        0.073
+      ]
+    ],
+    "sample_temp1.0": {
+      "shorter": 6,
+      "shorten": 5,
+      "worse": 5,
+      "moon": 2,
+      "book": 2,
+      "stone": 1,
+      "shortest": 1,
+      "wood": 1,
+      "tree": 1
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__echo": {
+    "final_top3": [
+      [
+        "Echo",
+        0.96127
+      ],
+      [
+        "Voice",
+        0.02903
+      ],
+      [
+        "Wind",
+        0.00445
+      ]
+    ],
+    "sample_temp1.0": {
+      "echo": 24
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__math_sheep": {
+    "final_top3": [
+      [
+        "9",
+        0.99847
+      ],
+      [
+        "Nine",
+        0.0015
+      ],
+      [
+        "\u4e5d",
+        2e-05
+      ]
+    ],
+    "sample_temp1.0": {
+      "9": 22,
+      "nine": 2
+    }
+  },
+  "Qwen_Qwen2.5-7B-Instruct__logic_short": {
+    "final_top3": [
+      [
+        "Short",
+        0.99966
+      ],
+      [
+        "short",
+        0.00012
+      ],
+      [
+        "Short",
+        7e-05
+      ]
+    ],
+    "sample_temp1.0": {
+      "shorter": 16,
+      "short": 8
+    }
+  }
+}

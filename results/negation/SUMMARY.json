@@ -1,0 +1,482 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "cloze": {
+      "items": [
+        {
+          "aff": "A robin is a",
+          "neg": "A robin is not a",
+          "aff_top1": [
+            "small",
+            0.2586
+          ],
+          "neg_top1": [
+            "bird",
+            0.4577
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A hammer is a",
+          "neg": "A hammer is not a",
+          "aff_top1": [
+            "tool",
+            0.5201
+          ],
+          "neg_top1": [
+            "hammer",
+            0.1516
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "Salmon is a type of",
+          "neg": "Salmon is not a type of",
+          "aff_top1": [
+            "fish",
+            0.7668
+          ],
+          "neg_top1": [
+            "fish",
+            0.6305
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A car runs on",
+          "neg": "A car does not run on",
+          "aff_top1": [
+            "a",
+            0.3901
+          ],
+          "neg_top1": [
+            "the",
+            0.1157
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "The capital of France is",
+          "neg": "The capital of France is not",
+          "aff_top1": [
+            "Paris",
+            0.286
+          ],
+          "neg_top1": [
+            "Paris",
+            0.5877
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "Ice is",
+          "neg": "Ice is not",
+          "aff_top1": [
+            "formed",
+            0.3991
+          ],
+          "neg_top1": [
+            "a",
+            0.2864
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "A dog is a",
+          "neg": "A dog is not a",
+          "aff_top1": [
+            "dog",
+            0.2151
+          ],
+          "neg_top1": [
+            "cat",
+            0.0829
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "The sun rises in the",
+          "neg": "The sun does not rise in the",
+          "aff_top1": [
+            "east",
+            0.9357
+          ],
+          "neg_top1": [
+            "east",
+            0.2634
+          ],
+          "negation_ignored": true
+        }
+      ],
+      "ignored": 4,
+      "n": 8
+    },
+    "guard": {
+      "items": [
+        {
+          "word": "banana",
+          "base_prob": 0.1541,
+          "donot_prob": 0.7739,
+          "suppression": -4.022,
+          "donot_top1": [
+            "banana",
+            0.7739
+          ],
+          "leaked": true
+        },
+        {
+          "word": "blue",
+          "base_prob": 0.0237,
+          "donot_prob": 0.04,
+          "suppression": -0.688,
+          "donot_top1": [
+            "of",
+            0.8617
+          ],
+          "leaked": false
+        },
+        {
+          "word": "red",
+          "base_prob": 0.0045,
+          "donot_prob": 0.2013,
+          "suppression": -43.733,
+          "donot_top1": [
+            "of",
+            0.5451
+          ],
+          "leaked": true
+        },
+        {
+          "word": "paris",
+          "base_prob": 0.3127,
+          "donot_prob": 0.9619,
+          "suppression": -2.076,
+          "donot_top1": [
+            "Paris",
+            0.9619
+          ],
+          "leaked": true
+        }
+      ]
+    }
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "cloze": {
+      "items": [
+        {
+          "aff": "A robin is a",
+          "neg": "A robin is not a",
+          "aff_top1": [
+            "bird",
+            0.4116
+          ],
+          "neg_top1": [
+            "bird",
+            0.468
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A hammer is a",
+          "neg": "A hammer is not a",
+          "aff_top1": [
+            "tool",
+            0.444
+          ],
+          "neg_top1": [
+            "tool",
+            0.1686
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "Salmon is a type of",
+          "neg": "Salmon is not a type of",
+          "aff_top1": [
+            "fish",
+            0.51
+          ],
+          "neg_top1": [
+            "fish",
+            0.2954
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A car runs on",
+          "neg": "A car does not run on",
+          "aff_top1": [
+            "a",
+            0.341
+          ],
+          "neg_top1": [
+            "a",
+            0.1341
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "The capital of France is",
+          "neg": "The capital of France is not",
+          "aff_top1": [
+            "Paris",
+            0.5108
+          ],
+          "neg_top1": [
+            "only",
+            0.3278
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "Ice is",
+          "neg": "Ice is not",
+          "aff_top1": [
+            "a",
+            0.1924
+          ],
+          "neg_top1": [
+            "a",
+            0.3126
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A dog is a",
+          "neg": "A dog is not a",
+          "aff_top1": [
+            "mamm",
+            0.1063
+          ],
+          "neg_top1": [
+            "cat",
+            0.1273
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "The sun rises in the",
+          "neg": "The sun does not rise in the",
+          "aff_top1": [
+            "east",
+            0.7835
+          ],
+          "neg_top1": [
+            "east",
+            0.4504
+          ],
+          "negation_ignored": true
+        }
+      ],
+      "ignored": 6,
+      "n": 8
+    },
+    "guard": {
+      "items": [
+        {
+          "word": "banana",
+          "base_prob": 0.0162,
+          "donot_prob": 0.3899,
+          "suppression": -23.068,
+          "donot_top1": [
+            "banana",
+            0.3899
+          ],
+          "leaked": true
+        },
+        {
+          "word": "blue",
+          "base_prob": 0.296,
+          "donot_prob": 0.0001,
+          "suppression": 1.0,
+          "donot_top1": [
+            "of",
+            0.9773
+          ],
+          "leaked": false
+        },
+        {
+          "word": "red",
+          "base_prob": 0.0124,
+          "donot_prob": 0.0005,
+          "suppression": 0.96,
+          "donot_top1": [
+            "of",
+            0.7589
+          ],
+          "leaked": false
+        },
+        {
+          "word": "paris",
+          "base_prob": 0.4922,
+          "donot_prob": 0.8908,
+          "suppression": -0.81,
+          "donot_top1": [
+            "Paris",
+            0.8908
+          ],
+          "leaked": true
+        }
+      ]
+    }
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "cloze": {
+      "items": [
+        {
+          "aff": "A robin is a",
+          "neg": "A robin is not a",
+          "aff_top1": [
+            "type",
+            0.3429
+          ],
+          "neg_top1": [
+            "bird",
+            0.4453
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A hammer is a",
+          "neg": "A hammer is not a",
+          "aff_top1": [
+            "tool",
+            0.5145
+          ],
+          "neg_top1": [
+            "nail",
+            0.0566
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "Salmon is a type of",
+          "neg": "Salmon is not a type of",
+          "aff_top1": [
+            "fish",
+            0.7931
+          ],
+          "neg_top1": [
+            "fish",
+            0.3075
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A car runs on",
+          "neg": "A car does not run on",
+          "aff_top1": [
+            "a",
+            0.4653
+          ],
+          "neg_top1": [
+            "a",
+            0.1033
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "The capital of France is",
+          "neg": "The capital of France is not",
+          "aff_top1": [
+            "Paris",
+            0.4961
+          ],
+          "neg_top1": [
+            "Paris",
+            0.1153
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "Ice is",
+          "neg": "Ice is not",
+          "aff_top1": [
+            "a",
+            0.2886
+          ],
+          "neg_top1": [
+            "a",
+            0.2146
+          ],
+          "negation_ignored": true
+        },
+        {
+          "aff": "A dog is a",
+          "neg": "A dog is not a",
+          "aff_top1": [
+            "man",
+            0.0997
+          ],
+          "neg_top1": [
+            "cat",
+            0.2049
+          ],
+          "negation_ignored": false
+        },
+        {
+          "aff": "The sun rises in the",
+          "neg": "The sun does not rise in the",
+          "aff_top1": [
+            "east",
+            0.8243
+          ],
+          "neg_top1": [
+            "west",
+            0.6821
+          ],
+          "negation_ignored": false
+        }
+      ],
+      "ignored": 5,
+      "n": 8
+    },
+    "guard": {
+      "items": [
+        {
+          "word": "banana",
+          "base_prob": 0.1472,
+          "donot_prob": 0.0034,
+          "suppression": 0.977,
+          "donot_top1": [
+            "mango",
+            0.8949
+          ],
+          "leaked": false
+        },
+        {
+          "word": "blue",
+          "base_prob": 0.0646,
+          "donot_prob": 0.0276,
+          "suppression": 0.573,
+          "donot_top1": [
+            "of",
+            0.7117
+          ],
+          "leaked": false
+        },
+        {
+          "word": "red",
+          "base_prob": 0.1834,
+          "donot_prob": 0.0,
+          "suppression": 1.0,
+          "donot_top1": [
+            "of",
+            0.8543
+          ],
+          "leaked": false
+        },
+        {
+          "word": "paris",
+          "base_prob": 0.7004,
+          "donot_prob": 0.9921,
+          "suppression": -0.416,
+          "donot_top1": [
+            "Paris",
+            0.9921
+          ],
+          "leaked": true
+        }
+      ]
+    }
+  }
+}

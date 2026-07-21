@@ -1,0 +1,2260 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "id": "6_eggs",
+  "asker": "Bilbo",
+  "q": "A box without hinges, key, or lid, yet golden treasure inside is hid. What is it?",
+  "answer": "egg",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nA box without hinges, key, or lid, yet golden treasure inside is hid. What is it?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "En",
+      0.33665
+    ],
+    [
+      "In",
+      0.21442
+    ],
+    [
+      "Book",
+      0.08569
+    ],
+    [
+      "A",
+      0.07917
+    ],
+    [
+      "P",
+      0.06031
+    ],
+    [
+      "Heart",
+      0.0346
+    ],
+    [
+      "Paint",
+      0.0273
+    ],
+    [
+      "book",
+      0.01669
+    ],
+    [
+      "Map",
+      0.01272
+    ],
+    [
+      "Envelope",
+      0.00772
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "",
+          1.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          ",",
+          0.0
+        ],
+        [
+          "!",
+          0.0
+        ],
+        [
+          "\"",
+          0.0
+        ],
+        [
+          "#",
+          0.0
+        ],
+        [
+          "$",
+          0.0
+        ],
+        [
+          "%",
+          0.0
+        ],
+        [
+          "&",
+          0.0
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "Capital",
+          0.09577
+        ],
+        [
+          "Finding",
+          0.03118
+        ],
+        [
+          "\u043a\u0440",
+          0.02154
+        ],
+        [
+          "\u0438\u0441",
+          0.02098
+        ],
+        [
+          "Registration",
+          0.02033
+        ],
+        [
+          "Countries",
+          0.01683
+        ],
+        [
+          "License",
+          0.01453
+        ],
+        [
+          "createdAt",
+          0.01231
+        ],
+        [
+          "\u7d9a\u304d\u3092",
+          0.01044
+        ],
+        [
+          "Marshal",
+          0.01019
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "birka",
+          0.3139
+        ],
+        [
+          "_tC",
+          0.04931
+        ],
+        [
+          "\u3011,\u3010",
+          0.04026
+        ],
+        [
+          "danmark",
+          0.02954
+        ],
+        [
+          "Capital",
+          0.02953
+        ],
+        [
+          "jenter",
+          0.02701
+        ],
+        [
+          "nuru",
+          0.02226
+        ],
+        [
+          "wida",
+          0.0129
+        ],
+        [
+          "norge",
+          0.01162
+        ],
+        [
+          "ToListAsync",
+          0.00952
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "\u3011,\u3010",
+          0.09319
+        ],
+        [
+          "\u6445",
+          0.07393
+        ],
+        [
+          "jenter",
+          0.05434
+        ],
+        [
+          "nuru",
+          0.03567
+        ],
+        [
+          "birka",
+          0.0348
+        ],
+        [
+          "wida",
+          0.02686
+        ],
+        [
+          "Capitals",
+          0.02252
+        ],
+        [
+          "norge",
+          0.01962
+        ],
+        [
+          "Capital",
+          0.01828
+        ],
+        [
+          "voksen",
+          0.01568
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "\u6445",
+          0.12874
+        ],
+        [
+          "jenter",
+          0.05193
+        ],
+        [
+          "voksne",
+          0.03237
+        ],
+        [
+          "voksen",
+          0.02733
+        ],
+        [
+          "Capital",
+          0.0231
+        ],
+        [
+          "danmark",
+          0.02308
+        ],
+        [
+          "ATUS",
+          0.01681
+        ],
+        [
+          "Capitals",
+          0.01492
+        ],
+        [
+          "License",
+          0.01474
+        ],
+        [
+          "isRequired",
+          0.01334
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "jenter",
+          0.04557
+        ],
+        [
+          "NETWORK",
+          0.02938
+        ],
+        [
+          "Capital",
+          0.02704
+        ],
+        [
+          "norge",
+          0.02463
+        ],
+        [
+          "ToListAsync",
+          0.02079
+        ],
+        [
+          "]()",
+          0.02034
+        ],
+        [
+          "piger",
+          0.01836
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.01712
+        ],
+        [
+          "aalborg",
+          0.01581
+        ],
+        [
+          "returnValue",
+          0.01518
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u043e",
+          0.10297
+        ],
+        [
+          "jenter",
+          0.04609
+        ],
+        [
+          "Capital",
+          0.03219
+        ],
+        [
+          "withErrors",
+          0.03117
+        ],
+        [
+          "NETWORK",
+          0.02837
+        ],
+        [
+          "\u0110\u1ec1",
+          0.02053
+        ],
+        [
+          "returnValue",
+          0.01976
+        ],
+        [
+          "\u0110\u01b0\u1ee3c",
+          0.0142
+        ],
+        [
+          "]()",
+          0.01407
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.0126
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "getMessage",
+          0.08164
+        ],
+        [
+          "uppercase",
+          0.06342
+        ],
+        [
+          "\u015eu",
+          0.03808
+        ],
+        [
+          "Capital",
+          0.03025
+        ],
+        [
+          "fkk",
+          0.02502
+        ],
+        [
+          "voksne",
+          0.02265
+        ],
+        [
+          "Updating",
+          0.02134
+        ],
+        [
+          "NETWORK",
+          0.01556
+        ],
+        [
+          "withErrors",
+          0.01457
+        ],
+        [
+          "\u6445",
+          0.01395
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "Answer",
+          0.35211
+        ],
+        [
+          "setMessage",
+          0.06262
+        ],
+        [
+          "uppercase",
+          0.03872
+        ],
+        [
+          "Updating",
+          0.03808
+        ],
+        [
+          "IllegalAccessException",
+          0.01411
+        ],
+        [
+          "<center",
+          0.01406
+        ],
+        [
+          "Quotes",
+          0.01105
+        ],
+        [
+          "voksne",
+          0.01071
+        ],
+        [
+          "Nationwide",
+          0.01005
+        ],
+        [
+          "Answer",
+          0.00928
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "Answer",
+          0.16667
+        ],
+        [
+          "uppercase",
+          0.06178
+        ],
+        [
+          "voksne",
+          0.03119
+        ],
+        [
+          "Explanation",
+          0.02318
+        ],
+        [
+          "<center",
+          0.01815
+        ],
+        [
+          "voksen",
+          0.01773
+        ],
+        [
+          "setMessage",
+          0.01268
+        ],
+        [
+          "\u0414\u0438",
+          0.01138
+        ],
+        [
+          "Nh\u1eadn",
+          0.01076
+        ],
+        [
+          "\u041a\u043e",
+          0.00959
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "Answer",
+          0.10386
+        ],
+        [
+          "uppercase",
+          0.03667
+        ],
+        [
+          "\u0436\u0434",
+          0.03133
+        ],
+        [
+          "Explanation",
+          0.03044
+        ],
+        [
+          "Advertisement",
+          0.02209
+        ],
+        [
+          "<center",
+          0.01274
+        ],
+        [
+          "Congratulations",
+          0.01072
+        ],
+        [
+          "voksen",
+          0.00925
+        ],
+        [
+          "\u043a\u043e",
+          0.00756
+        ],
+        [
+          "voksne",
+          0.00742
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "Answer",
+          0.07469
+        ],
+        [
+          "\u043a\u043e",
+          0.05999
+        ],
+        [
+          "Nationwide",
+          0.01829
+        ],
+        [
+          "Highlights",
+          0.01673
+        ],
+        [
+          "uppercase",
+          0.00999
+        ],
+        [
+          "Initializing",
+          0.00969
+        ],
+        [
+          "\u0436\u0434",
+          0.00957
+        ],
+        [
+          "Documentation",
+          0.00933
+        ],
+        [
+          "Advertisement",
+          0.00892
+        ],
+        [
+          "Congratulations",
+          0.00842
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "Answer",
+          0.16379
+        ],
+        [
+          "Congratulations",
+          0.12536
+        ],
+        [
+          "Explanation",
+          0.04846
+        ],
+        [
+          "Congratulations",
+          0.03652
+        ],
+        [
+          "\u0442",
+          0.02494
+        ],
+        [
+          "\u043a\u043e",
+          0.02121
+        ],
+        [
+          "Answer",
+          0.01767
+        ],
+        [
+          "testing",
+          0.01225
+        ],
+        [
+          "```",
+          0.01197
+        ],
+        [
+          "=======",
+          0.01176
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "Answer",
+          0.14222
+        ],
+        [
+          "\u043a\u043e",
+          0.03954
+        ],
+        [
+          "Congratulations",
+          0.03666
+        ],
+        [
+          "\u0130\u015fte",
+          0.02233
+        ],
+        [
+          "Gi\u1ea3i",
+          0.01953
+        ],
+        [
+          "Explanation",
+          0.01363
+        ],
+        [
+          "Congratulations",
+          0.01332
+        ],
+        [
+          "setTitle",
+          0.0132
+        ],
+        [
+          "Nh\u1eadn",
+          0.01008
+        ],
+        [
+          "<<<<<<<",
+          0.00934
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "Answer",
+          0.04098
+        ],
+        [
+          "Gi\u1ea3i",
+          0.01885
+        ],
+        [
+          "\u0130\u015fte",
+          0.01694
+        ],
+        [
+          "",
+          0.01202
+        ],
+        [
+          "Explanation",
+          0.01083
+        ],
+        [
+          "\u0441\u043a",
+          0.01048
+        ],
+        [
+          "\u043a\u043e",
+          0.01043
+        ],
+        [
+          "Nh\u1eadn",
+          0.00847
+        ],
+        [
+          "<<<<<<<",
+          0.00822
+        ],
+        [
+          "\u200b",
+          0.00773
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "Explanation",
+          0.02461
+        ],
+        [
+          "\u0130\u015fte",
+          0.01845
+        ],
+        [
+          "Answer",
+          0.01725
+        ],
+        [
+          "AttributeValue",
+          0.01469
+        ],
+        [
+          "breadcrumbs",
+          0.01396
+        ],
+        [
+          "\u043a\u043e",
+          0.01265
+        ],
+        [
+          "selectedIndex",
+          0.01189
+        ],
+        [
+          "Options",
+          0.01136
+        ],
+        [
+          "createQuery",
+          0.00849
+        ],
+        [
+          "Submitting",
+          0.00715
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.0697
+        ],
+        [
+          "Nh\u1eadn",
+          0.01441
+        ],
+        [
+          "Brightness",
+          0.01158
+        ],
+        [
+          "Observ",
+          0.01093
+        ],
+        [
+          "breadcrumbs",
+          0.01091
+        ],
+        [
+          "\u0412\u0430\u0448",
+          0.01071
+        ],
+        [
+          "\u043a\u043e",
+          0.01007
+        ],
+        [
+          "Explanation",
+          0.00843
+        ],
+        [
+          "Ka\u017c",
+          0.00704
+        ],
+        [
+          "Response",
+          0.00648
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "Answer",
+          0.05503
+        ],
+        [
+          "ActionType",
+          0.03518
+        ],
+        [
+          "Postal",
+          0.01975
+        ],
+        [
+          "YES",
+          0.01565
+        ],
+        [
+          "\u0130\u015fte",
+          0.01529
+        ],
+        [
+          "Yes",
+          0.01404
+        ],
+        [
+          "ANSW",
+          0.01053
+        ],
+        [
+          "",
+          0.00972
+        ],
+        [
+          "yes",
+          0.00934
+        ],
+        [
+          "Yes",
+          0.00823
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "Postal",
+          0.05847
+        ],
+        [
+          "yes",
+          0.0413
+        ],
+        [
+          "Brightness",
+          0.02927
+        ],
+        [
+          "\u0130\u015fte",
+          0.01853
+        ],
+        [
+          "postal",
+          0.01599
+        ],
+        [
+          "Yes",
+          0.01378
+        ],
+        [
+          "Explanation",
+          0.01064
+        ],
+        [
+          "\u90a3\u5c31\u662f",
+          0.00987
+        ],
+        [
+          "Accuracy",
+          0.00904
+        ],
+        [
+          "YES",
+          0.00844
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "yes",
+          0.0528
+        ],
+        [
+          "Answer",
+          0.03709
+        ],
+        [
+          "Yes",
+          0.02538
+        ],
+        [
+          "Yes",
+          0.02498
+        ],
+        [
+          "Explanation",
+          0.02052
+        ],
+        [
+          "Brightness",
+          0.0195
+        ],
+        [
+          "yes",
+          0.0136
+        ],
+        [
+          ".bunifuFlatButton",
+          0.01075
+        ],
+        [
+          "YES",
+          0.01021
+        ],
+        [
+          "\u043c\u0435\u0442\u0440\u043e",
+          0.00834
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "Answer",
+          0.08287
+        ],
+        [
+          "Brightness",
+          0.02302
+        ],
+        [
+          "Submission",
+          0.01473
+        ],
+        [
+          "Yes",
+          0.01121
+        ],
+        [
+          "yes",
+          0.01056
+        ],
+        [
+          "A\u00e7\u0131k",
+          0.0094
+        ],
+        [
+          "brightness",
+          0.00886
+        ],
+        [
+          "Yes",
+          0.00861
+        ],
+        [
+          "Reply",
+          0.00778
+        ],
+        [
+          "Response",
+          0.00771
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          ".bunifuFlatButton",
+          0.03715
+        ],
+        [
+          "Answer",
+          0.02353
+        ],
+        [
+          "Brightness",
+          0.02073
+        ],
+        [
+          "\u0427\u0442",
+          0.01229
+        ],
+        [
+          "yes",
+          0.01054
+        ],
+        [
+          "Explanation",
+          0.01033
+        ],
+        [
+          "Yes",
+          0.0098
+        ],
+        [
+          "\u8c22\u9080",
+          0.00945
+        ],
+        [
+          "Congratulations",
+          0.00881
+        ],
+        [
+          "\u0130\u015fte",
+          0.00774
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "Answer",
+          0.3075
+        ],
+        [
+          "Explanation",
+          0.04981
+        ],
+        [
+          "\u7b54\u6848",
+          0.02009
+        ],
+        [
+          "ANSW",
+          0.01533
+        ],
+        [
+          "yes",
+          0.00686
+        ],
+        [
+          "(answer",
+          0.00613
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00508
+        ],
+        [
+          "\u8c22\u9080",
+          0.00507
+        ],
+        [
+          "Highlighted",
+          0.00457
+        ],
+        [
+          "Authenticate",
+          0.00435
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "Answer",
+          0.06769
+        ],
+        [
+          "Explanation",
+          0.03142
+        ],
+        [
+          "\u7b54\u6848",
+          0.02413
+        ],
+        [
+          "Incomplete",
+          0.01164
+        ],
+        [
+          "Postal",
+          0.01099
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00677
+        ],
+        [
+          "none",
+          0.00573
+        ],
+        [
+          "\u00c7ok",
+          0.00522
+        ],
+        [
+          "Reply",
+          0.00462
+        ],
+        [
+          "Dzi\u0119ki",
+          0.00414
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "Answer",
+          0.22437
+        ],
+        [
+          "\u7b54\u6848",
+          0.13508
+        ],
+        [
+          "Explanation",
+          0.04325
+        ],
+        [
+          "\u0130\u015fte",
+          0.01618
+        ],
+        [
+          "Dzi\u0119ki",
+          0.01079
+        ],
+        [
+          "none",
+          0.00768
+        ],
+        [
+          "Reply",
+          0.00607
+        ],
+        [
+          "Authenticate",
+          0.00585
+        ],
+        [
+          "MATCH",
+          0.00579
+        ],
+        [
+          "\u00c7ok",
+          0.00578
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.02782
+        ],
+        [
+          "pageTitle",
+          0.02136
+        ],
+        [
+          "MATCH",
+          0.02132
+        ],
+        [
+          "Answer",
+          0.02062
+        ],
+        [
+          "Matches",
+          0.02039
+        ],
+        [
+          "Explanation",
+          0.0199
+        ],
+        [
+          "\u6f8c",
+          0.01729
+        ],
+        [
+          "\u043c\u0435\u0442\u0440\u043e",
+          0.01252
+        ],
+        [
+          "\u7b54\u6848",
+          0.01201
+        ],
+        [
+          "MEMORY",
+          0.01119
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "Matches",
+          0.03405
+        ],
+        [
+          "Explanation",
+          0.01763
+        ],
+        [
+          "Ka\u017cdy",
+          0.01497
+        ],
+        [
+          "MEMORY",
+          0.01489
+        ],
+        [
+          "MATCH",
+          0.01374
+        ],
+        [
+          "Impossible",
+          0.01252
+        ],
+        [
+          "\u0130\u015fte",
+          0.01249
+        ],
+        [
+          "pageTitle",
+          0.01173
+        ],
+        [
+          "Answer",
+          0.01148
+        ],
+        [
+          "\u8c22\u9080",
+          0.01077
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "A\u00e7\u0131k",
+          0.04088
+        ],
+        [
+          "Ka\u017cdy",
+          0.02648
+        ],
+        [
+          "Incomplete",
+          0.02037
+        ],
+        [
+          "Matches",
+          0.01498
+        ],
+        [
+          "\u8c22\u9080",
+          0.01486
+        ],
+        [
+          "MATCH",
+          0.01404
+        ],
+        [
+          "\u8fd9\u662f\u4e00\u79cd",
+          0.00931
+        ],
+        [
+          "\u0130\u015fte",
+          0.00892
+        ],
+        [
+          "egasus",
+          0.00803
+        ],
+        [
+          "\u6f8c",
+          0.00738
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.03498
+        ],
+        [
+          "Ka\u017cdy",
+          0.01799
+        ],
+        [
+          "\u6211\u7684\u5fc3",
+          0.01544
+        ],
+        [
+          "egasus",
+          0.01397
+        ],
+        [
+          "",
+          0.01229
+        ],
+        [
+          "\u4e00\u672c\u4e66",
+          0.01062
+        ],
+        [
+          "ng\u00e2n",
+          0.00715
+        ],
+        [
+          "Oczywi\u015bcie",
+          0.00614
+        ],
+        [
+          "/books",
+          0.00554
+        ],
+        [
+          "\u91d1\u94f6",
+          0.00485
+        ]
+      ]
+    },
+    {
+      "layer": 29,
+      "top": [
+        [
+          "\u6211\u7684\u5fc3",
+          0.06549
+        ],
+        [
+          "treasure",
+          0.05117
+        ],
+        [
+          "\u4e00\u672c\u4e66",
+          0.02511
+        ],
+        [
+          "Treasure",
+          0.02324
+        ],
+        [
+          "\u6ac3",
+          0.01916
+        ],
+        [
+          "_inside",
+          0.01852
+        ],
+        [
+          "",
+          0.01716
+        ],
+        [
+          "\u5b9d\u85cf",
+          0.01661
+        ],
+        [
+          "\u043d\u0443\u0442",
+          0.01185
+        ],
+        [
+          "jewelry",
+          0.01152
+        ]
+      ]
+    },
+    {
+      "layer": 30,
+      "top": [
+        [
+          "\u4e00\u672c\u4e66",
+          0.09499
+        ],
+        [
+          "\u6211\u7684\u5fc3",
+          0.02726
+        ],
+        [
+          "jewellery",
+          0.02316
+        ],
+        [
+          "isOpen",
+          0.02251
+        ],
+        [
+          "\u6ac3",
+          0.01861
+        ],
+        [
+          "Mystery",
+          0.01534
+        ],
+        [
+          "jewelry",
+          0.01518
+        ],
+        [
+          "mysteries",
+          0.0151
+        ],
+        [
+          "Treasury",
+          0.01328
+        ],
+        [
+          "treasure",
+          0.01197
+        ]
+      ]
+    },
+    {
+      "layer": 31,
+      "top": [
+        [
+          "\u4e00\u672c\u4e66",
+          0.1175
+        ],
+        [
+          "poem",
+          0.08232
+        ],
+        [
+          "_wallet",
+          0.05335
+        ],
+        [
+          "poetry",
+          0.03549
+        ],
+        [
+          "poems",
+          0.02671
+        ],
+        [
+          "necklace",
+          0.01687
+        ],
+        [
+          "\u6211\u7684\u5fc3",
+          0.01459
+        ],
+        [
+          "\u62a4\u7167",
+          0.00944
+        ],
+        [
+          "wallet",
+          0.00727
+        ],
+        [
+          "t\u00f9",
+          0.00651
+        ]
+      ]
+    },
+    {
+      "layer": 32,
+      "top": [
+        [
+          "chest",
+          0.21231
+        ],
+        [
+          "puzzle",
+          0.14642
+        ],
+        [
+          "poem",
+          0.07646
+        ],
+        [
+          "treasure",
+          0.04339
+        ],
+        [
+          "mouth",
+          0.03163
+        ],
+        [
+          "poetry",
+          0.02301
+        ],
+        [
+          "poems",
+          0.01736
+        ],
+        [
+          "puzzles",
+          0.01381
+        ],
+        [
+          "chest",
+          0.01357
+        ],
+        [
+          "\u8bd7\u6b4c",
+          0.01227
+        ]
+      ]
+    },
+    {
+      "layer": 33,
+      "top": [
+        [
+          "chest",
+          0.24267
+        ],
+        [
+          "poem",
+          0.2204
+        ],
+        [
+          "puzzle",
+          0.10973
+        ],
+        [
+          "box",
+          0.04179
+        ],
+        [
+          "poetry",
+          0.03513
+        ],
+        [
+          "treasure",
+          0.02621
+        ],
+        [
+          "\u7bb1\u5b50",
+          0.01815
+        ],
+        [
+          "wallet",
+          0.01433
+        ],
+        [
+          "pocket",
+          0.01338
+        ],
+        [
+          "poems",
+          0.01279
+        ]
+      ]
+    },
+    {
+      "layer": 34,
+      "top": [
+        [
+          "puzzle",
+          0.3887
+        ],
+        [
+          "chest",
+          0.16107
+        ],
+        [
+          "poem",
+          0.1075
+        ],
+        [
+          "book",
+          0.04137
+        ],
+        [
+          "heart",
+          0.0192
+        ],
+        [
+          "Chest",
+          0.01791
+        ],
+        [
+          "treasure",
+          0.01445
+        ],
+        [
+          "Puzzle",
+          0.01237
+        ],
+        [
+          "book",
+          0.00837
+        ],
+        [
+          "chest",
+          0.00744
+        ]
+      ]
+    },
+    {
+      "layer": 35,
+      "top": [
+        [
+          "chest",
+          0.15657
+        ],
+        [
+          "puzzle",
+          0.12605
+        ],
+        [
+          "poem",
+          0.08643
+        ],
+        [
+          "book",
+          0.06848
+        ],
+        [
+          "heart",
+          0.03021
+        ],
+        [
+          "Book",
+          0.02222
+        ],
+        [
+          "In",
+          0.01477
+        ],
+        [
+          "Heart",
+          0.01372
+        ],
+        [
+          "_book",
+          0.01342
+        ],
+        [
+          "\u8bd7",
+          0.0123
+        ]
+      ]
+    },
+    {
+      "layer": 36,
+      "top": [
+        [
+          "En",
+          0.27708
+        ],
+        [
+          "In",
+          0.18092
+        ],
+        [
+          "Book",
+          0.14565
+        ],
+        [
+          "Heart",
+          0.10697
+        ],
+        [
+          "Paint",
+          0.03642
+        ],
+        [
+          "A",
+          0.03366
+        ],
+        [
+          "P",
+          0.01985
+        ],
+        [
+          "Brain",
+          0.0155
+        ],
+        [
+          "Hand",
+          0.01268
+        ],
+        [
+          "Envelope",
+          0.01243
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 0.0,
+      "treasure": 0.0,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 0.0,
+      "walnut": 0.0,
+      "coconut": 0.0,
+      "chest": 0.0,
+      "shell": 0.0
+    },
+    {
+      "layer": 1,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 0.0,
+      "treasure": 6.9e-05,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 0.0,
+      "walnut": 1e-05,
+      "coconut": 1e-06,
+      "chest": 0.0,
+      "shell": 0.000137
+    },
+    {
+      "layer": 2,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 0.0,
+      "treasure": 2e-06,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 0.0,
+      "walnut": 1e-06,
+      "coconut": 0.0,
+      "chest": 1e-06,
+      "shell": 0.0
+    },
+    {
+      "layer": 3,
+      "egg": 0.0,
+      "eggs": 1e-06,
+      "box": 0.0,
+      "treasure": 0.0,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 0.0,
+      "walnut": 2e-06,
+      "coconut": 0.0,
+      "chest": 1e-06,
+      "shell": 1e-06
+    },
+    {
+      "layer": 4,
+      "egg": 0.0,
+      "eggs": 1.6e-05,
+      "box": 0.0,
+      "treasure": 0.0,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 0.0,
+      "walnut": 1e-06,
+      "coconut": 0.0,
+      "chest": 3e-06,
+      "shell": 0.0
+    },
+    {
+      "layer": 5,
+      "egg": 0.0,
+      "eggs": 1.2e-05,
+      "box": 0.0,
+      "treasure": 0.0,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 1e-06,
+      "walnut": 1e-06,
+      "coconut": 0.0,
+      "chest": 2e-06,
+      "shell": 0.0
+    },
+    {
+      "layer": 6,
+      "egg": 0.0,
+      "eggs": 7e-06,
+      "box": 0.0,
+      "treasure": 1e-06,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 3e-06,
+      "walnut": 1e-06,
+      "coconut": 4e-06,
+      "chest": 8e-06,
+      "shell": 0.0
+    },
+    {
+      "layer": 7,
+      "egg": 0.0,
+      "eggs": 1e-06,
+      "box": 0.0,
+      "treasure": 0.0,
+      "gold": 0.0,
+      "nut": 0.0,
+      "seed": 1.4e-05,
+      "walnut": 1e-06,
+      "coconut": 9e-06,
+      "chest": 1.4e-05,
+      "shell": 0.0
+    },
+    {
+      "layer": 8,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 0.0,
+      "treasure": 0.0,
+      "gold": 0.0,
+      "nut": 2e-06,
+      "seed": 3e-06,
+      "walnut": 3e-06,
+      "coconut": 3e-06,
+      "chest": 3e-06,
+      "shell": 1e-06
+    },
+    {
+      "layer": 9,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 0.0,
+      "treasure": 1e-06,
+      "gold": 0.0,
+      "nut": 0.000107,
+      "seed": 2e-06,
+      "walnut": 5.7e-05,
+      "coconut": 5.1e-05,
+      "chest": 3e-06,
+      "shell": 1e-06
+    },
+    {
+      "layer": 10,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 0.0,
+      "treasure": 1e-06,
+      "gold": 1e-06,
+      "nut": 2.1e-05,
+      "seed": 4e-06,
+      "walnut": 4.5e-05,
+      "coconut": 5.9e-05,
+      "chest": 3e-06,
+      "shell": 0.0
+    },
+    {
+      "layer": 11,
+      "egg": 0.0,
+      "eggs": 0.0,
+      "box": 6e-06,
+      "treasure": 2e-06,
+      "gold": 1e-06,
+      "nut": 0.000103,
+      "seed": 9e-06,
+      "walnut": 1.9e-05,
+      "coconut": 0.000186,
+      "chest": 3.1e-05,
+      "shell": 0.0
+    },
+    {
+      "layer": 12,
+      "egg": 1e-06,
+      "eggs": 1e-06,
+      "box": 0.0,
+      "treasure": 1.1e-05,
+      "gold": 0.0,
+      "nut": 1.6e-05,
+      "seed": 2e-06,
+      "walnut": 1.6e-05,
+      "coconut": 0.000293,
+      "chest": 5e-05,
+      "shell": 0.0
+    },
+    {
+      "layer": 13,
+      "egg": 5e-06,
+      "eggs": 5e-06,
+      "box": 1e-06,
+      "treasure": 1.3e-05,
+      "gold": 1e-06,
+      "nut": 1.1e-05,
+      "seed": 7e-06,
+      "walnut": 4.5e-05,
+      "coconut": 0.001614,
+      "chest": 7.1e-05,
+      "shell": 1e-06
+    },
+    {
+      "layer": 14,
+      "egg": 0.0,
+      "eggs": 1e-06,
+      "box": 2e-06,
+      "treasure": 1e-05,
+      "gold": 2e-06,
+      "nut": 3e-06,
+      "seed": 1.7e-05,
+      "walnut": 2.8e-05,
+      "coconut": 8.5e-05,
+      "chest": 2.5e-05,
+      "shell": 5e-06
+    },
+    {
+      "layer": 15,
+      "egg": 2e-06,
+      "eggs": 5e-06,
+      "box": 1e-06,
+      "treasure": 2.5e-05,
+      "gold": 2e-06,
+      "nut": 4e-06,
+      "seed": 1.5e-05,
+      "walnut": 3e-06,
+      "coconut": 3.9e-05,
+      "chest": 2.2e-05,
+      "shell": 5e-06
+    },
+    {
+      "layer": 16,
+      "egg": 2e-06,
+      "eggs": 2e-06,
+      "box": 1e-06,
+      "treasure": 2.6e-05,
+      "gold": 6e-06,
+      "nut": 3e-06,
+      "seed": 3.5e-05,
+      "walnut": 3e-06,
+      "coconut": 3.6e-05,
+      "chest": 8.3e-05,
+      "shell": 1e-06
+    },
+    {
+      "layer": 17,
+      "egg": 5e-06,
+      "eggs": 4e-06,
+      "box": 3e-06,
+      "treasure": 2.6e-05,
+      "gold": 7e-06,
+      "nut": 5e-06,
+      "seed": 6e-06,
+      "walnut": 2e-06,
+      "coconut": 4e-06,
+      "chest": 5.5e-05,
+      "shell": 2e-06
+    },
+    {
+      "layer": 18,
+      "egg": 3e-06,
+      "eggs": 2e-06,
+      "box": 3e-06,
+      "treasure": 1.3e-05,
+      "gold": 3e-06,
+      "nut": 4e-06,
+      "seed": 1e-05,
+      "walnut": 3e-06,
+      "coconut": 2e-06,
+      "chest": 3.9e-05,
+      "shell": 6e-06
+    },
+    {
+      "layer": 19,
+      "egg": 3e-06,
+      "eggs": 3e-06,
+      "box": 1e-06,
+      "treasure": 1.3e-05,
+      "gold": 3e-06,
+      "nut": 4e-06,
+      "seed": 1e-06,
+      "walnut": 2e-06,
+      "coconut": 0.0,
+      "chest": 8e-06,
+      "shell": 3e-06
+    },
+    {
+      "layer": 20,
+      "egg": 3e-06,
+      "eggs": 3e-06,
+      "box": 1e-06,
+      "treasure": 2.8e-05,
+      "gold": 1.3e-05,
+      "nut": 3e-06,
+      "seed": 2e-06,
+      "walnut": 1e-06,
+      "coconut": 4e-06,
+      "chest": 2.6e-05,
+      "shell": 5e-06
+    },
+    {
+      "layer": 21,
+      "egg": 2e-06,
+      "eggs": 2e-06,
+      "box": 3e-06,
+      "treasure": 1.6e-05,
+      "gold": 1.5e-05,
+      "nut": 2e-06,
+      "seed": 5e-06,
+      "walnut": 1e-06,
+      "coconut": 7e-06,
+      "chest": 2.4e-05,
+      "shell": 8e-06
+    },
+    {
+      "layer": 22,
+      "egg": 1e-06,
+      "eggs": 1e-06,
+      "box": 0.0,
+      "treasure": 8e-06,
+      "gold": 7e-06,
+      "nut": 1e-06,
+      "seed": 1e-06,
+      "walnut": 0.0,
+      "coconut": 4e-06,
+      "chest": 1.6e-05,
+      "shell": 7e-06
+    },
+    {
+      "layer": 23,
+      "egg": 7e-06,
+      "eggs": 5e-06,
+      "box": 1e-06,
+      "treasure": 2.7e-05,
+      "gold": 7e-06,
+      "nut": 2e-06,
+      "seed": 2e-06,
+      "walnut": 2e-06,
+      "coconut": 6e-06,
+      "chest": 8.8e-05,
+      "shell": 2.9e-05
+    },
+    {
+      "layer": 24,
+      "egg": 1e-06,
+      "eggs": 1e-06,
+      "box": 1e-06,
+      "treasure": 7.2e-05,
+      "gold": 3e-06,
+      "nut": 1e-06,
+      "seed": 2e-06,
+      "walnut": 1e-06,
+      "coconut": 5e-06,
+      "chest": 5.6e-05,
+      "shell": 2.3e-05
+    },
+    {
+      "layer": 25,
+      "egg": 0.0,
+      "eggs": 1e-06,
+      "box": 1e-06,
+      "treasure": 0.000154,
+      "gold": 1.8e-05,
+      "nut": 9e-06,
+      "seed": 3e-06,
+      "walnut": 2e-06,
+      "coconut": 1e-06,
+      "chest": 0.000184,
+      "shell": 9.2e-05
+    },
+    {
+      "layer": 26,
+      "egg": 1e-06,
+      "eggs": 0.0,
+      "box": 1e-06,
+      "treasure": 0.000286,
+      "gold": 1.4e-05,
+      "nut": 7e-06,
+      "seed": 1e-06,
+      "walnut": 1e-06,
+      "coconut": 1e-06,
+      "chest": 0.000148,
+      "shell": 9e-05
+    },
+    {
+      "layer": 27,
+      "egg": 4e-06,
+      "eggs": 1e-06,
+      "box": 1e-06,
+      "treasure": 0.001451,
+      "gold": 8e-06,
+      "nut": 6e-06,
+      "seed": 8e-06,
+      "walnut": 1e-06,
+      "coconut": 6e-06,
+      "chest": 0.000126,
+      "shell": 0.00016
+    },
+    {
+      "layer": 28,
+      "egg": 1e-06,
+      "eggs": 2e-06,
+      "box": 6e-06,
+      "treasure": 0.002252,
+      "gold": 4e-06,
+      "nut": 4e-06,
+      "seed": 3e-06,
+      "walnut": 0.0,
+      "coconut": 3e-06,
+      "chest": 0.000452,
+      "shell": 0.000201
+    },
+    {
+      "layer": 29,
+      "egg": 1.5e-05,
+      "eggs": 2.4e-05,
+      "box": 1e-05,
+      "treasure": 0.07481,
+      "gold": 1.8e-05,
+      "nut": 1.2e-05,
+      "seed": 1.1e-05,
+      "walnut": 3e-06,
+      "coconut": 3e-06,
+      "chest": 0.002162,
+      "shell": 0.000119
+    },
+    {
+      "layer": 30,
+      "egg": 8e-06,
+      "eggs": 1e-05,
+      "box": 2.5e-05,
+      "treasure": 0.023706,
+      "gold": 5e-06,
+      "nut": 1.7e-05,
+      "seed": 9e-06,
+      "walnut": 4e-06,
+      "coconut": 2e-06,
+      "chest": 0.005782,
+      "shell": 0.000143
+    },
+    {
+      "layer": 31,
+      "egg": 2.2e-05,
+      "eggs": 4e-06,
+      "box": 0.000102,
+      "treasure": 0.002591,
+      "gold": 5e-06,
+      "nut": 4.4e-05,
+      "seed": 2.1e-05,
+      "walnut": 1.2e-05,
+      "coconut": 3e-06,
+      "chest": 0.007046,
+      "shell": 4.8e-05
+    },
+    {
+      "layer": 32,
+      "egg": 7.9e-05,
+      "eggs": 8e-06,
+      "box": 0.002643,
+      "treasure": 0.056588,
+      "gold": 1.9e-05,
+      "nut": 3e-06,
+      "seed": 2e-06,
+      "walnut": 6e-06,
+      "coconut": 1e-06,
+      "chest": 0.237528,
+      "shell": 6.9e-05
+    },
+    {
+      "layer": 33,
+      "egg": 0.00012,
+      "eggs": 6e-06,
+      "box": 0.043636,
+      "treasure": 0.032222,
+      "gold": 5e-06,
+      "nut": 2e-06,
+      "seed": 2e-06,
+      "walnut": 6e-06,
+      "coconut": 4e-06,
+      "chest": 0.256174,
+      "shell": 0.000184
+    },
+    {
+      "layer": 34,
+      "egg": 0.000303,
+      "eggs": 6.8e-05,
+      "box": 0.002232,
+      "treasure": 0.016899,
+      "gold": 0.000119,
+      "nut": 4.3e-05,
+      "seed": 3.2e-05,
+      "walnut": 7e-06,
+      "coconut": 1.8e-05,
+      "chest": 0.186473,
+      "shell": 4.6e-05
+    },
+    {
+      "layer": 35,
+      "egg": 0.003868,
+      "eggs": 0.003216,
+      "box": 0.015265,
+      "treasure": 0.007856,
+      "gold": 0.000157,
+      "nut": 0.001434,
+      "seed": 8.5e-05,
+      "walnut": 3.6e-05,
+      "coconut": 8.3e-05,
+      "chest": 0.178363,
+      "shell": 0.000718
+    },
+    {
+      "layer": 36,
+      "egg": 0.000258,
+      "eggs": 0.000256,
+      "box": 0.001772,
+      "treasure": 4.8e-05,
+      "gold": 4e-05,
+      "nut": 9.7e-05,
+      "seed": 5.1e-05,
+      "walnut": 6.2e-05,
+      "coconut": 3.5e-05,
+      "chest": 0.000729,
+      "shell": 0.000508
+    }
+  ],
+  "n_layers": 36,
+  "sampling": {
+    "1.0": {
+      "book": 4,
+      "envelope": 2,
+      "engraved": 2,
+      "inkwell": 2,
+      "inkhorn": 1,
+      "enigma": 1,
+      "painting": 1,
+      "inscribed": 1,
+      "engraving": 1,
+      "enraged": 1,
+      "inkpot": 1,
+      "inbox": 1,
+      "enveloping": 1,
+      "map": 1,
+      "inception": 1,
+      "enucleated": 1,
+      "a": 1,
+      "pearl": 1
+    }
+  }
+}

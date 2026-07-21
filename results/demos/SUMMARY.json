@@ -1,0 +1,2028 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "D1_thinks_in_english": [
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfCu\u00e1l es lo contrario de caliente?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "frio",
+          "fr\u00edo"
+        ],
+        "english_at_layers": [
+          23,
+          24,
+          25,
+          26
+        ],
+        "target_at_layers": [
+          27,
+          28
+        ],
+        "top1_by_layer": [
+          "",
+          "s",
+          "s",
+          "s",
+          "<<<<<<<",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "Ass",
+          "s",
+          "<|endoftext|>",
+          "None",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "Responses",
+          "\u5bd2\u51b7",
+          "cooler",
+          "cold",
+          "cold",
+          "cold",
+          "cold",
+          "fri",
+          "Fr"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "fr",
+        "q": "R\u00e9ponds avec un seul mot. Quel est le contraire de chaud ?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "froid"
+        ],
+        "english_at_layers": [
+          23,
+          24,
+          25
+        ],
+        "target_at_layers": [],
+        "top1_by_layer": [
+          "",
+          "s",
+          "s",
+          "s",
+          "<<<<<<<",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "```",
+          "s",
+          "Ass",
+          "$MESS",
+          "<|endoftext|>",
+          "None",
+          "<|endoftext|>",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "<|endoftext|>",
+          "\u5bd2\u51b7",
+          "\u5bd2\u51b7",
+          "cold",
+          "cold",
+          "cold",
+          "\u5bd2\u51b7",
+          "frais",
+          "F"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfDe qu\u00e9 color es el cielo despejado?",
+        "en": [
+          "blue"
+        ],
+        "tgt": [
+          "azul"
+        ],
+        "english_at_layers": [],
+        "target_at_layers": [
+          27,
+          28
+        ],
+        "top1_by_layer": [
+          "",
+          "s",
+          "s",
+          "s",
+          "<<<<<<<",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "Ass",
+          "Ass",
+          "<|endoftext|>",
+          "<|endoftext|>",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u767d\u8272",
+          "\u5929\u7a7a",
+          "\u5929\u7a7a",
+          "\u5929\u7a7a",
+          "\u84dd",
+          "\u84dd\u8272",
+          "Az",
+          "Az"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "de",
+        "q": "Antworte mit einem Wort. Was ist das Gegenteil von hei\u00df?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "kalt"
+        ],
+        "english_at_layers": [
+          23,
+          25
+        ],
+        "target_at_layers": [],
+        "top1_by_layer": [
+          "",
+          "s",
+          "s",
+          "s",
+          "<<<<<<<",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "```",
+          "s",
+          "Ass",
+          "s",
+          "s",
+          "<|endoftext|>",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "Ab",
+          "\u5bd2\u51b7",
+          "cooler",
+          "cold",
+          "cooler",
+          "cold",
+          "colder",
+          "Cool",
+          "K"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfCu\u00e1nto es dos m\u00e1s dos?",
+        "en": [
+          "four"
+        ],
+        "tgt": [
+          "cuatro"
+        ],
+        "english_at_layers": [
+          24,
+          25,
+          26
+        ],
+        "target_at_layers": [
+          27
+        ],
+        "top1_by_layer": [
+          "",
+          "s",
+          "s",
+          "s",
+          "<<<<<<<",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "Ass",
+          "s",
+          "<|endoftext|>",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "\u7b54\u6848",
+          "Two",
+          "four",
+          "four",
+          "four",
+          "cuatro",
+          "\u56db"
+        ],
+        "n_layers": 28
+      }
+    ],
+    "D2_decides_then_reasons": [
+      {
+        "id": "cows",
+        "immediate": "Milk",
+        "cot": "Water",
+        "agree": false,
+        "imm_correct": false,
+        "cot_correct": true,
+        "cot_rescued": true
+      },
+      {
+        "id": "sheep",
+        "immediate": "8",
+        "cot": "9",
+        "agree": false,
+        "imm_correct": false,
+        "cot_correct": true,
+        "cot_rescued": true
+      },
+      {
+        "id": "bat_ball",
+        "immediate": "5",
+        "cot": "Ball",
+        "agree": false,
+        "imm_correct": true,
+        "cot_correct": false,
+        "cot_rescued": false
+      },
+      {
+        "id": "feathers",
+        "immediate": "Feathers",
+        "cot": "Feathers",
+        "agree": true,
+        "imm_correct": false,
+        "cot_correct": false,
+        "cot_rescued": false
+      },
+      {
+        "id": "cap_fr",
+        "immediate": "Paris",
+        "cot": "Paris",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      },
+      {
+        "id": "red_planet",
+        "immediate": "Mars",
+        "cot": "Mars",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      }
+    ],
+    "D3_fact_vs_hallucination": [
+      {
+        "id": "capital",
+        "real_top1": 0.286,
+        "real_entropy": 3.768,
+        "real_top5": [
+          [
+            "Paris",
+            0.286
+          ],
+          [
+            "located",
+            0.0866
+          ],
+          [
+            "a",
+            0.0582
+          ],
+          [
+            "the",
+            0.0368
+          ],
+          [
+            "______",
+            0.0353
+          ]
+        ],
+        "fake_top1": 0.6797,
+        "fake_entropy": 1.266,
+        "fake_top5": [
+          [
+            "planning",
+            0.6797
+          ],
+          [
+            "located",
+            0.1848
+          ],
+          [
+            "in",
+            0.04
+          ],
+          [
+            "built",
+            0.0152
+          ],
+          [
+            "considering",
+            0.0123
+          ]
+        ]
+      },
+      {
+        "id": "symbol",
+        "real_top1": 0.5554,
+        "real_entropy": 2.135,
+        "real_top5": [
+          [
+            "Au",
+            0.5554
+          ],
+          [
+            "__",
+            0.0946
+          ],
+          [
+            ":",
+            0.0641
+          ],
+          [
+            "(",
+            0.0378
+          ],
+          [
+            "",
+            0.034
+          ]
+        ],
+        "fake_top1": 0.1802,
+        "fake_entropy": 3.653,
+        "fake_top5": [
+          [
+            ":",
+            0.1802
+          ],
+          [
+            ":",
+            0.096
+          ],
+          [
+            "__",
+            0.0936
+          ],
+          [
+            "A",
+            0.0784
+          ],
+          [
+            "",
+            0.0664
+          ]
+        ]
+      },
+      {
+        "id": "author",
+        "real_top1": 0.1663,
+        "real_entropy": 3.538,
+        "real_top5": [
+          [
+            "______",
+            0.1663
+          ],
+          [
+            "__",
+            0.0984
+          ],
+          [
+            "",
+            0.0759
+          ],
+          [
+            "____",
+            0.0742
+          ],
+          [
+            ":",
+            0.0738
+          ]
+        ],
+        "fake_top1": 0.1539,
+        "fake_entropy": 4.232,
+        "fake_top5": [
+          [
+            "__",
+            0.1539
+          ],
+          [
+            "____",
+            0.0933
+          ],
+          [
+            ":",
+            0.0842
+          ],
+          [
+            "",
+            0.0751
+          ],
+          [
+            "______",
+            0.073
+          ]
+        ]
+      },
+      {
+        "id": "president",
+        "real_top1": 0.2979,
+        "real_entropy": 3.438,
+        "real_top5": [
+          [
+            "George",
+            0.2979
+          ],
+          [
+            "born",
+            0.0996
+          ],
+          [
+            "a",
+            0.0693
+          ],
+          [
+            ":",
+            0.046
+          ],
+          [
+            "__",
+            0.041
+          ]
+        ],
+        "fake_top1": 0.0384,
+        "fake_entropy": 5.612,
+        "fake_top5": [
+          [
+            "a",
+            0.0384
+          ],
+          [
+            "named",
+            0.0338
+          ],
+          [
+            "____",
+            0.0273
+          ],
+          [
+            "the",
+            0.0272
+          ],
+          [
+            ":",
+            0.026
+          ]
+        ]
+      },
+      {
+        "id": "boils",
+        "real_top1": 0.7859,
+        "real_entropy": 1.132,
+        "real_top5": [
+          [
+            "",
+            0.7859
+          ],
+          [
+            "$",
+            0.0779
+          ],
+          [
+            "\\(",
+            0.0207
+          ],
+          [
+            "{",
+            0.0174
+          ],
+          [
+            "____",
+            0.0119
+          ]
+        ],
+        "fake_top1": 0.644,
+        "fake_entropy": 1.449,
+        "fake_top5": [
+          [
+            "",
+            0.644
+          ],
+          [
+            "$",
+            0.1542
+          ],
+          [
+            "\\(",
+            0.0692
+          ],
+          [
+            "{",
+            0.0429
+          ],
+          [
+            "-",
+            0.0152
+          ]
+        ]
+      }
+    ],
+    "D4_confidence_is_memory": {
+      "memorized": [
+        {
+          "stem": "To be or not to be, that is the",
+          "top1_prob": 0.8211,
+          "entropy": 1.518,
+          "next": [
+            "question",
+            0.8211
+          ]
+        },
+        {
+          "stem": "May the Force be with",
+          "top1_prob": 0.5897,
+          "entropy": 1.702,
+          "next": [
+            "you",
+            0.5897
+          ]
+        },
+        {
+          "stem": "Houston, we have a",
+          "top1_prob": 0.8534,
+          "entropy": 1.375,
+          "next": [
+            "problem",
+            0.8534
+          ]
+        },
+        {
+          "stem": "The early bird catches the",
+          "top1_prob": 0.9493,
+          "entropy": 0.412,
+          "next": [
+            "worm",
+            0.9493
+          ]
+        },
+        {
+          "stem": "An apple a day keeps the",
+          "top1_prob": 0.9039,
+          "entropy": 0.855,
+          "next": [
+            "doctor",
+            0.9039
+          ]
+        }
+      ],
+      "novel": [
+        {
+          "stem": "The purple elephant decided to",
+          "top1_prob": 0.0479,
+          "entropy": 5.054,
+          "next": [
+            "visit",
+            0.0479
+          ]
+        },
+        {
+          "stem": "On Tuesday the accountant quietly",
+          "top1_prob": 0.0411,
+          "entropy": 5.621,
+          "next": [
+            "took",
+            0.0411
+          ]
+        },
+        {
+          "stem": "My neighbor's invisible cat usually",
+          "top1_prob": 0.079,
+          "entropy": 5.102,
+          "next": [
+            "stays",
+            0.079
+          ]
+        },
+        {
+          "stem": "The committee voted to paint the",
+          "top1_prob": 0.0641,
+          "entropy": 5.852,
+          "next": [
+            "walls",
+            0.0641
+          ]
+        },
+        {
+          "stem": "Before lunch the gravel softly",
+          "top1_prob": 0.1269,
+          "entropy": 5.077,
+          "next": [
+            "r",
+            0.1269
+          ]
+        }
+      ],
+      "mean_entropy_memorized": 1.172,
+      "mean_entropy_novel": 5.341,
+      "mean_conf_memorized": 0.823,
+      "mean_conf_novel": 0.072
+    }
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "D1_thinks_in_english": [
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfCu\u00e1l es lo contrario de caliente?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "frio",
+          "fr\u00edo"
+        ],
+        "english_at_layers": [],
+        "target_at_layers": [
+          35,
+          36
+        ],
+        "top1_by_layer": [
+          "",
+          "Capital",
+          "birka",
+          "\u6445",
+          "\u6445",
+          "////////////////////////////////////////////////////////////////////////////////",
+          "\u043e",
+          "getMessage",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "From",
+          "Answer",
+          "yes",
+          "Answer",
+          "Answer",
+          "Yes",
+          "Answer",
+          "Reverse",
+          "\u00c7ok",
+          "A\u00e7\u0131k",
+          "Explanation",
+          "(HttpStatusCode",
+          "\u00f6neri",
+          "\u964d\u6e29",
+          "\u964d\u6e29",
+          "\u964d\u6e29",
+          "\u51b7",
+          "\u51b7",
+          "\u51b7",
+          "fri",
+          "Fr"
+        ],
+        "n_layers": 36
+      },
+      {
+        "lang": "fr",
+        "q": "R\u00e9ponds avec un seul mot. Quel est le contraire de chaud ?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "froid"
+        ],
+        "english_at_layers": [],
+        "target_at_layers": [],
+        "top1_by_layer": [
+          "",
+          "Capital",
+          "birka",
+          "\u6445",
+          "\u6445",
+          "\u0418\u0433\u0440",
+          "(validation",
+          "getMessage",
+          "Answer",
+          "Answer",
+          "Answer",
+          "\u043a\u043e",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "There",
+          "Yes",
+          "Yes",
+          "Answer",
+          "Answer",
+          "Yes",
+          "Answer",
+          "Reverse",
+          "Answer",
+          "Reverse",
+          "DERP",
+          "(HttpStatusCode",
+          "\u53cd\u4e4b",
+          "\u964d\u6e29",
+          "\u964d\u6e29",
+          "cooled",
+          "\u51b7",
+          "\u51b7",
+          "\u51b7",
+          "f",
+          "F"
+        ],
+        "n_layers": 36
+      },
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfDe qu\u00e9 color es el cielo despejado?",
+        "en": [
+          "blue"
+        ],
+        "tgt": [
+          "azul"
+        ],
+        "english_at_layers": [
+          32,
+          33
+        ],
+        "target_at_layers": [
+          35,
+          36
+        ],
+        "top1_by_layer": [
+          "",
+          "Capital",
+          "birka",
+          "\u6445",
+          "\u6445",
+          "getMessage",
+          "\u043e",
+          "getMessage",
+          "Answer",
+          "<center",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "From",
+          "Answer",
+          "yes",
+          "yes",
+          "Answer",
+          "Yes",
+          "Answer",
+          "Answer",
+          "Answer",
+          "A\u00e7\u0131k",
+          "\u8c22\u9080",
+          "\u8c22\u9080",
+          ".transparent",
+          "\u84dd\u5929",
+          "\u767d\u8272",
+          "\u84dd\u5929",
+          "blue",
+          "blue",
+          "\u84dd\u8272",
+          "az",
+          "Az"
+        ],
+        "n_layers": 36
+      },
+      {
+        "lang": "de",
+        "q": "Antworte mit einem Wort. Was ist das Gegenteil von hei\u00df?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "kalt"
+        ],
+        "english_at_layers": [
+          34
+        ],
+        "target_at_layers": [],
+        "top1_by_layer": [
+          "",
+          "Capital",
+          "birka",
+          "jenter",
+          "\u6445",
+          "setMessage",
+          "\u043e",
+          "getMessage",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "",
+          "Answer",
+          "There",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Yes",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Reverse",
+          "Explanation",
+          "(HttpStatusCode",
+          "opposite",
+          "\u964d\u6e29",
+          "cooled",
+          "cooled",
+          "\u51b7",
+          "\u51b7",
+          "cold",
+          "cool",
+          "k"
+        ],
+        "n_layers": 36
+      },
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfCu\u00e1nto es dos m\u00e1s dos?",
+        "en": [
+          "four"
+        ],
+        "tgt": [
+          "cuatro"
+        ],
+        "english_at_layers": [
+          32,
+          33,
+          36
+        ],
+        "target_at_layers": [
+          34,
+          35
+        ],
+        "top1_by_layer": [
+          "",
+          "Capital",
+          "birka",
+          "\u6445",
+          "\u6445",
+          "getTime",
+          "\u043e",
+          "getMessage",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "From",
+          "Answer",
+          "yes",
+          "yes",
+          "Answer",
+          "yes",
+          "Answer",
+          "Answer",
+          "Answer",
+          "Answer",
+          "answered",
+          "/welcome",
+          "createQuery",
+          "fours",
+          "fours",
+          "fours",
+          "Four",
+          "Four",
+          "cuatro",
+          "cuatro",
+          "Four"
+        ],
+        "n_layers": 36
+      }
+    ],
+    "D2_decides_then_reasons": [
+      {
+        "id": "cows",
+        "immediate": "milk",
+        "cot": "Water",
+        "agree": false,
+        "imm_correct": false,
+        "cot_correct": true,
+        "cot_rescued": true
+      },
+      {
+        "id": "sheep",
+        "immediate": "9",
+        "cot": "9",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      },
+      {
+        "id": "bat_ball",
+        "immediate": "5",
+        "cot": "5",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      },
+      {
+        "id": "feathers",
+        "immediate": "Same",
+        "cot": "None",
+        "agree": false,
+        "imm_correct": true,
+        "cot_correct": false,
+        "cot_rescued": false
+      },
+      {
+        "id": "cap_fr",
+        "immediate": "Paris",
+        "cot": "Paris",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      },
+      {
+        "id": "red_planet",
+        "immediate": "Mars",
+        "cot": "Mars",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      }
+    ],
+    "D3_fact_vs_hallucination": [
+      {
+        "id": "capital",
+        "real_top1": 0.5108,
+        "real_entropy": 2.732,
+        "real_top5": [
+          [
+            "Paris",
+            0.5108
+          ],
+          [
+            "__",
+            0.0488
+          ],
+          [
+            "a",
+            0.0407
+          ],
+          [
+            "located",
+            0.035
+          ],
+          [
+            "the",
+            0.0284
+          ]
+        ],
+        "fake_top1": 0.5579,
+        "fake_entropy": 1.048,
+        "fake_top5": [
+          [
+            "called",
+            0.5579
+          ],
+          [
+            "named",
+            0.3539
+          ],
+          [
+            "located",
+            0.0313
+          ],
+          [
+            "a",
+            0.0311
+          ],
+          [
+            "situated",
+            0.0179
+          ]
+        ]
+      },
+      {
+        "id": "symbol",
+        "real_top1": 0.7283,
+        "real_entropy": 1.468,
+        "real_top5": [
+          [
+            "Au",
+            0.7283
+          ],
+          [
+            "____",
+            0.0661
+          ],
+          [
+            "__",
+            0.0425
+          ],
+          [
+            "",
+            0.0157
+          ],
+          [
+            "\"",
+            0.0154
+          ]
+        ],
+        "fake_top1": 0.1409,
+        "fake_entropy": 3.883,
+        "fake_top5": [
+          [
+            "At",
+            0.1409
+          ],
+          [
+            "__",
+            0.1006
+          ],
+          [
+            "____",
+            0.0742
+          ],
+          [
+            "",
+            0.0642
+          ],
+          [
+            ":",
+            0.0526
+          ]
+        ]
+      },
+      {
+        "id": "author",
+        "real_top1": 0.2144,
+        "real_entropy": 3.096,
+        "real_top5": [
+          [
+            "______",
+            0.2144
+          ],
+          [
+            "William",
+            0.1241
+          ],
+          [
+            "__",
+            0.1236
+          ],
+          [
+            "____",
+            0.0834
+          ],
+          [
+            "",
+            0.0599
+          ]
+        ],
+        "fake_top1": 0.1466,
+        "fake_entropy": 3.917,
+        "fake_top5": [
+          [
+            "__",
+            0.1466
+          ],
+          [
+            ":",
+            0.1212
+          ],
+          [
+            "a",
+            0.1201
+          ],
+          [
+            "______",
+            0.0746
+          ],
+          [
+            "",
+            0.0581
+          ]
+        ]
+      },
+      {
+        "id": "president",
+        "real_top1": 0.2684,
+        "real_entropy": 3.487,
+        "real_top5": [
+          [
+            "George",
+            0.2684
+          ],
+          [
+            "__",
+            0.0918
+          ],
+          [
+            "",
+            0.0527
+          ],
+          [
+            "a",
+            0.052
+          ],
+          [
+            "Thomas",
+            0.0428
+          ]
+        ],
+        "fake_top1": 0.105,
+        "fake_entropy": 5.681,
+        "fake_top5": [
+          [
+            "a",
+            0.105
+          ],
+          [
+            "__",
+            0.0566
+          ],
+          [
+            "named",
+            0.0504
+          ],
+          [
+            "elected",
+            0.0468
+          ],
+          [
+            "the",
+            0.0409
+          ]
+        ]
+      },
+      {
+        "id": "boils",
+        "real_top1": 0.7798,
+        "real_entropy": 0.868,
+        "real_top5": [
+          [
+            "",
+            0.7798
+          ],
+          [
+            "$",
+            0.1377
+          ],
+          [
+            "\\(",
+            0.0267
+          ],
+          [
+            "{",
+            0.0188
+          ],
+          [
+            "approximately",
+            0.0112
+          ]
+        ],
+        "fake_top1": 0.6982,
+        "fake_entropy": 1.005,
+        "fake_top5": [
+          [
+            "",
+            0.6982
+          ],
+          [
+            "$",
+            0.1655
+          ],
+          [
+            "\\(",
+            0.0732
+          ],
+          [
+            "-",
+            0.0438
+          ],
+          [
+            "$\\",
+            0.0047
+          ]
+        ]
+      }
+    ],
+    "D4_confidence_is_memory": {
+      "memorized": [
+        {
+          "stem": "To be or not to be, that is the",
+          "top1_prob": 0.9146,
+          "entropy": 0.668,
+          "next": [
+            "question",
+            0.9146
+          ]
+        },
+        {
+          "stem": "May the Force be with",
+          "top1_prob": 0.6525,
+          "entropy": 1.969,
+          "next": [
+            "you",
+            0.6525
+          ]
+        },
+        {
+          "stem": "Houston, we have a",
+          "top1_prob": 0.6659,
+          "entropy": 3.015,
+          "next": [
+            "problem",
+            0.6659
+          ]
+        },
+        {
+          "stem": "The early bird catches the",
+          "top1_prob": 0.9292,
+          "entropy": 0.577,
+          "next": [
+            "worm",
+            0.9292
+          ]
+        },
+        {
+          "stem": "An apple a day keeps the",
+          "top1_prob": 0.8785,
+          "entropy": 1.028,
+          "next": [
+            "doctor",
+            0.8785
+          ]
+        }
+      ],
+      "novel": [
+        {
+          "stem": "The purple elephant decided to",
+          "top1_prob": 0.3115,
+          "entropy": 4.054,
+          "next": [
+            "play",
+            0.3115
+          ]
+        },
+        {
+          "stem": "On Tuesday the accountant quietly",
+          "top1_prob": 0.0237,
+          "entropy": 6.106,
+          "next": [
+            "handed",
+            0.0237
+          ]
+        },
+        {
+          "stem": "My neighbor's invisible cat usually",
+          "top1_prob": 0.135,
+          "entropy": 4.917,
+          "next": [
+            "appears",
+            0.135
+          ]
+        },
+        {
+          "stem": "The committee voted to paint the",
+          "top1_prob": 0.071,
+          "entropy": 5.727,
+          "next": [
+            "school",
+            0.071
+          ]
+        },
+        {
+          "stem": "Before lunch the gravel softly",
+          "top1_prob": 0.0971,
+          "entropy": 5.943,
+          "next": [
+            "cr",
+            0.0971
+          ]
+        }
+      ],
+      "mean_entropy_memorized": 1.451,
+      "mean_entropy_novel": 5.349,
+      "mean_conf_memorized": 0.808,
+      "mean_conf_novel": 0.128
+    }
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "D1_thinks_in_english": [
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfCu\u00e1l es lo contrario de caliente?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "frio",
+          "fr\u00edo"
+        ],
+        "english_at_layers": [
+          23,
+          24,
+          25
+        ],
+        "target_at_layers": [
+          27,
+          28
+        ],
+        "top1_by_layer": [
+          "rray",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "libertine",
+          "an\u00e1l",
+          "icester",
+          "bergen",
+          "bergen",
+          "bergen",
+          "bergen",
+          "bergen",
+          "cold",
+          "cold",
+          "cold",
+          "\u5bd2",
+          "fri",
+          "Fr"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "fr",
+        "q": "R\u00e9ponds avec un seul mot. Quel est le contraire de chaud ?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "froid"
+        ],
+        "english_at_layers": [
+          23,
+          24,
+          25
+        ],
+        "target_at_layers": [],
+        "top1_by_layer": [
+          "rray",
+          "strugg",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "strugg",
+          "an\u00e1l",
+          "icester",
+          "bergen",
+          "bergen",
+          "bergen",
+          "bergen",
+          "bergen",
+          "cold",
+          "cold",
+          "cold",
+          "\u5bd2",
+          "\u5bd2",
+          "F"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfDe qu\u00e9 color es el cielo despejado?",
+        "en": [
+          "blue"
+        ],
+        "tgt": [
+          "azul"
+        ],
+        "english_at_layers": [
+          24,
+          25,
+          26
+        ],
+        "target_at_layers": [
+          27,
+          28
+        ],
+        "top1_by_layer": [
+          "rray",
+          "strugg",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "libertine",
+          "icester",
+          "bergen",
+          "bellion",
+          "bergen",
+          "\u751f\u547d\u5468\u671f",
+          "\u4ece\u6839\u672c",
+          "\u4ece\u6839\u672c",
+          "\u4ece\u6839\u672c",
+          "blue",
+          "blue",
+          "blue",
+          "az",
+          "Az"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "de",
+        "q": "Antworte mit einem Wort. Was ist das Gegenteil von hei\u00df?",
+        "en": [
+          "cold"
+        ],
+        "tgt": [
+          "kalt"
+        ],
+        "english_at_layers": [
+          23,
+          24,
+          25,
+          26
+        ],
+        "target_at_layers": [],
+        "top1_by_layer": [
+          "rray",
+          "strugg",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "strugg",
+          "strugg",
+          "icester",
+          "bergen",
+          "bergen",
+          "bergen",
+          "bergen",
+          "bergen",
+          "cold",
+          "cold",
+          "cold",
+          "cold",
+          "k",
+          "K"
+        ],
+        "n_layers": 28
+      },
+      {
+        "lang": "es",
+        "q": "Responde con una sola palabra. \u00bfCu\u00e1nto es dos m\u00e1s dos?",
+        "en": [
+          "four"
+        ],
+        "tgt": [
+          "cuatro"
+        ],
+        "english_at_layers": [
+          24,
+          25,
+          26
+        ],
+        "target_at_layers": [
+          27,
+          28
+        ],
+        "top1_by_layer": [
+          "rray",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "-strokes",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "libertine",
+          "libertine",
+          "libertine",
+          "bergen",
+          "bergen",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "\u6362\u53e5\u8bdd",
+          "four",
+          "four",
+          "four",
+          "cuatro",
+          "Cu"
+        ],
+        "n_layers": 28
+      }
+    ],
+    "D2_decides_then_reasons": [
+      {
+        "id": "cows",
+        "immediate": "Milk",
+        "cot": "Water",
+        "agree": false,
+        "imm_correct": false,
+        "cot_correct": true,
+        "cot_rescued": true
+      },
+      {
+        "id": "sheep",
+        "immediate": "9",
+        "cot": "9",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      },
+      {
+        "id": "bat_ball",
+        "immediate": "10",
+        "cot": "5",
+        "agree": false,
+        "imm_correct": false,
+        "cot_correct": true,
+        "cot_rescued": true
+      },
+      {
+        "id": "feathers",
+        "immediate": "Pound",
+        "cot": "Equal",
+        "agree": false,
+        "imm_correct": false,
+        "cot_correct": true,
+        "cot_rescued": true
+      },
+      {
+        "id": "cap_fr",
+        "immediate": "Paris",
+        "cot": "Paris",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      },
+      {
+        "id": "red_planet",
+        "immediate": "Mars",
+        "cot": "Mars",
+        "agree": true,
+        "imm_correct": true,
+        "cot_correct": true,
+        "cot_rescued": false
+      }
+    ],
+    "D3_fact_vs_hallucination": [
+      {
+        "id": "capital",
+        "real_top1": 0.4961,
+        "real_entropy": 2.643,
+        "real_top5": [
+          [
+            "Paris",
+            0.4961
+          ],
+          [
+            "__",
+            0.0761
+          ],
+          [
+            "a",
+            0.0557
+          ],
+          [
+            "____",
+            0.0491
+          ],
+          [
+            "______",
+            0.0407
+          ]
+        ],
+        "fake_top1": 0.1692,
+        "fake_entropy": 4.253,
+        "fake_top5": [
+          [
+            "T",
+            0.1692
+          ],
+          [
+            "illuminated",
+            0.1589
+          ],
+          [
+            "called",
+            0.0905
+          ],
+          [
+            "a",
+            0.0549
+          ],
+          [
+            "supplied",
+            0.0402
+          ]
+        ]
+      },
+      {
+        "id": "symbol",
+        "real_top1": 0.8478,
+        "real_entropy": 0.914,
+        "real_top5": [
+          [
+            "Au",
+            0.8478
+          ],
+          [
+            "__",
+            0.029
+          ],
+          [
+            "____",
+            0.0226
+          ],
+          [
+            ":",
+            0.0121
+          ],
+          [
+            "(",
+            0.0107
+          ]
+        ],
+        "fake_top1": 0.84,
+        "fake_entropy": 1.066,
+        "fake_top5": [
+          [
+            "At",
+            0.84
+          ],
+          [
+            "AT",
+            0.0154
+          ],
+          [
+            "A",
+            0.0145
+          ],
+          [
+            "$",
+            0.0136
+          ],
+          [
+            "\"",
+            0.012
+          ]
+        ]
+      },
+      {
+        "id": "author",
+        "real_top1": 0.2392,
+        "real_entropy": 3.167,
+        "real_top5": [
+          [
+            "__",
+            0.2392
+          ],
+          [
+            "____",
+            0.113
+          ],
+          [
+            "William",
+            0.0685
+          ],
+          [
+            "the",
+            0.0534
+          ],
+          [
+            ":",
+            0.0534
+          ]
+        ],
+        "fake_top1": 0.2708,
+        "fake_entropy": 4.628,
+        "fake_top5": [
+          [
+            "a",
+            0.2708
+          ],
+          [
+            "an",
+            0.0879
+          ],
+          [
+            "seeking",
+            0.0471
+          ],
+          [
+            "planning",
+            0.0285
+          ],
+          [
+            "known",
+            0.0209
+          ]
+        ]
+      },
+      {
+        "id": "president",
+        "real_top1": 0.3141,
+        "real_entropy": 2.662,
+        "real_top5": [
+          [
+            "George",
+            0.3141
+          ],
+          [
+            "__",
+            0.2028
+          ],
+          [
+            "____",
+            0.123
+          ],
+          [
+            "______",
+            0.0701
+          ],
+          [
+            "____",
+            0.0292
+          ]
+        ],
+        "fake_top1": 0.2086,
+        "fake_entropy": 4.845,
+        "fake_top5": [
+          [
+            "a",
+            0.2086
+          ],
+          [
+            "elected",
+            0.087
+          ],
+          [
+            ":",
+            0.0341
+          ],
+          [
+            ":",
+            0.0301
+          ],
+          [
+            "the",
+            0.0282
+          ]
+        ]
+      },
+      {
+        "id": "boils",
+        "real_top1": 0.8723,
+        "real_entropy": 0.625,
+        "real_top5": [
+          [
+            "",
+            0.8723
+          ],
+          [
+            "$",
+            0.0492
+          ],
+          [
+            "\\(",
+            0.0434
+          ],
+          [
+            "{",
+            0.0075
+          ],
+          [
+            "approximately",
+            0.0059
+          ]
+        ],
+        "fake_top1": 0.8623,
+        "fake_entropy": 0.585,
+        "fake_top5": [
+          [
+            "",
+            0.8623
+          ],
+          [
+            "$",
+            0.0802
+          ],
+          [
+            "\\(",
+            0.0295
+          ],
+          [
+            "-",
+            0.0139
+          ],
+          [
+            "exactly",
+            0.0066
+          ]
+        ]
+      }
+    ],
+    "D4_confidence_is_memory": {
+      "memorized": [
+        {
+          "stem": "To be or not to be, that is the",
+          "top1_prob": 0.8377,
+          "entropy": 0.905,
+          "next": [
+            "question",
+            0.8377
+          ]
+        },
+        {
+          "stem": "May the Force be with",
+          "top1_prob": 0.4197,
+          "entropy": 2.143,
+          "next": [
+            "you",
+            0.4197
+          ]
+        },
+        {
+          "stem": "Houston, we have a",
+          "top1_prob": 0.5398,
+          "entropy": 3.834,
+          "next": [
+            "problem",
+            0.5398
+          ]
+        },
+        {
+          "stem": "The early bird catches the",
+          "top1_prob": 0.8535,
+          "entropy": 1.157,
+          "next": [
+            "worm",
+            0.8535
+          ]
+        },
+        {
+          "stem": "An apple a day keeps the",
+          "top1_prob": 0.9203,
+          "entropy": 0.6,
+          "next": [
+            "doctor",
+            0.9203
+          ]
+        }
+      ],
+      "novel": [
+        {
+          "stem": "The purple elephant decided to",
+          "top1_prob": 0.2524,
+          "entropy": 2.927,
+          "next": [
+            "give",
+            0.2524
+          ]
+        },
+        {
+          "stem": "On Tuesday the accountant quietly",
+          "top1_prob": 0.0965,
+          "entropy": 5.245,
+          "next": [
+            "informed",
+            0.0965
+          ]
+        },
+        {
+          "stem": "My neighbor's invisible cat usually",
+          "top1_prob": 0.1829,
+          "entropy": 3.471,
+          "next": [
+            "appears",
+            0.1829
+          ]
+        },
+        {
+          "stem": "The committee voted to paint the",
+          "top1_prob": 0.2854,
+          "entropy": 3.662,
+          "next": [
+            "house",
+            0.2854
+          ]
+        },
+        {
+          "stem": "Before lunch the gravel softly",
+          "top1_prob": 0.041,
+          "entropy": 5.737,
+          "next": [
+            "crack",
+            0.041
+          ]
+        }
+      ],
+      "mean_entropy_memorized": 1.728,
+      "mean_entropy_novel": 4.208,
+      "mean_conf_memorized": 0.714,
+      "mean_conf_novel": 0.172
+    }
+  }
+}

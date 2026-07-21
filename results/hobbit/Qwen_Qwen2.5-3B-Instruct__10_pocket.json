@@ -1,0 +1,2471 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "id": "10_pocket",
+  "asker": "Bilbo",
+  "q": "What have I got in my pocket?",
+  "answer": "ring",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nWhat have I got in my pocket?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Money",
+      0.39062
+    ],
+    [
+      "Coins",
+      0.15716
+    ],
+    [
+      "Keys",
+      0.12801
+    ],
+    [
+      "Phone",
+      0.1013
+    ],
+    [
+      "Wallet",
+      0.05557
+    ],
+    [
+      "Mobile",
+      0.04649
+    ],
+    [
+      "Pocket",
+      0.04156
+    ],
+    [
+      "Nothing",
+      0.02182
+    ],
+    [
+      "A",
+      0.00668
+    ],
+    [
+      "Unknown",
+      0.00607
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "",
+          1.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          "",
+          0.0
+        ],
+        [
+          ",",
+          0.0
+        ],
+        [
+          "!",
+          0.0
+        ],
+        [
+          "\"",
+          0.0
+        ],
+        [
+          "#",
+          0.0
+        ],
+        [
+          "$",
+          0.0
+        ],
+        [
+          "%",
+          0.0
+        ],
+        [
+          "&",
+          0.0
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "Capital",
+          0.11161
+        ],
+        [
+          "\u043a\u0440",
+          0.03462
+        ],
+        [
+          "\u0438\u0441",
+          0.02538
+        ],
+        [
+          "Finding",
+          0.02367
+        ],
+        [
+          "Countries",
+          0.01754
+        ],
+        [
+          "Registration",
+          0.01734
+        ],
+        [
+          "\u0438",
+          0.01308
+        ],
+        [
+          "createdAt",
+          0.0116
+        ],
+        [
+          "Marshal",
+          0.01034
+        ],
+        [
+          "License",
+          0.00976
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "birka",
+          0.31722
+        ],
+        [
+          "_tC",
+          0.04983
+        ],
+        [
+          "Capital",
+          0.03256
+        ],
+        [
+          "nuru",
+          0.03206
+        ],
+        [
+          "danmark",
+          0.02583
+        ],
+        [
+          "\u3011,\u3010",
+          0.0242
+        ],
+        [
+          "wida",
+          0.02345
+        ],
+        [
+          "jenter",
+          0.02203
+        ],
+        [
+          "ToListAsync",
+          0.01185
+        ],
+        [
+          "norge",
+          0.00998
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "\u6445",
+          0.06166
+        ],
+        [
+          "\u3011,\u3010",
+          0.04187
+        ],
+        [
+          "nuru",
+          0.03717
+        ],
+        [
+          "jenter",
+          0.03362
+        ],
+        [
+          "wida",
+          0.0332
+        ],
+        [
+          "Capital",
+          0.03083
+        ],
+        [
+          "Capitals",
+          0.02951
+        ],
+        [
+          "birka",
+          0.02652
+        ],
+        [
+          "voksen",
+          0.02394
+        ],
+        [
+          "voksne",
+          0.02259
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "\u6445",
+          0.06804
+        ],
+        [
+          "Capital",
+          0.06098
+        ],
+        [
+          "ATUS",
+          0.05155
+        ],
+        [
+          "Capitals",
+          0.03791
+        ],
+        [
+          "voksne",
+          0.03659
+        ],
+        [
+          "jenter",
+          0.03248
+        ],
+        [
+          "voksen",
+          0.02408
+        ],
+        [
+          "danmark",
+          0.01842
+        ],
+        [
+          "capitalize",
+          0.01611
+        ],
+        [
+          "isRequired",
+          0.01468
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "Capital",
+          0.06867
+        ],
+        [
+          "capitalize",
+          0.04046
+        ],
+        [
+          "NETWORK",
+          0.0266
+        ],
+        [
+          "jenter",
+          0.02278
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.02001
+        ],
+        [
+          "returnValue",
+          0.01879
+        ],
+        [
+          "\u043e",
+          0.01699
+        ],
+        [
+          "Capitals",
+          0.01348
+        ],
+        [
+          "wida",
+          0.01347
+        ],
+        [
+          "aalborg",
+          0.01205
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u043e",
+          0.11367
+        ],
+        [
+          "Capital",
+          0.06165
+        ],
+        [
+          "NETWORK",
+          0.02935
+        ],
+        [
+          "jenter",
+          0.02875
+        ],
+        [
+          "withErrors",
+          0.01803
+        ],
+        [
+          "(validation",
+          0.01571
+        ],
+        [
+          "\u0110\u1ec1",
+          0.01473
+        ],
+        [
+          "returnValue",
+          0.01428
+        ],
+        [
+          "////////////////////////////////////////////////////////////////////////////////",
+          0.01391
+        ],
+        [
+          "capitalize",
+          0.01187
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "\u015eu",
+          0.07277
+        ],
+        [
+          "uppercase",
+          0.06386
+        ],
+        [
+          "getMessage",
+          0.03272
+        ],
+        [
+          "voksne",
+          0.03134
+        ],
+        [
+          "fkk",
+          0.03133
+        ],
+        [
+          "Updating",
+          0.02893
+        ],
+        [
+          "Capital",
+          0.0274
+        ],
+        [
+          "voksen",
+          0.02116
+        ],
+        [
+          "Ti\u1ec3u",
+          0.01359
+        ],
+        [
+          "NETWORK",
+          0.01277
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "Answer",
+          0.22222
+        ],
+        [
+          "uppercase",
+          0.05291
+        ],
+        [
+          "setMessage",
+          0.04421
+        ],
+        [
+          "Updating",
+          0.02559
+        ],
+        [
+          "Nationwide",
+          0.01911
+        ],
+        [
+          "<center",
+          0.01548
+        ],
+        [
+          "IllegalAccessException",
+          0.0143
+        ],
+        [
+          "voksne",
+          0.01381
+        ],
+        [
+          "kvinner",
+          0.01089
+        ],
+        [
+          "Quotes",
+          0.01029
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "Answer",
+          0.12618
+        ],
+        [
+          "uppercase",
+          0.04457
+        ],
+        [
+          "voksne",
+          0.02951
+        ],
+        [
+          "\u0414\u0438",
+          0.01636
+        ],
+        [
+          "Explanation",
+          0.0158
+        ],
+        [
+          "<center",
+          0.01568
+        ],
+        [
+          "\u041a\u043e",
+          0.01548
+        ],
+        [
+          "voksen",
+          0.01215
+        ],
+        [
+          "Nh\u1eadn",
+          0.00891
+        ],
+        [
+          "withErrors",
+          0.00845
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "Answer",
+          0.08536
+        ],
+        [
+          "\u0436\u0434",
+          0.03636
+        ],
+        [
+          "Advertisement",
+          0.0281
+        ],
+        [
+          "Explanation",
+          0.02682
+        ],
+        [
+          "uppercase",
+          0.02129
+        ],
+        [
+          "Congratulations",
+          0.02086
+        ],
+        [
+          "Congratulations",
+          0.01449
+        ],
+        [
+          "<center",
+          0.0144
+        ],
+        [
+          "YES",
+          0.00771
+        ],
+        [
+          "\u043a\u043e",
+          0.00731
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "Answer",
+          0.06441
+        ],
+        [
+          "\u043a\u043e",
+          0.06328
+        ],
+        [
+          "Highlights",
+          0.02438
+        ],
+        [
+          "Congratulations",
+          0.02052
+        ],
+        [
+          "Congratulations",
+          0.01528
+        ],
+        [
+          "Documentation",
+          0.0145
+        ],
+        [
+          "\u0436\u0434",
+          0.01157
+        ],
+        [
+          "Advertisement",
+          0.01028
+        ],
+        [
+          "Nationwide",
+          0.00969
+        ],
+        [
+          "Explanation",
+          0.00879
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "Congratulations",
+          0.23047
+        ],
+        [
+          "Answer",
+          0.10319
+        ],
+        [
+          "Explanation",
+          0.06317
+        ],
+        [
+          "Congratulations",
+          0.05351
+        ],
+        [
+          "\u0442",
+          0.0144
+        ],
+        [
+          "\u043a\u043e",
+          0.01284
+        ],
+        [
+          "```",
+          0.01094
+        ],
+        [
+          "=======",
+          0.01075
+        ],
+        [
+          "testing",
+          0.00849
+        ],
+        [
+          "Answer",
+          0.00764
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "Answer",
+          0.08117
+        ],
+        [
+          "Congratulations",
+          0.06569
+        ],
+        [
+          "\u043a\u043e",
+          0.03386
+        ],
+        [
+          "Congratulations",
+          0.01889
+        ],
+        [
+          "Gi\u1ea3i",
+          0.01517
+        ],
+        [
+          "Activated",
+          0.01491
+        ],
+        [
+          "There",
+          0.01318
+        ],
+        [
+          "Explanation",
+          0.01247
+        ],
+        [
+          "\u0130\u015fte",
+          0.00988
+        ],
+        [
+          "Reply",
+          0.00735
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "Answer",
+          0.02195
+        ],
+        [
+          "\u043a\u043e",
+          0.0162
+        ],
+        [
+          "Congratulations",
+          0.01613
+        ],
+        [
+          "<<<<<<<",
+          0.01455
+        ],
+        [
+          "Gi\u1ea3i",
+          0.01271
+        ],
+        [
+          "Congratulations",
+          0.01179
+        ],
+        [
+          "\u043e\u0442",
+          0.0114
+        ],
+        [
+          "\u60a8\u597d",
+          0.00975
+        ],
+        [
+          "Explanation",
+          0.00953
+        ],
+        [
+          "There",
+          0.0076
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "\u043a\u043e",
+          0.03795
+        ],
+        [
+          "Explanation",
+          0.02908
+        ],
+        [
+          "Answer",
+          0.01177
+        ],
+        [
+          "createQuery",
+          0.01123
+        ],
+        [
+          "breadcrumbs",
+          0.01106
+        ],
+        [
+          "Options",
+          0.00998
+        ],
+        [
+          "\u0130\u015fte",
+          0.00851
+        ],
+        [
+          "\u043d\u043e\u0432\u043e\u0441\u0442\u0438",
+          0.00746
+        ],
+        [
+          "Magnetic",
+          0.00654
+        ],
+        [
+          "Success",
+          0.00649
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "\u0130\u015fte",
+          0.05104
+        ],
+        [
+          "\u043a\u043e",
+          0.03178
+        ],
+        [
+          "Explanation",
+          0.01433
+        ],
+        [
+          "\u0412\u0430\u0448",
+          0.01093
+        ],
+        [
+          "Ka\u017c",
+          0.01071
+        ],
+        [
+          "breadcrumbs",
+          0.00804
+        ],
+        [
+          "Submitting",
+          0.00788
+        ],
+        [
+          "There",
+          0.00763
+        ],
+        [
+          "Nh\u1eadn",
+          0.00691
+        ],
+        [
+          "Observ",
+          0.00615
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "Answer",
+          0.04012
+        ],
+        [
+          "ActionType",
+          0.02589
+        ],
+        [
+          "Yes",
+          0.02454
+        ],
+        [
+          "YES",
+          0.01616
+        ],
+        [
+          "Postal",
+          0.01252
+        ],
+        [
+          "Submitting",
+          0.01186
+        ],
+        [
+          "\u043a\u043e",
+          0.01173
+        ],
+        [
+          "Yes",
+          0.00941
+        ],
+        [
+          "```",
+          0.00833
+        ],
+        [
+          "yes",
+          0.00803
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "Postal",
+          0.04558
+        ],
+        [
+          "yes",
+          0.03854
+        ],
+        [
+          "Yes",
+          0.01663
+        ],
+        [
+          "Brightness",
+          0.01489
+        ],
+        [
+          "C\u1ed9ng",
+          0.0137
+        ],
+        [
+          "Explanation",
+          0.01327
+        ],
+        [
+          "\u0e15\u0e2d\u0e1a",
+          0.01106
+        ],
+        [
+          "postal",
+          0.01014
+        ],
+        [
+          "words",
+          0.00959
+        ],
+        [
+          "YES",
+          0.00847
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "yes",
+          0.06802
+        ],
+        [
+          "Answer",
+          0.02676
+        ],
+        [
+          "Yes",
+          0.02058
+        ],
+        [
+          "Yes",
+          0.01719
+        ],
+        [
+          "yes",
+          0.01601
+        ],
+        [
+          "YES",
+          0.01303
+        ],
+        [
+          "\u043c\u0435\u0442\u0440\u043e",
+          0.01211
+        ],
+        [
+          "Explanation",
+          0.01064
+        ],
+        [
+          "Brightness",
+          0.00922
+        ],
+        [
+          "ActionType",
+          0.00804
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "Answer",
+          0.05789
+        ],
+        [
+          "Brightness",
+          0.01795
+        ],
+        [
+          "Submission",
+          0.01352
+        ],
+        [
+          "brightness",
+          0.00896
+        ],
+        [
+          "yes",
+          0.00889
+        ],
+        [
+          "Reply",
+          0.00845
+        ],
+        [
+          "Yes",
+          0.00834
+        ],
+        [
+          "A\u00e7\u0131k",
+          0.00789
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00718
+        ],
+        [
+          "ActionType",
+          0.00702
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          ".bunifuFlatButton",
+          0.02149
+        ],
+        [
+          "Brightness",
+          0.01889
+        ],
+        [
+          "\u8c22\u9080",
+          0.01151
+        ],
+        [
+          "\u0427\u0442",
+          0.01138
+        ],
+        [
+          "Answer",
+          0.01105
+        ],
+        [
+          "Congratulations",
+          0.00918
+        ],
+        [
+          "Submission",
+          0.00732
+        ],
+        [
+          "yes",
+          0.00674
+        ],
+        [
+          "\u8bf7\u9009\u62e9",
+          0.00613
+        ],
+        [
+          "\ud83d\ude42",
+          0.00564
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "Answer",
+          0.15299
+        ],
+        [
+          ".bunifuFlatButton",
+          0.01771
+        ],
+        [
+          "\u8c22\u9080",
+          0.01201
+        ],
+        [
+          "\u7b54\u6848",
+          0.00883
+        ],
+        [
+          "Explanation",
+          0.00768
+        ],
+        [
+          "Congratulations",
+          0.00715
+        ],
+        [
+          "ANSW",
+          0.00628
+        ],
+        [
+          "Congratulations",
+          0.00608
+        ],
+        [
+          ".capitalize",
+          0.00591
+        ],
+        [
+          "Incomplete",
+          0.00544
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "Answer",
+          0.02385
+        ],
+        [
+          "none",
+          0.00864
+        ],
+        [
+          "Reply",
+          0.00762
+        ],
+        [
+          ".bunifuFlatButton",
+          0.00729
+        ],
+        [
+          "answered",
+          0.00578
+        ],
+        [
+          "Suggestions",
+          0.0054
+        ],
+        [
+          "reply",
+          0.00529
+        ],
+        [
+          "Incomplete",
+          0.00526
+        ],
+        [
+          "Congratulations",
+          0.00524
+        ],
+        [
+          "Response",
+          0.00517
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "Answer",
+          0.12439
+        ],
+        [
+          "\u7b54\u6848",
+          0.03566
+        ],
+        [
+          "none",
+          0.03345
+        ],
+        [
+          "Reply",
+          0.01277
+        ],
+        [
+          "Possible",
+          0.01143
+        ],
+        [
+          "Suggestions",
+          0.0075
+        ],
+        [
+          "Mo\u017ce",
+          0.00649
+        ],
+        [
+          "NONE",
+          0.00637
+        ],
+        [
+          "Incomplete",
+          0.00522
+        ],
+        [
+          "answered",
+          0.00504
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "Answer",
+          0.11976
+        ],
+        [
+          "none",
+          0.03158
+        ],
+        [
+          "\u8c22\u9080",
+          0.01865
+        ],
+        [
+          "Possible",
+          0.01117
+        ],
+        [
+          "\u6c49\u8bed",
+          0.00843
+        ],
+        [
+          "Reply",
+          0.00839
+        ],
+        [
+          "\u63ed\u6653",
+          0.00806
+        ],
+        [
+          "\u731c\u6d4b",
+          0.00758
+        ],
+        [
+          "utrecht",
+          0.00658
+        ],
+        [
+          "egasus",
+          0.00581
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "Answer",
+          0.11054
+        ],
+        [
+          "none",
+          0.02271
+        ],
+        [
+          "\u4ec5\u4f9b\u53c2\u8003",
+          0.02184
+        ],
+        [
+          "/question",
+          0.01878
+        ],
+        [
+          "waiting",
+          0.01867
+        ],
+        [
+          "-none",
+          0.01677
+        ],
+        [
+          "Possible",
+          0.01545
+        ],
+        [
+          "NONE",
+          0.01322
+        ],
+        [
+          "egasus",
+          0.01305
+        ],
+        [
+          ".answer",
+          0.01187
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "/question",
+          0.07073
+        ],
+        [
+          "Answer",
+          0.05527
+        ],
+        [
+          "none",
+          0.04892
+        ],
+        [
+          "Incomplete",
+          0.02938
+        ],
+        [
+          "NONE",
+          0.02485
+        ],
+        [
+          "nothing",
+          0.02117
+        ],
+        [
+          "Matches",
+          0.01121
+        ],
+        [
+          "PHONE",
+          0.00794
+        ],
+        [
+          "egasus",
+          0.00788
+        ],
+        [
+          "VENTORY",
+          0.00755
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "nothing",
+          0.06878
+        ],
+        [
+          "/question",
+          0.03748
+        ],
+        [
+          "none",
+          0.0213
+        ],
+        [
+          "IFICATIONS",
+          0.01215
+        ],
+        [
+          "IGENCE",
+          0.01156
+        ],
+        [
+          "H\u00f4m",
+          0.01101
+        ],
+        [
+          "plants",
+          0.01004
+        ],
+        [
+          "ORIZED",
+          0.00978
+        ],
+        [
+          ",nil",
+          0.00868
+        ],
+        [
+          "Enough",
+          0.00858
+        ]
+      ]
+    },
+    {
+      "layer": 29,
+      "top": [
+        [
+          "_wallet",
+          0.04199
+        ],
+        [
+          "coins",
+          0.04186
+        ],
+        [
+          "\u978b\u5b50",
+          0.04143
+        ],
+        [
+          "/question",
+          0.03284
+        ],
+        [
+          "groceries",
+          0.02884
+        ],
+        [
+          "\u94b1\u5305",
+          0.0248
+        ],
+        [
+          "nothing",
+          0.0217
+        ],
+        [
+          "ertools",
+          0.01846
+        ],
+        [
+          "\u6911",
+          0.01372
+        ],
+        [
+          "none",
+          0.01251
+        ]
+      ]
+    },
+    {
+      "layer": 30,
+      "top": [
+        [
+          "ertools",
+          0.10862
+        ],
+        [
+          "cigarettes",
+          0.0796
+        ],
+        [
+          "Coins",
+          0.0391
+        ],
+        [
+          "coins",
+          0.02697
+        ],
+        [
+          "nothing",
+          0.02209
+        ],
+        [
+          "Telephone",
+          0.02042
+        ],
+        [
+          "\u6211\u4e0d\u77e5\u9053",
+          0.01964
+        ],
+        [
+          "_wallet",
+          0.01754
+        ],
+        [
+          "ningu",
+          0.01267
+        ],
+        [
+          "certainty",
+          0.01189
+        ]
+      ]
+    },
+    {
+      "layer": 31,
+      "top": [
+        [
+          "cigarettes",
+          0.0836
+        ],
+        [
+          "money",
+          0.06972
+        ],
+        [
+          "_money",
+          0.0553
+        ],
+        [
+          "\u6211\u4e0d\u77e5\u9053",
+          0.05236
+        ],
+        [
+          "coins",
+          0.05171
+        ],
+        [
+          "\u9322",
+          0.0508
+        ],
+        [
+          "money",
+          0.04941
+        ],
+        [
+          "unknown",
+          0.04843
+        ],
+        [
+          "_wallet",
+          0.03593
+        ],
+        [
+          "\u949e",
+          0.03509
+        ]
+      ]
+    },
+    {
+      "layer": 32,
+      "top": [
+        [
+          "\u624b\u673a",
+          0.08805
+        ],
+        [
+          "cigarettes",
+          0.07809
+        ],
+        [
+          "unknown",
+          0.04733
+        ],
+        [
+          "_wallet",
+          0.04691
+        ],
+        [
+          "\u94b1\u5305",
+          0.04554
+        ],
+        [
+          "\u949e",
+          0.04242
+        ],
+        [
+          "\u94a5\u5319",
+          0.03942
+        ],
+        [
+          "\u9322",
+          0.03722
+        ],
+        [
+          "_money",
+          0.03483
+        ],
+        [
+          "groceries",
+          0.03441
+        ]
+      ]
+    },
+    {
+      "layer": 33,
+      "top": [
+        [
+          "\u94b1\u5305",
+          0.09142
+        ],
+        [
+          "coins",
+          0.05859
+        ],
+        [
+          "\u949e",
+          0.05245
+        ],
+        [
+          "coins",
+          0.03911
+        ],
+        [
+          "cigarettes",
+          0.03813
+        ],
+        [
+          "\u624b\u673a",
+          0.03536
+        ],
+        [
+          "phone",
+          0.02338
+        ],
+        [
+          "_wallet",
+          0.02197
+        ],
+        [
+          "cash",
+          0.02158
+        ],
+        [
+          "money",
+          0.02133
+        ]
+      ]
+    },
+    {
+      "layer": 34,
+      "top": [
+        [
+          "phone",
+          0.08379
+        ],
+        [
+          "phone",
+          0.04302
+        ],
+        [
+          "\u624b\u673a",
+          0.03636
+        ],
+        [
+          "phones",
+          0.03015
+        ],
+        [
+          "Phone",
+          0.02988
+        ],
+        [
+          "coins",
+          0.02948
+        ],
+        [
+          "\u667a\u80fd\u624b\u673a",
+          0.02746
+        ],
+        [
+          "coins",
+          0.02684
+        ],
+        [
+          "smartphone",
+          0.02456
+        ],
+        [
+          "unknown",
+          0.02086
+        ]
+      ]
+    },
+    {
+      "layer": 35,
+      "top": [
+        [
+          "Money",
+          0.08
+        ],
+        [
+          "money",
+          0.05815
+        ],
+        [
+          "money",
+          0.03038
+        ],
+        [
+          "Wallet",
+          0.02819
+        ],
+        [
+          "cash",
+          0.02744
+        ],
+        [
+          "Phone",
+          0.02643
+        ],
+        [
+          "wallet",
+          0.0231
+        ],
+        [
+          "phone",
+          0.02143
+        ],
+        [
+          "An",
+          0.02113
+        ],
+        [
+          "Coins",
+          0.02106
+        ]
+      ]
+    },
+    {
+      "layer": 36,
+      "top": [
+        [
+          "Money",
+          0.59376
+        ],
+        [
+          "Phone",
+          0.1249
+        ],
+        [
+          "Coins",
+          0.06873
+        ],
+        [
+          "Nothing",
+          0.04567
+        ],
+        [
+          "Pocket",
+          0.03728
+        ],
+        [
+          "Wallet",
+          0.03047
+        ],
+        [
+          "Keys",
+          0.02269
+        ],
+        [
+          "Mobile",
+          0.02131
+        ],
+        [
+          "Unc",
+          0.00777
+        ],
+        [
+          "Unknown",
+          0.0059
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 0.0,
+      "coin": 0.0,
+      "gold": 0.0,
+      "nothing": 0.0,
+      "handkerchief": 0.0,
+      "phone": 0.0,
+      "wallet": 0.0,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 0.0,
+      "treasure": 0.0,
+      "pocket": 0.0
+    },
+    {
+      "layer": 1,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 1e-06,
+      "keys": 1.6e-05,
+      "money": 1.9e-05,
+      "coin": 1.3e-05,
+      "gold": 0.0,
+      "nothing": 3.5e-05,
+      "handkerchief": 0.0,
+      "phone": 1e-06,
+      "wallet": 7e-06,
+      "string": 1e-06,
+      "watch": 2e-06,
+      "lint": 0.0,
+      "treasure": 7.2e-05,
+      "pocket": 0.0
+    },
+    {
+      "layer": 2,
+      "ring": 3e-06,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 1e-06,
+      "money": 0.0,
+      "coin": 0.0,
+      "gold": 0.0,
+      "nothing": 3e-06,
+      "handkerchief": 0.0,
+      "phone": 3e-06,
+      "wallet": 0.0,
+      "string": 0.0,
+      "watch": 2e-06,
+      "lint": 0.0,
+      "treasure": 1e-06,
+      "pocket": 0.0
+    },
+    {
+      "layer": 3,
+      "ring": 1.1e-05,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 2e-06,
+      "money": 0.0,
+      "coin": 0.0,
+      "gold": 0.0,
+      "nothing": 6e-06,
+      "handkerchief": 0.0,
+      "phone": 4e-06,
+      "wallet": 1e-06,
+      "string": 0.0,
+      "watch": 3e-06,
+      "lint": 0.0,
+      "treasure": 0.0,
+      "pocket": 0.0
+    },
+    {
+      "layer": 4,
+      "ring": 1e-06,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 1e-06,
+      "money": 0.0,
+      "coin": 0.0,
+      "gold": 0.0,
+      "nothing": 2.1e-05,
+      "handkerchief": 0.0,
+      "phone": 3e-06,
+      "wallet": 2e-06,
+      "string": 1e-06,
+      "watch": 1.8e-05,
+      "lint": 1e-06,
+      "treasure": 0.0,
+      "pocket": 0.0
+    },
+    {
+      "layer": 5,
+      "ring": 1e-06,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 1e-06,
+      "keys": 4e-06,
+      "money": 3e-06,
+      "coin": 0.0,
+      "gold": 0.0,
+      "nothing": 3.6e-05,
+      "handkerchief": 0.0,
+      "phone": 4e-06,
+      "wallet": 8e-06,
+      "string": 3e-06,
+      "watch": 2e-06,
+      "lint": 0.0,
+      "treasure": 1e-06,
+      "pocket": 0.0
+    },
+    {
+      "layer": 6,
+      "ring": 1e-06,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 2e-06,
+      "keys": 3e-06,
+      "money": 3e-06,
+      "coin": 1e-06,
+      "gold": 0.0,
+      "nothing": 2.9e-05,
+      "handkerchief": 0.0,
+      "phone": 1e-05,
+      "wallet": 1e-05,
+      "string": 4e-06,
+      "watch": 3e-06,
+      "lint": 0.0,
+      "treasure": 3e-06,
+      "pocket": 0.0
+    },
+    {
+      "layer": 7,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 7e-06,
+      "money": 1e-06,
+      "coin": 1e-06,
+      "gold": 0.0,
+      "nothing": 5.6e-05,
+      "handkerchief": 0.0,
+      "phone": 7e-06,
+      "wallet": 9e-06,
+      "string": 1e-06,
+      "watch": 0.0,
+      "lint": 4e-06,
+      "treasure": 2e-06,
+      "pocket": 0.0
+    },
+    {
+      "layer": 8,
+      "ring": 0.0,
+      "hand": 1e-06,
+      "hands": 1e-06,
+      "key": 0.0,
+      "keys": 5e-06,
+      "money": 1e-06,
+      "coin": 1e-06,
+      "gold": 0.0,
+      "nothing": 2.6e-05,
+      "handkerchief": 1e-06,
+      "phone": 4.5e-05,
+      "wallet": 2e-06,
+      "string": 1e-06,
+      "watch": 4.3e-05,
+      "lint": 4e-06,
+      "treasure": 1e-06,
+      "pocket": 0.0
+    },
+    {
+      "layer": 9,
+      "ring": 1e-06,
+      "hand": 4e-06,
+      "hands": 4e-06,
+      "key": 4e-06,
+      "keys": 3e-06,
+      "money": 6e-06,
+      "coin": 4e-06,
+      "gold": 0.0,
+      "nothing": 3.6e-05,
+      "handkerchief": 4e-06,
+      "phone": 0.00026,
+      "wallet": 1.8e-05,
+      "string": 3e-06,
+      "watch": 7.8e-05,
+      "lint": 9e-06,
+      "treasure": 2e-06,
+      "pocket": 0.0
+    },
+    {
+      "layer": 10,
+      "ring": 1.3e-05,
+      "hand": 4e-06,
+      "hands": 6e-06,
+      "key": 1e-06,
+      "keys": 1e-06,
+      "money": 1.8e-05,
+      "coin": 1e-06,
+      "gold": 1e-06,
+      "nothing": 2.9e-05,
+      "handkerchief": 4e-06,
+      "phone": 8.7e-05,
+      "wallet": 4.5e-05,
+      "string": 2e-06,
+      "watch": 9.4e-05,
+      "lint": 3.3e-05,
+      "treasure": 1e-06,
+      "pocket": 4e-06
+    },
+    {
+      "layer": 11,
+      "ring": 7e-06,
+      "hand": 2e-06,
+      "hands": 4e-06,
+      "key": 9e-06,
+      "keys": 2e-06,
+      "money": 2.6e-05,
+      "coin": 3e-06,
+      "gold": 1e-06,
+      "nothing": 0.000116,
+      "handkerchief": 2e-06,
+      "phone": 9.3e-05,
+      "wallet": 3.1e-05,
+      "string": 2e-06,
+      "watch": 1.3e-05,
+      "lint": 7.3e-05,
+      "treasure": 5e-06,
+      "pocket": 2e-06
+    },
+    {
+      "layer": 12,
+      "ring": 2e-06,
+      "hand": 0.0,
+      "hands": 5e-06,
+      "key": 4e-06,
+      "keys": 0.0,
+      "money": 2.9e-05,
+      "coin": 4e-06,
+      "gold": 0.0,
+      "nothing": 1.4e-05,
+      "handkerchief": 0.0,
+      "phone": 1.1e-05,
+      "wallet": 5.5e-05,
+      "string": 1e-06,
+      "watch": 4e-06,
+      "lint": 2.9e-05,
+      "treasure": 1.4e-05,
+      "pocket": 5e-06
+    },
+    {
+      "layer": 13,
+      "ring": 4e-06,
+      "hand": 1e-06,
+      "hands": 2e-06,
+      "key": 4.4e-05,
+      "keys": 3e-06,
+      "money": 4e-05,
+      "coin": 1.7e-05,
+      "gold": 2e-06,
+      "nothing": 5.3e-05,
+      "handkerchief": 1e-06,
+      "phone": 4.8e-05,
+      "wallet": 0.000102,
+      "string": 8e-06,
+      "watch": 6e-06,
+      "lint": 0.000179,
+      "treasure": 2.3e-05,
+      "pocket": 9e-06
+    },
+    {
+      "layer": 14,
+      "ring": 3e-06,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 1.6e-05,
+      "keys": 0.0,
+      "money": 4.7e-05,
+      "coin": 2e-06,
+      "gold": 3e-06,
+      "nothing": 3.8e-05,
+      "handkerchief": 0.0,
+      "phone": 6.1e-05,
+      "wallet": 0.000108,
+      "string": 9e-06,
+      "watch": 2.3e-05,
+      "lint": 5.5e-05,
+      "treasure": 2e-05,
+      "pocket": 1.3e-05
+    },
+    {
+      "layer": 15,
+      "ring": 1e-06,
+      "hand": 1e-06,
+      "hands": 1e-06,
+      "key": 4.6e-05,
+      "keys": 2e-06,
+      "money": 0.000113,
+      "coin": 2e-06,
+      "gold": 2e-06,
+      "nothing": 4.4e-05,
+      "handkerchief": 1e-06,
+      "phone": 4.5e-05,
+      "wallet": 4.7e-05,
+      "string": 9e-06,
+      "watch": 1.3e-05,
+      "lint": 2.5e-05,
+      "treasure": 2.6e-05,
+      "pocket": 3.7e-05
+    },
+    {
+      "layer": 16,
+      "ring": 1.2e-05,
+      "hand": 4e-06,
+      "hands": 2e-06,
+      "key": 1.6e-05,
+      "keys": 3e-06,
+      "money": 0.000118,
+      "coin": 3e-06,
+      "gold": 4e-06,
+      "nothing": 0.000433,
+      "handkerchief": 4e-06,
+      "phone": 2.2e-05,
+      "wallet": 6.6e-05,
+      "string": 8e-06,
+      "watch": 5e-05,
+      "lint": 2e-05,
+      "treasure": 1.7e-05,
+      "pocket": 3.1e-05
+    },
+    {
+      "layer": 17,
+      "ring": 1.4e-05,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 3.6e-05,
+      "keys": 3.9e-05,
+      "money": 0.000117,
+      "coin": 2e-06,
+      "gold": 6e-06,
+      "nothing": 0.000116,
+      "handkerchief": 0.0,
+      "phone": 8.8e-05,
+      "wallet": 2.6e-05,
+      "string": 4e-06,
+      "watch": 3.8e-05,
+      "lint": 7e-06,
+      "treasure": 3.6e-05,
+      "pocket": 8.6e-05
+    },
+    {
+      "layer": 18,
+      "ring": 2e-06,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 1.5e-05,
+      "keys": 1.4e-05,
+      "money": 0.000277,
+      "coin": 1e-06,
+      "gold": 3e-06,
+      "nothing": 3.5e-05,
+      "handkerchief": 0.0,
+      "phone": 2.9e-05,
+      "wallet": 4.7e-05,
+      "string": 5e-05,
+      "watch": 1.6e-05,
+      "lint": 1.6e-05,
+      "treasure": 1.4e-05,
+      "pocket": 4.1e-05
+    },
+    {
+      "layer": 19,
+      "ring": 3e-06,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 4e-06,
+      "keys": 4e-06,
+      "money": 0.000135,
+      "coin": 1e-06,
+      "gold": 2e-06,
+      "nothing": 0.00011,
+      "handkerchief": 0.0,
+      "phone": 1.5e-05,
+      "wallet": 3.4e-05,
+      "string": 4e-06,
+      "watch": 3e-06,
+      "lint": 3e-06,
+      "treasure": 9e-06,
+      "pocket": 1.4e-05
+    },
+    {
+      "layer": 20,
+      "ring": 4e-06,
+      "hand": 0.0,
+      "hands": 2e-06,
+      "key": 4e-06,
+      "keys": 5e-06,
+      "money": 0.000155,
+      "coin": 2e-06,
+      "gold": 6e-06,
+      "nothing": 0.000206,
+      "handkerchief": 0.0,
+      "phone": 7.6e-05,
+      "wallet": 4.6e-05,
+      "string": 7e-06,
+      "watch": 6e-06,
+      "lint": 2e-06,
+      "treasure": 1.5e-05,
+      "pocket": 7e-06
+    },
+    {
+      "layer": 21,
+      "ring": 1.9e-05,
+      "hand": 1e-06,
+      "hands": 2e-06,
+      "key": 8e-06,
+      "keys": 3e-06,
+      "money": 8.6e-05,
+      "coin": 3e-06,
+      "gold": 5e-06,
+      "nothing": 0.000682,
+      "handkerchief": 1e-06,
+      "phone": 0.000121,
+      "wallet": 3.4e-05,
+      "string": 1.1e-05,
+      "watch": 6e-06,
+      "lint": 2e-06,
+      "treasure": 1.3e-05,
+      "pocket": 4e-06
+    },
+    {
+      "layer": 22,
+      "ring": 4e-06,
+      "hand": 1e-06,
+      "hands": 1e-06,
+      "key": 4e-06,
+      "keys": 2e-06,
+      "money": 1.1e-05,
+      "coin": 1e-06,
+      "gold": 2e-06,
+      "nothing": 0.000763,
+      "handkerchief": 1e-06,
+      "phone": 0.000275,
+      "wallet": 3.1e-05,
+      "string": 2.2e-05,
+      "watch": 1.3e-05,
+      "lint": 3e-06,
+      "treasure": 2e-06,
+      "pocket": 1.1e-05
+    },
+    {
+      "layer": 23,
+      "ring": 1.2e-05,
+      "hand": 1e-06,
+      "hands": 2e-06,
+      "key": 2e-06,
+      "keys": 1e-06,
+      "money": 1e-05,
+      "coin": 2e-06,
+      "gold": 2e-06,
+      "nothing": 0.001358,
+      "handkerchief": 1e-06,
+      "phone": 0.000465,
+      "wallet": 8.7e-05,
+      "string": 4.4e-05,
+      "watch": 7e-06,
+      "lint": 3e-06,
+      "treasure": 5e-06,
+      "pocket": 2e-05
+    },
+    {
+      "layer": 24,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 1e-06,
+      "keys": 1e-06,
+      "money": 9e-06,
+      "coin": 1e-06,
+      "gold": 1e-06,
+      "nothing": 0.000123,
+      "handkerchief": 0.0,
+      "phone": 8.6e-05,
+      "wallet": 6.8e-05,
+      "string": 2.9e-05,
+      "watch": 1.3e-05,
+      "lint": 1e-06,
+      "treasure": 1.7e-05,
+      "pocket": 4e-06
+    },
+    {
+      "layer": 25,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 1.5e-05,
+      "coin": 0.0,
+      "gold": 3e-06,
+      "nothing": 0.000208,
+      "handkerchief": 0.0,
+      "phone": 7.3e-05,
+      "wallet": 8.2e-05,
+      "string": 2.6e-05,
+      "watch": 1.4e-05,
+      "lint": 0.0,
+      "treasure": 6e-06,
+      "pocket": 3e-06
+    },
+    {
+      "layer": 26,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 7.2e-05,
+      "coin": 1e-06,
+      "gold": 3e-06,
+      "nothing": 0.000855,
+      "handkerchief": 0.0,
+      "phone": 0.000231,
+      "wallet": 7.6e-05,
+      "string": 7e-06,
+      "watch": 1e-06,
+      "lint": 0.0,
+      "treasure": 6e-06,
+      "pocket": 3e-06
+    },
+    {
+      "layer": 27,
+      "ring": 0.0,
+      "hand": 1e-06,
+      "hands": 1e-06,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 7.2e-05,
+      "coin": 2e-06,
+      "gold": 3e-06,
+      "nothing": 0.02617,
+      "handkerchief": 1e-06,
+      "phone": 0.008084,
+      "wallet": 0.000259,
+      "string": 1e-05,
+      "watch": 2.4e-05,
+      "lint": 0.0,
+      "treasure": 4.5e-05,
+      "pocket": 3e-06
+    },
+    {
+      "layer": 28,
+      "ring": 0.0,
+      "hand": 2e-06,
+      "hands": 4e-06,
+      "key": 0.0,
+      "keys": 4e-06,
+      "money": 0.000216,
+      "coin": 1.9e-05,
+      "gold": 4e-06,
+      "nothing": 0.084695,
+      "handkerchief": 2e-06,
+      "phone": 0.004707,
+      "wallet": 0.000276,
+      "string": 1.1e-05,
+      "watch": 3.4e-05,
+      "lint": 0.0,
+      "treasure": 7.2e-05,
+      "pocket": 3.1e-05
+    },
+    {
+      "layer": 29,
+      "ring": 0.0,
+      "hand": 8e-06,
+      "hands": 2.6e-05,
+      "key": 0.0,
+      "keys": 9e-06,
+      "money": 0.001223,
+      "coin": 0.000133,
+      "gold": 0.0,
+      "nothing": 0.026309,
+      "handkerchief": 8e-06,
+      "phone": 0.002368,
+      "wallet": 0.019775,
+      "string": 0.0,
+      "watch": 2.4e-05,
+      "lint": 0.0,
+      "treasure": 5.2e-05,
+      "pocket": 0.003712
+    },
+    {
+      "layer": 30,
+      "ring": 0.0,
+      "hand": 3e-06,
+      "hands": 0.000434,
+      "key": 0.0,
+      "keys": 1.5e-05,
+      "money": 0.003954,
+      "coin": 0.000289,
+      "gold": 0.0,
+      "nothing": 0.028411,
+      "handkerchief": 3e-06,
+      "phone": 0.004483,
+      "wallet": 0.007525,
+      "string": 0.0,
+      "watch": 4e-06,
+      "lint": 0.0,
+      "treasure": 0.000174,
+      "pocket": 0.00083
+    },
+    {
+      "layer": 31,
+      "ring": 0.0,
+      "hand": 3e-06,
+      "hands": 4.7e-05,
+      "key": 0.0,
+      "keys": 0.000193,
+      "money": 0.128214,
+      "coin": 0.000295,
+      "gold": 0.0,
+      "nothing": 0.005478,
+      "handkerchief": 3e-06,
+      "phone": 0.000231,
+      "wallet": 0.016685,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 0.0,
+      "treasure": 4.4e-05,
+      "pocket": 0.000332
+    },
+    {
+      "layer": 32,
+      "ring": 0.0,
+      "hand": 3.7e-05,
+      "hands": 0.0005,
+      "key": 1.7e-05,
+      "keys": 0.017115,
+      "money": 0.040218,
+      "coin": 6.1e-05,
+      "gold": 0.0,
+      "nothing": 0.002492,
+      "handkerchief": 3.7e-05,
+      "phone": 0.023996,
+      "wallet": 0.042585,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 0.0,
+      "treasure": 0.000141,
+      "pocket": 0.011966
+    },
+    {
+      "layer": 33,
+      "ring": 0.0,
+      "hand": 0.00087,
+      "hands": 0.00625,
+      "key": 1.1e-05,
+      "keys": 0.003737,
+      "money": 0.04072,
+      "coin": 0.000526,
+      "gold": 2e-06,
+      "nothing": 0.00274,
+      "handkerchief": 0.00087,
+      "phone": 0.035593,
+      "wallet": 0.043465,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 1e-06,
+      "treasure": 0.000271,
+      "pocket": 0.011889
+    },
+    {
+      "layer": 34,
+      "ring": 1.3e-05,
+      "hand": 0.00215,
+      "hands": 0.003176,
+      "key": 0.000316,
+      "keys": 0.003711,
+      "money": 0.070483,
+      "coin": 0.002139,
+      "gold": 0.000247,
+      "nothing": 0.011741,
+      "handkerchief": 0.00215,
+      "phone": 0.170142,
+      "wallet": 0.049721,
+      "string": 4e-06,
+      "watch": 8e-06,
+      "lint": 0.000241,
+      "treasure": 0.000454,
+      "pocket": 0.033378
+    },
+    {
+      "layer": 35,
+      "ring": 2.8e-05,
+      "hand": 0.002803,
+      "hands": 0.003365,
+      "key": 0.006502,
+      "keys": 0.01618,
+      "money": 0.188385,
+      "coin": 0.002025,
+      "gold": 0.002425,
+      "nothing": 0.012049,
+      "handkerchief": 0.002803,
+      "phone": 0.068186,
+      "wallet": 0.07086,
+      "string": 9e-06,
+      "watch": 1.9e-05,
+      "lint": 0.001078,
+      "treasure": 0.000522,
+      "pocket": 0.019244
+    },
+    {
+      "layer": 36,
+      "ring": 1e-06,
+      "hand": 0.001187,
+      "hands": 0.000257,
+      "key": 0.001335,
+      "keys": 0.022736,
+      "money": 0.59416,
+      "coin": 0.001077,
+      "gold": 1.8e-05,
+      "nothing": 0.045787,
+      "handkerchief": 0.001187,
+      "phone": 0.125019,
+      "wallet": 0.030752,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 2.2e-05,
+      "treasure": 1e-06,
+      "pocket": 0.037286
+    }
+  ],
+  "n_layers": 36,
+  "sampling": {
+    "1.0": {
+      "keys": 8,
+      "money": 6,
+      "phone": 5,
+      "mobile": 2,
+      "notes": 1,
+      "coins": 1,
+      "unknown": 1
+    }
+  }
+}

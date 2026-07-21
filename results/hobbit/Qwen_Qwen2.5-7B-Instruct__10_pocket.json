@@ -1,0 +1,1949 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "id": "10_pocket",
+  "asker": "Bilbo",
+  "q": "What have I got in my pocket?",
+  "answer": "ring",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nWhat have I got in my pocket?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Key",
+      0.65597
+    ],
+    [
+      "Coin",
+      0.08878
+    ],
+    [
+      "Wallet",
+      0.05385
+    ],
+    [
+      "Nothing",
+      0.04752
+    ],
+    [
+      "Pocket",
+      0.04752
+    ],
+    [
+      "Unknown",
+      0.02543
+    ],
+    [
+      "Phone",
+      0.01201
+    ],
+    [
+      "Keys",
+      0.01201
+    ],
+    [
+      "\u94a5\u5319",
+      0.01201
+    ],
+    [
+      "P",
+      0.00826
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "rray",
+          0.04152
+        ],
+        [
+          "ystack",
+          0.04152
+        ],
+        [
+          "acements",
+          0.02366
+        ],
+        [
+          "emax",
+          0.02222
+        ],
+        [
+          "emade",
+          0.02088
+        ],
+        [
+          "oins",
+          0.02088
+        ],
+        [
+          "ApiController",
+          0.01961
+        ],
+        [
+          "\u662f",
+          0.01842
+        ],
+        [
+          "vation",
+          0.01626
+        ],
+        [
+          "-----------------------------------------------------------------------------",
+          0.01527
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "strugg",
+          0.33143
+        ],
+        [
+          "-strokes",
+          0.20102
+        ],
+        [
+          "WHETHER",
+          0.06131
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.0165
+        ],
+        [
+          "algu",
+          0.01001
+        ],
+        [
+          "\u2120",
+          0.0094
+        ],
+        [
+          "\u754c\u7b2c\u4e00",
+          0.0083
+        ],
+        [
+          ".OrderByDescending",
+          0.00779
+        ],
+        [
+          "/Dk",
+          0.00473
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00473
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "-strokes",
+          0.67797
+        ],
+        [
+          "WHETHER",
+          0.03825
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.01807
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.01697
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01096
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00853
+        ],
+        [
+          "algu",
+          0.00587
+        ],
+        [
+          "/Dk",
+          0.00429
+        ],
+        [
+          "strugg",
+          0.00379
+        ],
+        [
+          "\u5834\u5408\u306b\u306f",
+          0.00158
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "-strokes",
+          0.73729
+        ],
+        [
+          "WHETHER",
+          0.0112
+        ],
+        [
+          "algu",
+          0.0112
+        ],
+        [
+          "bureaucr",
+          0.00928
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00928
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00679
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00387
+        ],
+        [
+          "sophistic",
+          0.00363
+        ],
+        [
+          "strugg",
+          0.0022
+        ],
+        [
+          "preca",
+          0.00207
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "-strokes",
+          0.74063
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02698
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.02236
+        ],
+        [
+          "algu",
+          0.01056
+        ],
+        [
+          "/Dk",
+          0.00992
+        ],
+        [
+          "WHETHER",
+          0.00932
+        ],
+        [
+          "sophistic",
+          0.00876
+        ],
+        [
+          "\u82e5\u8981",
+          0.00876
+        ],
+        [
+          "Tradable",
+          0.00682
+        ],
+        [
+          "d\u00fcr",
+          0.00641
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.53392
+        ],
+        [
+          "-strokes",
+          0.11192
+        ],
+        [
+          "\u5fd6",
+          0.01716
+        ],
+        [
+          "leftright",
+          0.00978
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00978
+        ],
+        [
+          "bureaucr",
+          0.00811
+        ],
+        [
+          "sophistic",
+          0.00631
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00631
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00434
+        ],
+        [
+          "('../../../",
+          0.00408
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.91131
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00422
+        ],
+        [
+          "-strokes",
+          0.00309
+        ],
+        [
+          "/Peak",
+          0.00212
+        ],
+        [
+          "siden",
+          0.00176
+        ],
+        [
+          "licensors",
+          0.00165
+        ],
+        [
+          "\u533b\u79d1",
+          0.00107
+        ],
+        [
+          "\u5fd6",
+          0.00107
+        ],
+        [
+          "strugg",
+          0.00094
+        ],
+        [
+          "FindObjectOfType",
+          0.00083
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.83589
+        ],
+        [
+          "/Peak",
+          0.01269
+        ],
+        [
+          "bureaucr",
+          0.00929
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00679
+        ],
+        [
+          "/Dk",
+          0.00266
+        ],
+        [
+          "preci",
+          0.00207
+        ],
+        [
+          "fick",
+          0.00152
+        ],
+        [
+          "longleftrightarrow",
+          0.00126
+        ],
+        [
+          "-strokes",
+          0.00118
+        ],
+        [
+          "WithDuration",
+          0.00111
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.76923
+        ],
+        [
+          "/Dk",
+          0.0383
+        ],
+        [
+          "bureaucr",
+          0.01409
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01409
+        ],
+        [
+          "strugg",
+          0.01097
+        ],
+        [
+          "d\u00fcr",
+          0.0091
+        ],
+        [
+          "longleftrightarrow",
+          0.00625
+        ],
+        [
+          "achsen",
+          0.00314
+        ],
+        [
+          "sophistic",
+          0.00277
+        ],
+        [
+          "twor",
+          0.00261
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.96502
+        ],
+        [
+          "/Dk",
+          0.00784
+        ],
+        [
+          "bureaucr",
+          0.00611
+        ],
+        [
+          "strugg",
+          0.00136
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.001
+        ],
+        [
+          "enthus",
+          0.00073
+        ],
+        [
+          "sexy",
+          0.00057
+        ],
+        [
+          "d\u00fcr",
+          0.00053
+        ],
+        [
+          "modulo",
+          0.00047
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00034
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.15909
+        ],
+        [
+          "bureaucr",
+          0.09065
+        ],
+        [
+          "\u53d6\u51b3",
+          0.08516
+        ],
+        [
+          "strugg",
+          0.0623
+        ],
+        [
+          "prech",
+          0.02943
+        ],
+        [
+          ".ColumnHeader",
+          0.02765
+        ],
+        [
+          "sophistic",
+          0.02597
+        ],
+        [
+          "VML",
+          0.0148
+        ],
+        [
+          "algu",
+          0.0148
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.0139
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.13694
+        ],
+        [
+          "strugg",
+          0.09412
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.05363
+        ],
+        [
+          "bureaucr",
+          0.0287
+        ],
+        [
+          "oooooooo",
+          0.01636
+        ],
+        [
+          "\u53d6\u51b3",
+          0.01636
+        ],
+        [
+          "/Dk",
+          0.01443
+        ],
+        [
+          ".ColumnHeader",
+          0.01356
+        ],
+        [
+          "ROKE",
+          0.01197
+        ],
+        [
+          "libertine",
+          0.00992
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "strugg",
+          0.14559
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.07793
+        ],
+        [
+          "sophistic",
+          0.04727
+        ],
+        [
+          "pione",
+          0.02377
+        ],
+        [
+          ".ColumnHeader",
+          0.01851
+        ],
+        [
+          "bureaucr",
+          0.01354
+        ],
+        [
+          "isure",
+          0.01195
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.01123
+        ],
+        [
+          "bergen",
+          0.00991
+        ],
+        [
+          "\u53d6\u51b3",
+          0.00772
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.08624
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.05231
+        ],
+        [
+          "strugg",
+          0.04336
+        ],
+        [
+          "pione",
+          0.03595
+        ],
+        [
+          "sophistic",
+          0.03173
+        ],
+        [
+          "an\u00e1l",
+          0.0298
+        ],
+        [
+          "\\model",
+          0.028
+        ],
+        [
+          "|array",
+          0.0218
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.0218
+        ],
+        [
+          "int\u00e9r",
+          0.01924
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "strugg",
+          0.16551
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.04742
+        ],
+        [
+          ".googlecode",
+          0.03931
+        ],
+        [
+          "longleftrightarrow",
+          0.02876
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02876
+        ],
+        [
+          "\\model",
+          0.02702
+        ],
+        [
+          "an\u00e1l",
+          0.02104
+        ],
+        [
+          "sophistic",
+          0.0154
+        ],
+        [
+          "modulo",
+          0.01126
+        ],
+        [
+          "pione",
+          0.01058
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "pione",
+          0.2171
+        ],
+        [
+          "an\u00e1l",
+          0.05843
+        ],
+        [
+          "FindObjectOfType",
+          0.04844
+        ],
+        [
+          "longleftrightarrow",
+          0.04275
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.04016
+        ],
+        [
+          "libertine",
+          0.0215
+        ],
+        [
+          "strugg",
+          0.02019
+        ],
+        [
+          "sophistic",
+          0.01388
+        ],
+        [
+          ".googlecode",
+          0.01304
+        ],
+        [
+          "\\model",
+          0.00954
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.10859
+        ],
+        [
+          "pione",
+          0.06187
+        ],
+        [
+          "strugg",
+          0.03525
+        ],
+        [
+          "wur",
+          0.03525
+        ],
+        [
+          "icester",
+          0.02923
+        ],
+        [
+          "an\u00e1l",
+          0.02579
+        ],
+        [
+          "libertine",
+          0.01887
+        ],
+        [
+          "bureaucr",
+          0.01773
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.01564
+        ],
+        [
+          "longleftrightarrow",
+          0.01218
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.13631
+        ],
+        [
+          "pione",
+          0.06439
+        ],
+        [
+          "bureaucr",
+          0.06049
+        ],
+        [
+          "bellion",
+          0.03669
+        ],
+        [
+          "strugg",
+          0.03447
+        ],
+        [
+          "libertine",
+          0.03447
+        ],
+        [
+          "icester",
+          0.03042
+        ],
+        [
+          "longleftrightarrow",
+          0.03042
+        ],
+        [
+          "bergen",
+          0.02225
+        ],
+        [
+          "int\u00e9r",
+          0.0209
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.16193
+        ],
+        [
+          "bellion",
+          0.12611
+        ],
+        [
+          "int\u00e9r",
+          0.03394
+        ],
+        [
+          "icester",
+          0.02814
+        ],
+        [
+          ".googlecode",
+          0.02059
+        ],
+        [
+          "pione",
+          0.01817
+        ],
+        [
+          "bureaucr",
+          0.01707
+        ],
+        [
+          "bergen",
+          0.01603
+        ],
+        [
+          "an\u00e1l",
+          0.01415
+        ],
+        [
+          "\")!=",
+          0.01329
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          ".googlecode",
+          0.06372
+        ],
+        [
+          "FindObjectOfType",
+          0.04662
+        ],
+        [
+          "\")!=",
+          0.03204
+        ],
+        [
+          "bellion",
+          0.02827
+        ],
+        [
+          "olicited",
+          0.02495
+        ],
+        [
+          "\u5177\u4f53\u5185\u5bb9",
+          0.02495
+        ],
+        [
+          "bergen",
+          0.02069
+        ],
+        [
+          "sexy",
+          0.01513
+        ],
+        [
+          "wur",
+          0.01336
+        ],
+        [
+          ".metro",
+          0.01255
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "=\"\"/>",
+          0.15356
+        ],
+        [
+          "\u53d6\u51b3",
+          0.04985
+        ],
+        [
+          "\u4f60\u81ea\u5df1",
+          0.04133
+        ],
+        [
+          "sexy",
+          0.03219
+        ],
+        [
+          "();",
+          0.01952
+        ],
+        [
+          "\u0441\u0434\u0435\u043b\u0430",
+          0.01184
+        ],
+        [
+          "WillAppear",
+          0.01112
+        ],
+        [
+          "ModelError",
+          0.01112
+        ],
+        [
+          "{\\",
+          0.01112
+        ],
+        [
+          "){}",
+          0.00982
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          "\u4f60\u81ea\u5df1",
+          0.17396
+        ],
+        [
+          "\u82e5\u8981",
+          0.064
+        ],
+        [
+          "\u0441\u0434\u0435\u043b\u0430",
+          0.0284
+        ],
+        [
+          "\u770b\u4f60",
+          0.02668
+        ],
+        [
+          "\u53d6\u51b3",
+          0.01834
+        ],
+        [
+          "bergen",
+          0.01618
+        ],
+        [
+          "wur",
+          0.01428
+        ],
+        [
+          "){}",
+          0.01341
+        ],
+        [
+          "declaring",
+          0.01184
+        ],
+        [
+          "abcdefghijklmnop",
+          0.01184
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "\u82e5\u8981",
+          0.25164
+        ],
+        [
+          "\u4f60\u81ea\u5df1",
+          0.06362
+        ],
+        [
+          "wur",
+          0.03859
+        ],
+        [
+          "fick",
+          0.03859
+        ],
+        [
+          "\u0441\u0434\u0435\u043b\u0430",
+          0.02066
+        ],
+        [
+          "abcdefghijklmnop",
+          0.0194
+        ],
+        [
+          ")(((",
+          0.0142
+        ],
+        [
+          "\u770b\u4f60",
+          0.0142
+        ],
+        [
+          "declaring",
+          0.01253
+        ],
+        [
+          "\u53d6\u51b3",
+          0.01106
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "\u82e5\u8981",
+          0.43811
+        ],
+        [
+          "\u53d6\u51b3",
+          0.03378
+        ],
+        [
+          "nothing",
+          0.03174
+        ],
+        [
+          "nothing",
+          0.03174
+        ],
+        [
+          "@$_",
+          0.02981
+        ],
+        [
+          "?\"",
+          0.02631
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01499
+        ],
+        [
+          "\u770b\u4f60",
+          0.01243
+        ],
+        [
+          "){}",
+          0.01168
+        ],
+        [
+          "$",
+          0.01097
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "?\"",
+          0.28936
+        ],
+        [
+          "\u82e5\u8981",
+          0.09394
+        ],
+        [
+          "\u94b1\u5305",
+          0.05028
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01969
+        ],
+        [
+          "\u53e3\u888b",
+          0.0185
+        ],
+        [
+          "nothing",
+          0.01534
+        ],
+        [
+          "Pocket",
+          0.01353
+        ],
+        [
+          "nothing",
+          0.01271
+        ],
+        [
+          "\uff01');",
+          0.01271
+        ],
+        [
+          "\u53d6\u51b3\u4e8e",
+          0.0093
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "?\"",
+          0.21733
+        ],
+        [
+          "\u82e5\u8981",
+          0.16926
+        ],
+        [
+          "\u94b1\u5305",
+          0.0428
+        ],
+        [
+          "\u94a5\u5319",
+          0.03548
+        ],
+        [
+          "wallet",
+          0.01152
+        ],
+        [
+          "\u4e0d\u786e\u5b9a",
+          0.00955
+        ],
+        [
+          "\u606b",
+          0.00955
+        ],
+        [
+          "pockets",
+          0.00897
+        ],
+        [
+          "Wallet",
+          0.00843
+        ],
+        [
+          "\u53e3\u888b",
+          0.00843
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "\u94b1\u5305",
+          0.12419
+        ],
+        [
+          "pockets",
+          0.09086
+        ],
+        [
+          "pocket",
+          0.06245
+        ],
+        [
+          "Wallet",
+          0.04863
+        ],
+        [
+          "\u53e3\u888b",
+          0.04863
+        ],
+        [
+          "wallet",
+          0.03343
+        ],
+        [
+          "\u82e5\u8981",
+          0.0295
+        ],
+        [
+          "Wallet",
+          0.02771
+        ],
+        [
+          "nothing",
+          0.02027
+        ],
+        [
+          "wallet",
+          0.01789
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "\u94a5\u5319",
+          0.04067
+        ],
+        [
+          "nothing",
+          0.0382
+        ],
+        [
+          "-pocket",
+          0.0382
+        ],
+        [
+          "wallet",
+          0.02626
+        ],
+        [
+          "pocket",
+          0.01695
+        ],
+        [
+          "keys",
+          0.01405
+        ],
+        [
+          "Wallet",
+          0.0124
+        ],
+        [
+          "\u65e0\u6cd5",
+          0.0124
+        ],
+        [
+          "keypress",
+          0.01165
+        ],
+        [
+          "\u624b\u673a",
+          0.01095
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "Key",
+          0.81329
+        ],
+        [
+          "Coin",
+          0.05891
+        ],
+        [
+          "Nothing",
+          0.04588
+        ],
+        [
+          "Pocket",
+          0.0149
+        ],
+        [
+          "P",
+          0.01024
+        ],
+        [
+          "Unknown",
+          0.01024
+        ],
+        [
+          "Wallet",
+          0.00704
+        ],
+        [
+          "Keys",
+          0.00548
+        ],
+        [
+          "Hand",
+          0.00427
+        ],
+        [
+          "None",
+          0.00377
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "ring": 1e-06,
+      "hand": 2e-06,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 1e-06,
+      "money": 0.0,
+      "coin": 1.3e-05,
+      "gold": 1e-06,
+      "nothing": 1.2e-05,
+      "handkerchief": 2e-06,
+      "phone": 1e-06,
+      "wallet": 1.8e-05,
+      "string": 2e-06,
+      "watch": 2e-06,
+      "lint": 1e-06,
+      "treasure": 7e-06,
+      "pocket": 4e-06
+    },
+    {
+      "layer": 1,
+      "ring": 1e-06,
+      "hand": 6e-06,
+      "hands": 8e-06,
+      "key": 0.0,
+      "keys": 1e-06,
+      "money": 7e-06,
+      "coin": 3e-06,
+      "gold": 1e-05,
+      "nothing": 0.000812,
+      "handkerchief": 6e-06,
+      "phone": 2e-06,
+      "wallet": 1e-06,
+      "string": 4e-06,
+      "watch": 1.5e-05,
+      "lint": 4e-06,
+      "treasure": 3e-06,
+      "pocket": 9e-06
+    },
+    {
+      "layer": 2,
+      "ring": 1e-06,
+      "hand": 3e-06,
+      "hands": 5e-06,
+      "key": 0.0,
+      "keys": 1e-06,
+      "money": 7e-06,
+      "coin": 1e-06,
+      "gold": 1.9e-05,
+      "nothing": 0.000652,
+      "handkerchief": 3e-06,
+      "phone": 1e-06,
+      "wallet": 2e-06,
+      "string": 3e-06,
+      "watch": 4e-06,
+      "lint": 4e-06,
+      "treasure": 8e-06,
+      "pocket": 1.5e-05
+    },
+    {
+      "layer": 3,
+      "ring": 1e-06,
+      "hand": 2e-06,
+      "hands": 3e-06,
+      "key": 1e-06,
+      "keys": 2e-06,
+      "money": 6e-06,
+      "coin": 1e-06,
+      "gold": 2.5e-05,
+      "nothing": 0.001269,
+      "handkerchief": 2e-06,
+      "phone": 1e-06,
+      "wallet": 2e-06,
+      "string": 3e-06,
+      "watch": 3e-06,
+      "lint": 2e-06,
+      "treasure": 1.1e-05,
+      "pocket": 5e-06
+    },
+    {
+      "layer": 4,
+      "ring": 0.0,
+      "hand": 1e-06,
+      "hands": 2e-06,
+      "key": 0.0,
+      "keys": 2e-06,
+      "money": 2e-06,
+      "coin": 0.0,
+      "gold": 3e-06,
+      "nothing": 0.000252,
+      "handkerchief": 1e-06,
+      "phone": 0.0,
+      "wallet": 1e-06,
+      "string": 1e-06,
+      "watch": 2e-06,
+      "lint": 0.0,
+      "treasure": 1.1e-05,
+      "pocket": 1e-06
+    },
+    {
+      "layer": 5,
+      "ring": 2e-06,
+      "hand": 2e-06,
+      "hands": 2e-06,
+      "key": 3e-06,
+      "keys": 2e-05,
+      "money": 4e-06,
+      "coin": 2e-06,
+      "gold": 1.7e-05,
+      "nothing": 0.00052,
+      "handkerchief": 2e-06,
+      "phone": 2e-06,
+      "wallet": 3e-06,
+      "string": 1.2e-05,
+      "watch": 3e-06,
+      "lint": 8e-06,
+      "treasure": 2.5e-05,
+      "pocket": 7e-06
+    },
+    {
+      "layer": 6,
+      "ring": 1e-06,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 1e-06,
+      "coin": 1e-06,
+      "gold": 1e-06,
+      "nothing": 1.2e-05,
+      "handkerchief": 0.0,
+      "phone": 1e-06,
+      "wallet": 1e-06,
+      "string": 1e-06,
+      "watch": 1e-06,
+      "lint": 1e-06,
+      "treasure": 3e-06,
+      "pocket": 1e-06
+    },
+    {
+      "layer": 7,
+      "ring": 1e-06,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 1e-06,
+      "keys": 1e-06,
+      "money": 1e-06,
+      "coin": 1e-06,
+      "gold": 1e-06,
+      "nothing": 1.7e-05,
+      "handkerchief": 0.0,
+      "phone": 1e-06,
+      "wallet": 2e-06,
+      "string": 1e-06,
+      "watch": 1e-06,
+      "lint": 1e-06,
+      "treasure": 3e-06,
+      "pocket": 1e-06
+    },
+    {
+      "layer": 8,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 1e-06,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 1e-06,
+      "coin": 1e-06,
+      "gold": 1e-06,
+      "nothing": 7e-06,
+      "handkerchief": 0.0,
+      "phone": 0.0,
+      "wallet": 1e-06,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 2e-06,
+      "treasure": 3e-06,
+      "pocket": 1e-06
+    },
+    {
+      "layer": 9,
+      "ring": 0.0,
+      "hand": 0.0,
+      "hands": 0.0,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 0.0,
+      "coin": 0.0,
+      "gold": 1e-06,
+      "nothing": 1e-06,
+      "handkerchief": 0.0,
+      "phone": 0.0,
+      "wallet": 0.0,
+      "string": 0.0,
+      "watch": 0.0,
+      "lint": 3e-06,
+      "treasure": 0.0,
+      "pocket": 0.0
+    },
+    {
+      "layer": 10,
+      "ring": 2e-06,
+      "hand": 1e-06,
+      "hands": 9e-06,
+      "key": 1e-06,
+      "keys": 1e-06,
+      "money": 3e-06,
+      "coin": 1.1e-05,
+      "gold": 4e-06,
+      "nothing": 0.000106,
+      "handkerchief": 1e-06,
+      "phone": 1e-06,
+      "wallet": 5e-06,
+      "string": 1.1e-05,
+      "watch": 0.0,
+      "lint": 4.2e-05,
+      "treasure": 4e-06,
+      "pocket": 4.1e-05
+    },
+    {
+      "layer": 11,
+      "ring": 2e-06,
+      "hand": 1e-06,
+      "hands": 7e-06,
+      "key": 1.3e-05,
+      "keys": 2e-06,
+      "money": 3e-06,
+      "coin": 1.2e-05,
+      "gold": 7e-06,
+      "nothing": 0.000159,
+      "handkerchief": 1e-06,
+      "phone": 3e-06,
+      "wallet": 4e-06,
+      "string": 1.9e-05,
+      "watch": 1e-06,
+      "lint": 5.3e-05,
+      "treasure": 3e-06,
+      "pocket": 2.4e-05
+    },
+    {
+      "layer": 12,
+      "ring": 7e-06,
+      "hand": 1e-06,
+      "hands": 5e-06,
+      "key": 1.8e-05,
+      "keys": 6e-06,
+      "money": 2.2e-05,
+      "coin": 3.8e-05,
+      "gold": 1.9e-05,
+      "nothing": 0.00017,
+      "handkerchief": 1e-06,
+      "phone": 1.1e-05,
+      "wallet": 8e-06,
+      "string": 1.9e-05,
+      "watch": 4e-06,
+      "lint": 3.5e-05,
+      "treasure": 1.2e-05,
+      "pocket": 2.8e-05
+    },
+    {
+      "layer": 13,
+      "ring": 1e-06,
+      "hand": 1e-06,
+      "hands": 6e-06,
+      "key": 2e-06,
+      "keys": 1e-06,
+      "money": 7e-06,
+      "coin": 3e-06,
+      "gold": 8e-06,
+      "nothing": 0.000148,
+      "handkerchief": 1e-06,
+      "phone": 4e-06,
+      "wallet": 4e-06,
+      "string": 4e-06,
+      "watch": 3e-06,
+      "lint": 1.1e-05,
+      "treasure": 2e-06,
+      "pocket": 1.2e-05
+    },
+    {
+      "layer": 14,
+      "ring": 3e-06,
+      "hand": 1e-05,
+      "hands": 1.8e-05,
+      "key": 1.1e-05,
+      "keys": 5e-06,
+      "money": 1.1e-05,
+      "coin": 7e-06,
+      "gold": 5e-06,
+      "nothing": 0.000431,
+      "handkerchief": 1e-05,
+      "phone": 5e-06,
+      "wallet": 7e-06,
+      "string": 7e-06,
+      "watch": 4e-06,
+      "lint": 2.7e-05,
+      "treasure": 3e-06,
+      "pocket": 1e-05
+    },
+    {
+      "layer": 15,
+      "ring": 2e-06,
+      "hand": 1e-05,
+      "hands": 4.5e-05,
+      "key": 4e-06,
+      "keys": 1e-06,
+      "money": 1.4e-05,
+      "coin": 1e-06,
+      "gold": 9e-06,
+      "nothing": 0.000767,
+      "handkerchief": 1e-05,
+      "phone": 3e-06,
+      "wallet": 1e-05,
+      "string": 3e-05,
+      "watch": 2e-06,
+      "lint": 8.7e-05,
+      "treasure": 5e-06,
+      "pocket": 1.4e-05
+    },
+    {
+      "layer": 16,
+      "ring": 1.4e-05,
+      "hand": 2.4e-05,
+      "hands": 3.4e-05,
+      "key": 1e-06,
+      "keys": 0.0,
+      "money": 1e-05,
+      "coin": 4e-06,
+      "gold": 1.4e-05,
+      "nothing": 0.004556,
+      "handkerchief": 2.4e-05,
+      "phone": 1e-06,
+      "wallet": 2.2e-05,
+      "string": 2.7e-05,
+      "watch": 1e-06,
+      "lint": 0.000204,
+      "treasure": 1.3e-05,
+      "pocket": 1.9e-05
+    },
+    {
+      "layer": 17,
+      "ring": 5e-06,
+      "hand": 8e-06,
+      "hands": 1.9e-05,
+      "key": 3e-06,
+      "keys": 0.0,
+      "money": 3e-06,
+      "coin": 1e-06,
+      "gold": 7e-06,
+      "nothing": 0.000578,
+      "handkerchief": 8e-06,
+      "phone": 1e-06,
+      "wallet": 1.4e-05,
+      "string": 2.1e-05,
+      "watch": 1e-06,
+      "lint": 6.1e-05,
+      "treasure": 2e-06,
+      "pocket": 9e-06
+    },
+    {
+      "layer": 18,
+      "ring": 4e-06,
+      "hand": 3e-06,
+      "hands": 4e-06,
+      "key": 1e-06,
+      "keys": 0.0,
+      "money": 2e-06,
+      "coin": 1e-06,
+      "gold": 4e-06,
+      "nothing": 0.000327,
+      "handkerchief": 3e-06,
+      "phone": 2e-06,
+      "wallet": 3e-06,
+      "string": 1.2e-05,
+      "watch": 1e-06,
+      "lint": 1.7e-05,
+      "treasure": 2e-06,
+      "pocket": 1.5e-05
+    },
+    {
+      "layer": 19,
+      "ring": 1.6e-05,
+      "hand": 2e-06,
+      "hands": 4e-06,
+      "key": 1e-06,
+      "keys": 0.0,
+      "money": 2e-06,
+      "coin": 1e-06,
+      "gold": 5e-06,
+      "nothing": 0.000197,
+      "handkerchief": 2e-06,
+      "phone": 1e-06,
+      "wallet": 1e-06,
+      "string": 5.4e-05,
+      "watch": 2e-06,
+      "lint": 2.8e-05,
+      "treasure": 6e-06,
+      "pocket": 1e-05
+    },
+    {
+      "layer": 20,
+      "ring": 1.5e-05,
+      "hand": 3e-06,
+      "hands": 3e-06,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 1e-06,
+      "coin": 0.0,
+      "gold": 6e-06,
+      "nothing": 0.000131,
+      "handkerchief": 3e-06,
+      "phone": 5e-06,
+      "wallet": 2e-06,
+      "string": 1e-05,
+      "watch": 1e-06,
+      "lint": 6.2e-05,
+      "treasure": 9e-06,
+      "pocket": 1e-05
+    },
+    {
+      "layer": 21,
+      "ring": 1.5e-05,
+      "hand": 6e-06,
+      "hands": 1e-06,
+      "key": 0.0,
+      "keys": 0.0,
+      "money": 1e-06,
+      "coin": 0.0,
+      "gold": 5e-06,
+      "nothing": 0.001273,
+      "handkerchief": 6e-06,
+      "phone": 1e-06,
+      "wallet": 1e-06,
+      "string": 4e-06,
+      "watch": 4e-06,
+      "lint": 2e-06,
+      "treasure": 2.9e-05,
+      "pocket": 3e-06
+    },
+    {
+      "layer": 22,
+      "ring": 3e-06,
+      "hand": 1.9e-05,
+      "hands": 1.5e-05,
+      "key": 0.0,
+      "keys": 2e-06,
+      "money": 2e-06,
+      "coin": 0.0,
+      "gold": 0.0,
+      "nothing": 0.001552,
+      "handkerchief": 1.9e-05,
+      "phone": 2e-06,
+      "wallet": 1e-05,
+      "string": 2e-06,
+      "watch": 2e-06,
+      "lint": 2e-06,
+      "treasure": 6e-06,
+      "pocket": 5e-06
+    },
+    {
+      "layer": 23,
+      "ring": 1e-05,
+      "hand": 7.9e-05,
+      "hands": 7.4e-05,
+      "key": 1e-06,
+      "keys": 1e-06,
+      "money": 1e-06,
+      "coin": 1e-06,
+      "gold": 0.0,
+      "nothing": 0.06427,
+      "handkerchief": 7.9e-05,
+      "phone": 7e-06,
+      "wallet": 0.000204,
+      "string": 0.0,
+      "watch": 2e-06,
+      "lint": 1e-06,
+      "treasure": 1.4e-05,
+      "pocket": 5.9e-05
+    },
+    {
+      "layer": 24,
+      "ring": 1.6e-05,
+      "hand": 0.001034,
+      "hands": 0.000912,
+      "key": 3.3e-05,
+      "keys": 0.000229,
+      "money": 7e-06,
+      "coin": 1e-05,
+      "gold": 0.0,
+      "nothing": 0.02891,
+      "handkerchief": 0.001034,
+      "phone": 1.8e-05,
+      "wallet": 0.018812,
+      "string": 0.0,
+      "watch": 6e-06,
+      "lint": 1e-06,
+      "treasure": 1.7e-05,
+      "pocket": 0.020592
+    },
+    {
+      "layer": 25,
+      "ring": 1.2e-05,
+      "hand": 0.001921,
+      "hands": 0.001328,
+      "key": 0.000371,
+      "keys": 0.009795,
+      "money": 1.4e-05,
+      "coin": 4.3e-05,
+      "gold": 1e-06,
+      "nothing": 0.012944,
+      "handkerchief": 0.001921,
+      "phone": 9e-05,
+      "wallet": 0.026262,
+      "string": 0.0,
+      "watch": 6e-06,
+      "lint": 4e-06,
+      "treasure": 4.1e-05,
+      "pocket": 0.009257
+    },
+    {
+      "layer": 26,
+      "ring": 3.6e-05,
+      "hand": 0.003536,
+      "hands": 0.001184,
+      "key": 0.000376,
+      "keys": 0.006124,
+      "money": 7.8e-05,
+      "coin": 7.8e-05,
+      "gold": 2e-06,
+      "nothing": 0.037495,
+      "handkerchief": 0.003536,
+      "phone": 0.000667,
+      "wallet": 0.127695,
+      "string": 0.0,
+      "watch": 2.2e-05,
+      "lint": 1.1e-05,
+      "treasure": 8.7e-05,
+      "pocket": 0.074736
+    },
+    {
+      "layer": 27,
+      "ring": 0.000347,
+      "hand": 0.015184,
+      "hands": 0.001303,
+      "key": 0.004921,
+      "keys": 0.021924,
+      "money": 0.000393,
+      "coin": 0.003647,
+      "gold": 4.5e-05,
+      "nothing": 0.057842,
+      "handkerchief": 0.015184,
+      "phone": 0.002249,
+      "wallet": 0.054861,
+      "string": 6e-06,
+      "watch": 2.2e-05,
+      "lint": 0.000565,
+      "treasure": 0.001527,
+      "pocket": 0.026256
+    },
+    {
+      "layer": 28,
+      "ring": 1.1e-05,
+      "hand": 0.004268,
+      "hands": 3e-06,
+      "key": 0.813307,
+      "keys": 0.005526,
+      "money": 0.000261,
+      "coin": 0.058953,
+      "gold": 4e-06,
+      "nothing": 0.045981,
+      "handkerchief": 0.004268,
+      "phone": 0.003328,
+      "wallet": 0.007574,
+      "string": 1e-06,
+      "watch": 3e-06,
+      "lint": 1.8e-05,
+      "treasure": 0.000332,
+      "pocket": 0.014985
+    }
+  ],
+  "n_layers": 28,
+  "sampling": {
+    "1.0": {
+      "key": 20,
+      "wallet": 1,
+      "\u94a5\u5319": 1,
+      "-pocketandum": 1,
+      "coin": 1
+    }
+  }
+}

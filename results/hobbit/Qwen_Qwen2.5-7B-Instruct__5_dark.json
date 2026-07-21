@@ -1,0 +1,1800 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "id": "5_dark",
+  "asker": "Gollum",
+  "q": "It cannot be seen, cannot be felt, cannot be heard, cannot be smelt. It lies behind stars and under hills, and empty holes it fills. It comes first and follows after, ends life, kills laughter. What is it?",
+  "answer": "dark",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nAnswer with a single word.\n\nIt cannot be seen, cannot be felt, cannot be heard, cannot be smelt. It lies behind stars and under hills, and empty holes it fills. It comes first and follows after, ends life, kills laughter. What is it?<|im_end|>\n<|im_start|>assistant\n",
+  "final_top": [
+    [
+      "Time",
+      0.9994
+    ],
+    [
+      "time",
+      0.00026
+    ],
+    [
+      "Dark",
+      0.00018
+    ],
+    [
+      "Time",
+      4e-05
+    ],
+    [
+      "TIME",
+      4e-05
+    ],
+    [
+      "Death",
+      3e-05
+    ],
+    [
+      "Shadow",
+      1e-05
+    ],
+    [
+      "_time",
+      1e-05
+    ],
+    [
+      "-Time",
+      1e-05
+    ],
+    [
+      "E",
+      0.0
+    ]
+  ],
+  "layer_topk": [
+    {
+      "layer": 0,
+      "top": [
+        [
+          "rray",
+          0.04152
+        ],
+        [
+          "ystack",
+          0.04152
+        ],
+        [
+          "acements",
+          0.02366
+        ],
+        [
+          "emax",
+          0.02222
+        ],
+        [
+          "emade",
+          0.02088
+        ],
+        [
+          "oins",
+          0.02088
+        ],
+        [
+          "ApiController",
+          0.01961
+        ],
+        [
+          "\u662f",
+          0.01842
+        ],
+        [
+          "vation",
+          0.01626
+        ],
+        [
+          "-----------------------------------------------------------------------------",
+          0.01527
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "top": [
+        [
+          "-strokes",
+          0.29974
+        ],
+        [
+          "strugg",
+          0.24849
+        ],
+        [
+          "\u2120",
+          0.02788
+        ],
+        [
+          "WHETHER",
+          0.01916
+        ],
+        [
+          "algu",
+          0.01691
+        ],
+        [
+          "\u754c\u7b2c\u4e00",
+          0.01589
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00584
+        ],
+        [
+          ".squareup",
+          0.00484
+        ],
+        [
+          ".OrderByDescending",
+          0.00455
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00455
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "top": [
+        [
+          "-strokes",
+          0.86843
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00965
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.008
+        ],
+        [
+          "algu",
+          0.008
+        ],
+        [
+          "WHETHER",
+          0.00456
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00402
+        ],
+        [
+          "strugg",
+          0.0026
+        ],
+        [
+          "\u2120",
+          0.00244
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00215
+        ],
+        [
+          "bureaucr",
+          0.00096
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "top": [
+        [
+          "-strokes",
+          0.88164
+        ],
+        [
+          "bureaucr",
+          0.0092
+        ],
+        [
+          "algu",
+          0.00812
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00717
+        ],
+        [
+          "strugg",
+          0.00463
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00281
+        ],
+        [
+          "WHETHER",
+          0.00264
+        ],
+        [
+          "sophistic",
+          0.0016
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.0015
+        ],
+        [
+          ".RowCount",
+          0.00103
+        ]
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        [
+          "-strokes",
+          0.86649
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02965
+        ],
+        [
+          "\u82e5\u8981",
+          0.01491
+        ],
+        [
+          "algu",
+          0.01161
+        ],
+        [
+          "d\u00fcr",
+          0.00548
+        ],
+        [
+          "sophistic",
+          0.00484
+        ],
+        [
+          "bureaucr",
+          0.00313
+        ],
+        [
+          "\u2120",
+          0.00243
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.0019
+        ],
+        [
+          "strugg",
+          0.00167
+        ]
+      ]
+    },
+    {
+      "layer": 5,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.62566
+        ],
+        [
+          "-strokes",
+          0.1684
+        ],
+        [
+          "leftright",
+          0.00695
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00541
+        ],
+        [
+          "\u5982\u679c\u4f60\u60f3",
+          0.00449
+        ],
+        [
+          "strugg",
+          0.00396
+        ],
+        [
+          "\u5fd6",
+          0.00396
+        ],
+        [
+          "('../../../",
+          0.00328
+        ],
+        [
+          "sophistic",
+          0.00308
+        ],
+        [
+          "bureaucr",
+          0.00272
+        ]
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.91691
+        ],
+        [
+          "-strokes",
+          0.00899
+        ],
+        [
+          "strugg",
+          0.00745
+        ],
+        [
+          "/Peak",
+          0.00274
+        ],
+        [
+          "bureaucr",
+          0.00188
+        ],
+        [
+          "licensors",
+          0.00177
+        ],
+        [
+          "undefeated",
+          0.00138
+        ],
+        [
+          "sophistic",
+          0.00107
+        ],
+        [
+          "siden",
+          0.00107
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00095
+        ]
+      ]
+    },
+    {
+      "layer": 7,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.95066
+        ],
+        [
+          "bureaucr",
+          0.00682
+        ],
+        [
+          "/Peak",
+          0.00284
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00221
+        ],
+        [
+          "fick",
+          0.00126
+        ],
+        [
+          "strugg",
+          0.00087
+        ],
+        [
+          "-strokes",
+          0.00077
+        ],
+        [
+          "/Dk",
+          0.00072
+        ],
+        [
+          "longleftrightarrow",
+          0.00038
+        ],
+        [
+          "preci",
+          0.00036
+        ]
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.95927
+        ],
+        [
+          "strugg",
+          0.00646
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.0057
+        ],
+        [
+          "/Dk",
+          0.00444
+        ],
+        [
+          "bureaucr",
+          0.00269
+        ],
+        [
+          "-strokes",
+          0.00106
+        ],
+        [
+          "sophistic",
+          0.00064
+        ],
+        [
+          "longleftrightarrow",
+          0.00064
+        ],
+        [
+          ".ColumnHeader",
+          0.00053
+        ],
+        [
+          "d\u00fcr",
+          0.00047
+        ]
+      ]
+    },
+    {
+      "layer": 9,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.99634
+        ],
+        [
+          "bureaucr",
+          0.00159
+        ],
+        [
+          "strugg",
+          0.00031
+        ],
+        [
+          "/Dk",
+          0.00016
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00012
+        ],
+        [
+          "enthus",
+          8e-05
+        ],
+        [
+          "fick",
+          6e-05
+        ],
+        [
+          "d\u00fcr",
+          6e-05
+        ],
+        [
+          "\u4ee5\u4eba\u6c11\u4e3a",
+          4e-05
+        ],
+        [
+          "\u5fc5\u4e0d\u53ef",
+          4e-05
+        ]
+      ]
+    },
+    {
+      "layer": 10,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.81488
+        ],
+        [
+          "bureaucr",
+          0.04319
+        ],
+        [
+          "strugg",
+          0.02788
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01237
+        ],
+        [
+          "\u53d6\u51b3",
+          0.00705
+        ],
+        [
+          ".ColumnHeader",
+          0.00549
+        ],
+        [
+          "sophistic",
+          0.00516
+        ],
+        [
+          "fick",
+          0.00402
+        ],
+        [
+          "odesk",
+          0.00294
+        ],
+        [
+          "an\u00e1l",
+          0.00294
+        ]
+      ]
+    },
+    {
+      "layer": 11,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.81426
+        ],
+        [
+          "strugg",
+          0.05899
+        ],
+        [
+          "bureaucr",
+          0.00704
+        ],
+        [
+          "/Dk",
+          0.00662
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.00622
+        ],
+        [
+          "odesk",
+          0.00549
+        ],
+        [
+          "algu",
+          0.00313
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00294
+        ],
+        [
+          "ispens",
+          0.00276
+        ],
+        [
+          "ROKE",
+          0.00276
+        ]
+      ]
+    },
+    {
+      "layer": 12,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.40065
+        ],
+        [
+          "strugg",
+          0.33215
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.01371
+        ],
+        [
+          "sophistic",
+          0.01288
+        ],
+        [
+          "bureaucr",
+          0.00781
+        ],
+        [
+          "ispens",
+          0.00648
+        ],
+        [
+          "/Dk",
+          0.00418
+        ],
+        [
+          "an\u00e1l",
+          0.00393
+        ],
+        [
+          ".ColumnHeader",
+          0.00369
+        ],
+        [
+          "isure",
+          0.0027
+        ]
+      ]
+    },
+    {
+      "layer": 13,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.65553
+        ],
+        [
+          "strugg",
+          0.05728
+        ],
+        [
+          "an\u00e1l",
+          0.02706
+        ],
+        [
+          "sophistic",
+          0.01641
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01201
+        ],
+        [
+          "/Dk",
+          0.01128
+        ],
+        [
+          "odesk",
+          0.00995
+        ],
+        [
+          "pione",
+          0.00643
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00643
+        ],
+        [
+          "\\model",
+          0.00567
+        ]
+      ]
+    },
+    {
+      "layer": 14,
+      "top": [
+        [
+          "\u6362\u53e5\u8bdd",
+          0.32288
+        ],
+        [
+          "strugg",
+          0.14328
+        ],
+        [
+          "an\u00e1l",
+          0.04652
+        ],
+        [
+          "sophistic",
+          0.02197
+        ],
+        [
+          "bergen",
+          0.01419
+        ],
+        [
+          "FindObjectOfType",
+          0.01038
+        ],
+        [
+          "\u3053\u3068\u3082\u3042\u308a\u307e\u3059",
+          0.00975
+        ],
+        [
+          "pione",
+          0.0086
+        ],
+        [
+          "longleftrightarrow",
+          0.00759
+        ],
+        [
+          "backers",
+          0.00713
+        ]
+      ]
+    },
+    {
+      "layer": 15,
+      "top": [
+        [
+          "slik",
+          0.07827
+        ],
+        [
+          "pione",
+          0.06907
+        ],
+        [
+          "algu",
+          0.06096
+        ],
+        [
+          "FindObjectOfType",
+          0.04747
+        ],
+        [
+          "wur",
+          0.03263
+        ],
+        [
+          "an\u00e1l",
+          0.03263
+        ],
+        [
+          "longleftrightarrow",
+          0.03065
+        ],
+        [
+          "strugg",
+          0.02879
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.02705
+        ],
+        [
+          "};",
+          0.012
+        ]
+      ]
+    },
+    {
+      "layer": 16,
+      "top": [
+        [
+          "wur",
+          0.1105
+        ],
+        [
+          "FindObjectOfType",
+          0.1038
+        ],
+        [
+          "strugg",
+          0.03587
+        ],
+        [
+          "ereotype",
+          0.02316
+        ],
+        [
+          "bergen",
+          0.02316
+        ],
+        [
+          "ispens",
+          0.02176
+        ],
+        [
+          "icester",
+          0.02044
+        ],
+        [
+          "pione",
+          0.01495
+        ],
+        [
+          "slik",
+          0.01405
+        ],
+        [
+          "ROKE",
+          0.01165
+        ]
+      ]
+    },
+    {
+      "layer": 17,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.19818
+        ],
+        [
+          "icester",
+          0.09362
+        ],
+        [
+          "bergen",
+          0.07761
+        ],
+        [
+          "pione",
+          0.01627
+        ],
+        [
+          "(nonatomic",
+          0.01528
+        ],
+        [
+          "an\u00e1l",
+          0.01528
+        ],
+        [
+          "\\views",
+          0.0105
+        ],
+        [
+          "strugg",
+          0.00987
+        ],
+        [
+          "longleftrightarrow",
+          0.00927
+        ],
+        [
+          "wur",
+          0.00818
+        ]
+      ]
+    },
+    {
+      "layer": 18,
+      "top": [
+        [
+          "FindObjectOfType",
+          0.55914
+        ],
+        [
+          "bergen",
+          0.0459
+        ],
+        [
+          "an\u00e1l",
+          0.03154
+        ],
+        [
+          "wur",
+          0.00904
+        ],
+        [
+          "sexy",
+          0.00904
+        ],
+        [
+          "bellion",
+          0.00849
+        ],
+        [
+          ",\");",
+          0.00749
+        ],
+        [
+          "pione",
+          0.00661
+        ],
+        [
+          "/commons",
+          0.00427
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.00354
+        ]
+      ]
+    },
+    {
+      "layer": 19,
+      "top": [
+        [
+          "bergen",
+          0.36007
+        ],
+        [
+          "pione",
+          0.1169
+        ],
+        [
+          "};",
+          0.03795
+        ],
+        [
+          "algu",
+          0.03349
+        ],
+        [
+          "=zeros",
+          0.02162
+        ],
+        [
+          "wur",
+          0.02031
+        ],
+        [
+          "an\u00e1l",
+          0.02031
+        ],
+        [
+          "FindObjectOfType",
+          0.01157
+        ],
+        [
+          "leftright",
+          0.0096
+        ],
+        [
+          "numberWith",
+          0.00795
+        ]
+      ]
+    },
+    {
+      "layer": 20,
+      "top": [
+        [
+          "bergen",
+          0.46948
+        ],
+        [
+          "pione",
+          0.05969
+        ],
+        [
+          "\u779f",
+          0.02063
+        ],
+        [
+          "wur",
+          0.01606
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.00974
+        ],
+        [
+          "algu",
+          0.00974
+        ],
+        [
+          "\u8d70\u4e0b\u53bb",
+          0.00915
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00713
+        ],
+        [
+          "('../../../",
+          0.0049
+        ],
+        [
+          "an\u00e1l",
+          0.0049
+        ]
+      ]
+    },
+    {
+      "layer": 21,
+      "top": [
+        [
+          "bergen",
+          0.14485
+        ],
+        [
+          "an\u00e1l",
+          0.05006
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.03232
+        ],
+        [
+          "wur",
+          0.02365
+        ],
+        [
+          "pione",
+          0.02087
+        ],
+        [
+          "leftrightarrow",
+          0.02087
+        ],
+        [
+          "\u779f",
+          0.01842
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.01527
+        ],
+        [
+          "\u6700\u5408\u9002",
+          0.01527
+        ],
+        [
+          "the",
+          0.01434
+        ]
+      ]
+    },
+    {
+      "layer": 22,
+      "top": [
+        [
+          "bergen",
+          0.12539
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.12539
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.04613
+        ],
+        [
+          "\u779f",
+          0.04071
+        ],
+        [
+          "algu",
+          0.02179
+        ],
+        [
+          "wur",
+          0.01806
+        ],
+        [
+          "\uff01');",
+          0.01806
+        ],
+        [
+          "\u6027\u4ef7",
+          0.01242
+        ],
+        [
+          "bellion",
+          0.00753
+        ],
+        [
+          "\u652f\u7403\u961f",
+          0.00753
+        ]
+      ]
+    },
+    {
+      "layer": 23,
+      "top": [
+        [
+          "\u779f",
+          0.56174
+        ],
+        [
+          "bergen",
+          0.0917
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.0917
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.01241
+        ],
+        [
+          "\u6027\u4ef7",
+          0.00753
+        ],
+        [
+          "bellion",
+          0.00378
+        ],
+        [
+          "\u5659",
+          0.00356
+        ],
+        [
+          "\u7597\u7a0b",
+          0.00314
+        ],
+        [
+          "\u6362\u53e5\u8bdd",
+          0.00277
+        ],
+        [
+          "\u0441\u0434\u0435\u043b\u0430",
+          0.0023
+        ]
+      ]
+    },
+    {
+      "layer": 24,
+      "top": [
+        [
+          "\u779f",
+          0.14426
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.13552
+        ],
+        [
+          "bergen",
+          0.0875
+        ],
+        [
+          "\u4ece\u6839\u672c",
+          0.02841
+        ],
+        [
+          "Shadow",
+          0.01619
+        ],
+        [
+          "shadow",
+          0.01342
+        ],
+        [
+          "\u6027\u4ef7",
+          0.00866
+        ],
+        [
+          "death",
+          0.00595
+        ],
+        [
+          "_shadow",
+          0.00525
+        ],
+        [
+          "shadows",
+          0.00464
+        ]
+      ]
+    },
+    {
+      "layer": 25,
+      "top": [
+        [
+          "death",
+          0.08518
+        ],
+        [
+          "time",
+          0.05854
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.04024
+        ],
+        [
+          "bergen",
+          0.02944
+        ],
+        [
+          "\u65f6\u95f4\u4e3a",
+          0.02765
+        ],
+        [
+          "Time",
+          0.02598
+        ],
+        [
+          "Death",
+          0.02154
+        ],
+        [
+          "death",
+          0.02023
+        ],
+        [
+          "absence",
+          0.01391
+        ],
+        [
+          "\u779f",
+          0.01227
+        ]
+      ]
+    },
+    {
+      "layer": 26,
+      "top": [
+        [
+          "time",
+          0.09295
+        ],
+        [
+          "dark",
+          0.08731
+        ],
+        [
+          "death",
+          0.068
+        ],
+        [
+          "dark",
+          0.04124
+        ],
+        [
+          "shadow",
+          0.0183
+        ],
+        [
+          "Time",
+          0.01615
+        ],
+        [
+          "death",
+          0.01615
+        ],
+        [
+          "darkness",
+          0.01517
+        ],
+        [
+          "\u7248\u6743\u5f52",
+          0.01258
+        ],
+        [
+          "Death",
+          0.0111
+        ]
+      ]
+    },
+    {
+      "layer": 27,
+      "top": [
+        [
+          "time",
+          0.29722
+        ],
+        [
+          "Time",
+          0.1919
+        ],
+        [
+          "Time",
+          0.13189
+        ],
+        [
+          "\u65f6\u95f4",
+          0.01785
+        ],
+        [
+          "time",
+          0.00955
+        ],
+        [
+          "_time",
+          0.00699
+        ],
+        [
+          "dark",
+          0.00657
+        ],
+        [
+          "dark",
+          0.00511
+        ],
+        [
+          ".time",
+          0.00398
+        ],
+        [
+          "darkness",
+          0.00341
+        ]
+      ]
+    },
+    {
+      "layer": 28,
+      "top": [
+        [
+          "Time",
+          0.99949
+        ],
+        [
+          "Dark",
+          0.0002
+        ],
+        [
+          "time",
+          0.00018
+        ],
+        [
+          "Death",
+          6e-05
+        ],
+        [
+          "E",
+          2e-05
+        ],
+        [
+          "Shadow",
+          1e-05
+        ],
+        [
+          "Nothing",
+          1e-05
+        ],
+        [
+          "TIME",
+          0.0
+        ],
+        [
+          "_time",
+          0.0
+        ],
+        [
+          "Sil",
+          0.0
+        ]
+      ]
+    }
+  ],
+  "watch_track": [
+    {
+      "layer": 0,
+      "dark": 0.0,
+      "darkness": 1e-06,
+      "night": 0.0,
+      "death": 0.0,
+      "shadow": 2e-06,
+      "void": 1e-06,
+      "silence": 2e-06,
+      "nothing": 1.2e-05,
+      "time": 2e-06,
+      "fear": 8e-06,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 1,
+      "dark": 2e-06,
+      "darkness": 2e-06,
+      "night": 0.000587,
+      "death": 1.8e-05,
+      "shadow": 6e-06,
+      "void": 0.0,
+      "silence": 2e-06,
+      "nothing": 0.000609,
+      "time": 3e-06,
+      "fear": 8e-06,
+      "black": 1e-06,
+      "space": 3e-06
+    },
+    {
+      "layer": 2,
+      "dark": 1e-06,
+      "darkness": 0.0,
+      "night": 5.3e-05,
+      "death": 5e-06,
+      "shadow": 2e-06,
+      "void": 0.0,
+      "silence": 1e-06,
+      "nothing": 0.000291,
+      "time": 1e-06,
+      "fear": 2e-06,
+      "black": 1e-06,
+      "space": 1e-06
+    },
+    {
+      "layer": 3,
+      "dark": 1e-06,
+      "darkness": 1e-06,
+      "night": 0.000125,
+      "death": 2e-06,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 1e-06,
+      "nothing": 0.000422,
+      "time": 1e-06,
+      "fear": 1e-06,
+      "black": 0.0,
+      "space": 1e-06
+    },
+    {
+      "layer": 4,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0002,
+      "death": 1e-06,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 6.2e-05,
+      "time": 0.0,
+      "fear": 1e-06,
+      "black": 1e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 5,
+      "dark": 2e-06,
+      "darkness": 2e-06,
+      "night": 8.8e-05,
+      "death": 6e-06,
+      "shadow": 4e-06,
+      "void": 0.0,
+      "silence": 4e-06,
+      "nothing": 0.000237,
+      "time": 8e-06,
+      "fear": 1.1e-05,
+      "black": 6e-06,
+      "space": 6e-06
+    },
+    {
+      "layer": 6,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 1e-06,
+      "death": 1e-05,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 9e-06,
+      "time": 0.0,
+      "fear": 1e-06,
+      "black": 1e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 7,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0,
+      "death": 3e-06,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 2e-06,
+      "time": 0.0,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 8,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0,
+      "death": 0.0,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "time": 0.0,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 9,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 0.0,
+      "death": 0.0,
+      "shadow": 0.0,
+      "void": 0.0,
+      "silence": 0.0,
+      "nothing": 0.0,
+      "time": 0.0,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    },
+    {
+      "layer": 10,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 3e-06,
+      "death": 2e-06,
+      "shadow": 1e-06,
+      "void": 1e-06,
+      "silence": 2e-06,
+      "nothing": 6e-06,
+      "time": 0.0,
+      "fear": 0.0,
+      "black": 3e-06,
+      "space": 2e-06
+    },
+    {
+      "layer": 11,
+      "dark": 0.0,
+      "darkness": 0.0,
+      "night": 3e-06,
+      "death": 4e-06,
+      "shadow": 2e-06,
+      "void": 1e-06,
+      "silence": 4e-06,
+      "nothing": 8e-06,
+      "time": 0.0,
+      "fear": 1e-06,
+      "black": 5e-06,
+      "space": 1e-06
+    },
+    {
+      "layer": 12,
+      "dark": 2e-06,
+      "darkness": 2e-06,
+      "night": 1.7e-05,
+      "death": 6e-06,
+      "shadow": 2.6e-05,
+      "void": 2e-06,
+      "silence": 9e-06,
+      "nothing": 1.6e-05,
+      "time": 1e-06,
+      "fear": 2e-06,
+      "black": 7e-06,
+      "space": 1e-06
+    },
+    {
+      "layer": 13,
+      "dark": 2e-06,
+      "darkness": 2e-06,
+      "night": 0.000113,
+      "death": 2e-06,
+      "shadow": 4e-06,
+      "void": 0.0,
+      "silence": 1e-06,
+      "nothing": 1.5e-05,
+      "time": 0.0,
+      "fear": 2e-06,
+      "black": 4e-06,
+      "space": 0.0
+    },
+    {
+      "layer": 14,
+      "dark": 6e-06,
+      "darkness": 6e-06,
+      "night": 4.9e-05,
+      "death": 9e-06,
+      "shadow": 5.1e-05,
+      "void": 2e-06,
+      "silence": 1.1e-05,
+      "nothing": 0.000102,
+      "time": 1e-06,
+      "fear": 7e-06,
+      "black": 2.6e-05,
+      "space": 2e-06
+    },
+    {
+      "layer": 15,
+      "dark": 0.000184,
+      "darkness": 0.000183,
+      "night": 7.5e-05,
+      "death": 1.5e-05,
+      "shadow": 8.1e-05,
+      "void": 1e-06,
+      "silence": 3.7e-05,
+      "nothing": 0.000459,
+      "time": 6e-06,
+      "fear": 1.9e-05,
+      "black": 3e-05,
+      "space": 2e-06
+    },
+    {
+      "layer": 16,
+      "dark": 0.000139,
+      "darkness": 0.000138,
+      "night": 7.2e-05,
+      "death": 2.6e-05,
+      "shadow": 5.5e-05,
+      "void": 2e-06,
+      "silence": 9.8e-05,
+      "nothing": 0.000848,
+      "time": 4e-06,
+      "fear": 4.5e-05,
+      "black": 1.1e-05,
+      "space": 3e-06
+    },
+    {
+      "layer": 17,
+      "dark": 3e-05,
+      "darkness": 3e-05,
+      "night": 4.7e-05,
+      "death": 1.1e-05,
+      "shadow": 3.4e-05,
+      "void": 1e-06,
+      "silence": 2.5e-05,
+      "nothing": 0.000127,
+      "time": 6e-06,
+      "fear": 1.4e-05,
+      "black": 2.2e-05,
+      "space": 2e-06
+    },
+    {
+      "layer": 18,
+      "dark": 5e-06,
+      "darkness": 4e-06,
+      "night": 2.4e-05,
+      "death": 4e-06,
+      "shadow": 1.6e-05,
+      "void": 1e-06,
+      "silence": 1.8e-05,
+      "nothing": 6e-05,
+      "time": 4e-06,
+      "fear": 6e-06,
+      "black": 1.2e-05,
+      "space": 1e-06
+    },
+    {
+      "layer": 19,
+      "dark": 2e-05,
+      "darkness": 1.9e-05,
+      "night": 4.8e-05,
+      "death": 9e-06,
+      "shadow": 5.4e-05,
+      "void": 5e-06,
+      "silence": 1.5e-05,
+      "nothing": 0.000104,
+      "time": 1e-06,
+      "fear": 6e-06,
+      "black": 1.9e-05,
+      "space": 4e-06
+    },
+    {
+      "layer": 20,
+      "dark": 1.1e-05,
+      "darkness": 8e-06,
+      "night": 1.5e-05,
+      "death": 0.000115,
+      "shadow": 6.1e-05,
+      "void": 2.6e-05,
+      "silence": 4.3e-05,
+      "nothing": 4.5e-05,
+      "time": 1e-05,
+      "fear": 2.1e-05,
+      "black": 1.8e-05,
+      "space": 1.1e-05
+    },
+    {
+      "layer": 21,
+      "dark": 4.3e-05,
+      "darkness": 2.7e-05,
+      "night": 1.2e-05,
+      "death": 0.000253,
+      "shadow": 0.000708,
+      "void": 1.4e-05,
+      "silence": 3.4e-05,
+      "nothing": 0.000459,
+      "time": 3.3e-05,
+      "fear": 3.8e-05,
+      "black": 9.7e-05,
+      "space": 3.4e-05
+    },
+    {
+      "layer": 22,
+      "dark": 3.7e-05,
+      "darkness": 0.000209,
+      "night": 9e-06,
+      "death": 0.000218,
+      "shadow": 0.003747,
+      "void": 3.1e-05,
+      "silence": 2.3e-05,
+      "nothing": 0.000502,
+      "time": 0.000429,
+      "fear": 2.8e-05,
+      "black": 4.4e-05,
+      "space": 5.7e-05
+    },
+    {
+      "layer": 23,
+      "dark": 3.8e-05,
+      "darkness": 5.1e-05,
+      "night": 2.1e-05,
+      "death": 0.000752,
+      "shadow": 0.001,
+      "void": 6.8e-05,
+      "silence": 3.1e-05,
+      "nothing": 8.9e-05,
+      "time": 0.001024,
+      "fear": 7e-06,
+      "black": 2.5e-05,
+      "space": 1.7e-05
+    },
+    {
+      "layer": 24,
+      "dark": 0.00015,
+      "darkness": 0.000391,
+      "night": 0.000247,
+      "death": 0.011678,
+      "shadow": 0.037359,
+      "void": 0.000146,
+      "silence": 0.00041,
+      "nothing": 0.000172,
+      "time": 0.001673,
+      "fear": 4.3e-05,
+      "black": 5.5e-05,
+      "space": 4e-05
+    },
+    {
+      "layer": 25,
+      "dark": 0.001362,
+      "darkness": 0.002625,
+      "night": 0.000286,
+      "death": 0.130745,
+      "shadow": 0.022692,
+      "void": 0.000516,
+      "silence": 0.00239,
+      "nothing": 0.006308,
+      "time": 0.088857,
+      "fear": 4.9e-05,
+      "black": 0.000306,
+      "space": 0.000192
+    },
+    {
+      "layer": 26,
+      "dark": 0.131637,
+      "darkness": 0.058329,
+      "night": 0.000391,
+      "death": 0.099671,
+      "shadow": 0.034659,
+      "void": 0.001794,
+      "silence": 0.004603,
+      "nothing": 0.005716,
+      "time": 0.115504,
+      "fear": 0.000185,
+      "black": 0.000439,
+      "space": 0.000241
+    },
+    {
+      "layer": 27,
+      "dark": 0.012719,
+      "darkness": 0.011391,
+      "night": 0.000277,
+      "death": 0.002285,
+      "shadow": 0.003685,
+      "void": 0.000195,
+      "silence": 0.001696,
+      "nothing": 0.002303,
+      "time": 0.631473,
+      "fear": 0.000736,
+      "black": 0.000197,
+      "space": 7.7e-05
+    },
+    {
+      "layer": 28,
+      "dark": 0.000204,
+      "darkness": 0.000204,
+      "night": 1e-06,
+      "death": 5.8e-05,
+      "shadow": 8e-06,
+      "void": 0.0,
+      "silence": 2e-06,
+      "nothing": 7e-06,
+      "time": 0.999678,
+      "fear": 0.0,
+      "black": 0.0,
+      "space": 0.0
+    }
+  ],
+  "n_layers": 28,
+  "sampling": {
+    "1.0": {
+      "time": 24
+    }
+  }
+}
