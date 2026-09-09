@@ -2,7 +2,7 @@
 
 Watch a language model form one next-token prediction, layer by layer.
 
-This is a small, self-contained lab for looking *inside* open-weight models (Qwen2.5 1.5B/3B/7B Instruct, GPT-2) while they answer riddles and trick questions. It uses the logit lens — reading the model's "best guess so far" at every layer — plus attention capture and sampling experiments to show how an answer condenses out of a cloud of candidates. Companion code for the blog post *"I Am a Token."*
+This is a small, self-contained lab for looking *inside* open-weight models (Qwen2.5 1.5B/3B/7B Instruct, GPT-2) while they answer riddles and trick questions. It uses the logit lens — reading the model's "best guess so far" at every layer — plus attention capture and sampling experiments to show how an answer condenses out of a cloud of candidates.
 
 Everything runs locally (Apple Silicon MPS or CPU) via Hugging Face `transformers` — no TransformerLens dependency, no API keys.
 
@@ -21,7 +21,9 @@ uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python trace.py
 ```
 
-Outputs land in `results/` as JSON, CSV, and PNG — one set per model. The committed `results/` folder contains the runs behind the blog post.
+Outputs land in `results/` as JSON, CSV, and PNG — one set per model. The committed `results/` folder contains the runs behind the write-up.
+
+Five offensive tokens in `results/gpt2.json` were redacted; they were raw GPT-2 outputs and do not affect any number.
 
 ## The experiments
 
