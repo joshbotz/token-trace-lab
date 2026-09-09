@@ -23,7 +23,7 @@ uv pip install --python .venv/bin/python -r requirements.txt
 
 Outputs land in `results/` as JSON, CSV, and PNG — one set per model. The committed `results/` folder contains the runs behind the write-up.
 
-Five offensive tokens in `results/gpt2.json` were redacted; they were raw GPT-2 outputs and do not affect any number.
+Nineteen offensive tokens across the `results/` files (five in `results/gpt2.json`, fourteen in `results/hobbit/`) were replaced with `[redacted]`; they were raw GPT-2 outputs and do not affect any number.
 
 ## The experiments
 
